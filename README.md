@@ -1,6 +1,6 @@
 # DropFormation
 
-This repository accompanies *Self-Similar Pinch-Off for Axisymmetric Stokes Flow*. It contains the Lean proof and the numerical code for the similarity profile and its comparison with published viscous-thread measurements.
+This repository accompanies *Drop Formation for Viscous Threads*. It contains the Lean proof and the numerical code for the similarity profile and its comparison with published viscous-thread measurements.
 
 ## Lean proof
 
