@@ -1,0 +1,200 @@
+\section{The fourth derivative at fixed label separations}\label{far:section}
+
+Use scalar time \(t=t_{\rm phys}/6\), so \(H_t=G=1-\theta+e\) with
+\(\theta=T/H\), \(e=E/H\). Put \(b=\varepsilon H^\omega\),
+\(\omega=3-\delta_0\), \(\alpha=\alpha_*\), \(\kappa=4+\alpha\) and
+\(q=4\omega-\delta_0\alpha\in(1,3)\).
+The chart bounds and \(Z(X)\asymp X^{\delta_0}\) for \(X\ge2\) give
+\begin{equation}\label{far:shape}
+ \langle\zeta\rangle\asymp X^{\delta_0},\qquad
+ m^{\delta_0}/l\asymp\varepsilon,\qquad
+ b\asymp\varepsilon_{\rm env}=m^3X^3/(l\langle\zeta\rangle)
+ \quad\text{on the neck}.
+\end{equation}
+
+\paragraph{The material equation.}
+Write \(D=H^3\partial_s\) and \(q_j=H\partial_t a_j\).
+Using \(D\log H=a_1\), \(D\theta=-\theta a_1\),
+\(Da_j=(j-1)a_1a_j+a_{j+1}\) and \([\partial_t,D]=3(G/H)D\) gives
+\[
+ q_1=2Ga_1+DG,\qquad q_{j+1}=3GDa_j+Dq_j-ja_1q_j-(j-1)q_1a_j.
+\]
+The coefficient of \(a_j\) starts at \(2G+\theta\) and increases by
+\(3G\) at each step. The leading closure derivative has coefficient one. Thus
+\begin{equation}\label{far:flow}
+ q_4=c_4a_4+P+D^4e,\qquad c_4=11-10\theta+11e,
+\end{equation}
+where \(P\) has weight four with \(a_i,D^ie\) of weight \(i\) and
+\(\theta\) of weight zero, uses indices at most three and is affine
+in the closure derivatives, including \(e\).
+
+The pointwise bounds \(|a_j|\le U_j b^j\), \(1\le j\le4\), have
+coefficients independent of the global and higher-derivative targets.
+On the neck this follows from \eqref{boot:label-jets},
+\eqref{sup:shape} and \eqref{far:shape}.
+Off the neck \(H\ge c_0\), and the provisional jets and
+\eqref{sup:forcing-env} give \(|q_j|\le P_{\rm out}\varepsilon^j\).
+Integrating over \(t\le m(0)/(\chi-\eta_0)\) gives
+\begin{equation}\label{far:outer-threshold}
+ |a_j|\le(B_d+1)\varepsilon^j
+ \qquad\text{if}\qquad m(0)P_{\rm out}\le c_0(\chi-\eta_0).
+\end{equation}
+Only this stage restriction uses \(P_{\rm out}\).
+
+\begin{lemma}\label{far:lemma}
+For two labels write \(\ell=\operatorname{dist}_{\mathbb T_S}(s_1,s_2)\),
+\(\bar H=(H_1+H_2)/2\) and \(N_{12}=\varepsilon^\kappa\bar H^q\ell^\alpha\).
+Under the bootstrap estimates, for sufficiently small \(\varepsilon\),
+\begin{equation}\label{far:conclusion}
+ |a_4(s_1)-a_4(s_2)|\le K N_{12}.
+\end{equation}
+The constant \(K\) depends only on the initial modulus and the pointwise
+coefficients \(U_j\) through order four.
+\end{lemma}
+\begin{proof}
+Put \(W=\exp[-32(1-m/H)]\) and maximize
+\(\Phi=W_1|\Delta a_4|/N_{12}\) over ordered label pairs,
+where \(\Delta v=v(s_1)-v(s_2)\). The diagonal value zero gives
+continuity up to initial time by Lemma~\ref{boot:tc} and \(\alpha<1\).
+Choose a small fixed \(c>0\) in terms of \(U_1\).
+If \(\varepsilon\ell\ge c\bar H^{\delta_0}\), then \(\Phi\le C_0\)
+by \(|a_4|\le U_4 b^4\) and \(q+\delta_0\alpha=4\omega\).
+Otherwise \(|\partial_s H^{\delta_0}|\le\delta_0U_1\varepsilon\)
+on the shorter arc gives, with \(d=\ell/H_1^3\),
+\begin{equation}\label{far:arc}
+ |H/H_1-1|\le .01,\qquad N_{12}\asymp b_1^\kappa d^\alpha,
+ \qquad b_1d\le Cc .
+\end{equation}
+
+In the clock \(d\tau=dt/H_1\), the coefficient of \(\Phi\) from
+\(c_4\) and the weights is at most \(-1\) on these arcs.
+Indeed for the denominator \(\varepsilon^\kappa H_1^q\ell^\alpha\)
+that coefficient is, with \(u=m/H_1\), \(Q_T=T/m=1+\chi+p+e_c\),
+\[
+ (11-q)(1+e_1)-(10-q)Q_Tu
+ -32\big[\chi+p+(1+e_1)u-Q_Tu^2\big].
+\]
+It is convex in \(u\in[0,1]\). At zero it is at most
+\(10-32(.4105)+o(1)\), and at one it is
+\(1-(10-q)(\chi+p)+o(1)\le1-7(.4105)+o(1)\).
+Here \(\|e\|_\infty=O(\varepsilon^2)\).
+Replacing \(H_1^q\) by \(\bar H^q\) changes the coefficient by
+\(q[G_1-(G_1+G_2)/(1+H_2/H_1)]\), of absolute value below \(.1\)
+by \eqref{far:arc} and \(0<\theta\le3/2\).
+
+In \eqref{far:flow} the terms \(\Delta(H_1P/H)\) and
+\(a_4(s_2)\Delta(H_1c_4/H)\) cost at most \((C_1+o(1))b_1^5 d\).
+Indeed \(D\) adds one weight to every jet factor. By \eqref{sup:forcing-env},
+\(D^ie\) and its first derivative gain an extra
+\(O((\sup b)^\alpha)\) on their weights for \(i\le3\), whereas
+the other factors use only \(U_1,\ldots,U_4\).
+By \eqref{far:arc}, \(b_1^5 d/N_{12}\le C\).
+Lastly \(|D^4e|\le C_e b^\kappa\) gives
+\begin{equation}\label{far:lowerneck}
+ H_1|\Delta(H^{-1}D^4e)|/N_{12}\le1\qquad(d>M)
+\end{equation}
+for \(M\) large in terms of \(C_e\).
+Choose a level \(L\) larger than the initial maximum, \(C_0\) and
+the total additive bound just obtained for \(d>M\), with unit margin.
+Thus \(L\) is independent of the higher-derivative constants.
+At a first contact with \(L\) a fixed maximizing pair has nonnegative
+time derivative, so it satisfies \eqref{far:arc} and \(d\le M\).
+Also \(|Da_4|\le Cb^\kappa\) by the fifth-jet bound, giving
+\(L\le C d^{1-\alpha}\). Thus \(d\) stays bounded away from zero
+after the higher-derivative constants are fixed.
+
+\paragraph{Evolution on the cylinder scale.}
+Fix all the targets above and suppose that first contacts occur for
+a sequence \(\varepsilon\downarrow0\). We follow each pair of labels
+backwards. On the scale of one local radius the limiting equation
+has coefficients independent of position. Its bounded evolution
+will contradict the size of the increment at the final time.
+Use the subscript \(*\) for the terminal height \(H_*\) at the first
+label, and put \(y=(s-s_1)/H_*^3\), \(b_*=\varepsilon H_*^\omega\).
+Take a subsequence with the signed terminal separation
+\(d_*=(s_2-s_1)/H_*^3\to d_0\ne0\) on the shorter lift.
+End the clock at zero and restrict it backwards to a fixed length
+\(T_0>\log(2C_{\rm prop})\), where \(C_{\rm prop}\ge1\) is the bound of
+Lemma~\ref{famp:propagator}, or to the initial time if reached sooner.
+On this interval \(r=(H_1/H_*)^3\) is bounded above and away from zero
+since \((\log r)_\tau=3G_1\). Both \(r\) and \(m/H_1\) are uniformly
+Lipschitz. For \(f(y)=[a_4(y)-a_4(0)]/b_*^\kappa\) form
+\[
+ V(y)=\frac{W_1 b_*^\kappa}{\varepsilon^\kappa H_1^q\ell^\alpha}
+              [f(y)-f(y+d_*)].
+\]
+The prefactor and its clock derivative are bounded, and the prefactor
+is bounded away from zero. On bounded \(y\)-intervals \(H/H_1\to1\)
+uniformly by the bound on \(\partial_s H^{\delta_0}\).
+The first-contact bound therefore gives \(|V|\le L+o(1)\) locally,
+with \(|V(0,0)|\to L\).
+
+To pass to the limit it suffices to control two spatial derivatives
+locally and the growth of the increment on the full line.
+On bounded intervals \(f\) has uniformly bounded spatial derivatives through
+order three by the jet bounds through order seven.
+Its clock derivative is bounded there by \eqref{far:flow} and
+\(|D^4e|\le C b^\kappa\). Indeed after subtracting the equation at
+zero the linear term is a bounded multiple of \(f\), and the lower
+differences are \(O(b_*^{5-\kappa}|y|)\) in this normalization. On the entire lift,
+\[
+ (H/H_*)^{\delta_0}\le C(1+b_*|y|),\qquad
+ |\partial_y f|\le C(H/H_*)^{\omega\kappa-3};
+\]
+the latter exponent is positive. Thus the centered profiles have a
+uniform polynomial bound. Passing to a subsequence gives local uniform
+limits for \(f,V,r,m/H_1\), also for their spatial derivatives through
+order two for \(f,V\) by interpolation. The lower time endpoints
+converge; constant extension there gives the same compactness at the
+endpoint.
+
+In this limit \(V\) satisfies, in distributions,
+\begin{equation}\label{far:rate}
+ V_\tau=c(\tau)V-\Psi_{\theta(\tau)}(r(\tau)D_y)V,
+ \qquad c\le-1,\qquad \|V\|_\infty\le L .
+\end{equation}
+To see this, on each bounded \(y\)-interval use \eqref{famp:freeze-bd}
+at the labels \(y,y+d_*\). The frame separation is bounded, and the
+error divided by \(b_*^\kappa\) tends to zero since \(5>\kappa\).
+The Eulerian frame coordinate \(x\) at \(y\) maps to
+\(y+(H(y)/H_*)^3\int_0^x h(w)^2dw\), with \(h\) the scaled radius.
+This tends locally to \(y+rx\), uniformly in time, and grows at most
+cubically in \(x\) by the global slope bound. In the symmetric kernel
+formula \eqref{famp:kernel-difference}, the uniform local second
+derivative bound controls the contribution of \(|w|<a\) by \(Ca\). Meanwhile,
+the polynomial growth and exponential decay control \(|w|>A\)
+uniformly as \(A\to\infty\). On the intervening annulus the
+coordinate maps and profiles converge uniformly. Thus the frozen term
+has the spatial limit in \eqref{far:rate} because the increment commutes
+with the limiting convolution. The ratios \(H_1/H(y)\) converge
+locally to one. The remaining lower differences vanish as above.
+Take weak-* limits of the bounded scalar reaction and tension ratio
+\(T/H_1\). The former retains the upper bound \(-1\). The symbol
+is affine in \(T/H_1\), so this weak limit suffices in the convolution
+against the strongly converging profiles. This proves \eqref{far:rate}.
+
+Pass to a subsequence in which all histories reach time zero or all
+have length \(T_0\). In the first case \eqref{boot:data-jets} and \eqref{red:jet} give \(|Da_4|\le Cb^5\)
+initially, so the initial limit of \(V\) is zero. If the history lengths
+tend to zero, the clock Lipschitz bound already contradicts contact.
+In the second case the past
+endpoint lies at \(\tau=-T_0\). Lemma~\ref{famp:propagator} and
+\eqref{far:rate} give respectively zero or
+\(\sup_y|V(y,0)|\le C_{\rm prop}e^{-T_0}L<L\) at terminal time.
+Both contradict contact. Thus \eqref{far:conclusion} holds with
+\(K=e^{32}L\), since \(W\ge e^{-32}\).
+\end{proof}
+
+On a natural arc of length \(d\le4\),
+\(|D\log H|\le C\varepsilon\) gives \(H\asymp H_1\) and
+\(\ell\le C H_1^3d\), hence \(|\Delta a_4|\le CK b_1^\kappa d^\alpha\).
+On \(|\zeta|\le2\), \eqref{boot:label-jets} gives
+\(a_4=(m^3/l)^4X^{11}(X^{(4)}+P_0)\), where \(P_0\) uses derivatives
+through three and has bounded first derivative. Here \(X\asymp1\) and
+\(\ell\le l|\Delta\zeta|\). Since \(q+\delta_0\kappa=12\),
+\eqref{far:shape} gives \(N_{12}\le C(m^3/l)^4|\Delta\zeta|^\alpha\).
+Taking a difference therefore yields
+\begin{equation}\label{far:conversion}
+ [X^{(4)}]_{\alpha,[-2,2]}\le C(K+1).
+\end{equation}
+Both conversions also hold with the provisional pair target.

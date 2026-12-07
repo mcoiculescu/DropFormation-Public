@@ -1,0 +1,291 @@
+% Sources: theorem_A.md, sections 2 and 7; theorem_SS.md, sections 1.5,
+% 3.8--3.9 and 6.3; SS_attempt_branch.md, sections 4, 6--8.
+% The moving-chart domain and core regularity follow the current formulations.
+\section{The profile selected by the tension}\label{sim:profile}
+
+Use scalar time $\widehat t=\gamma t/(6\eta)$ and divide $T,E$ by
+$\gamma$. At fixed volume label \eqref{red:period} reads
+\begin{equation}\label{sim:reduced}
+ H_{\widehat t}=1-(T-E)/H,\qquad
+ T=\frac{\int (H+E)H^{-4}\,ds}{\int H^{-4}\,ds}.
+\end{equation}
+At a nondegenerate minimum $s_c$ put $m=H(s_c)$, $E_c=E(s_c)$,
+$x=H/m$, $q_b=(T-E_c)/m$ and $d\sigma=d\widehat t/m$.
+Since $H_s(s_c)=0$, substitution gives
+\begin{equation}\label{sim:normalizedlaw}
+ (\log m)_\sigma=1-q_b,\qquad
+ x_\sigma|_s=u_{q_b}(x)+(E-E_c)/(mx),\qquad u_q=(q-1)x+1-q/x .
+\end{equation}
+For constant $q>1$ and $E=0$, the coordinate
+$Z_q(x)=\sqrt{x-1}(x+c)^{c/2}$, $c=q/(q-1)$,
+conjugates the particle law to dilation, since
+$Z_q'u_q=\delta(q-1)Z_q$, where $\delta=(1+c)/2$.
+Thus $f_\delta(y)=Z_q^{-1}(|y|)$ is stationary in the dilating coordinate.
+On this profile \eqref{sim:reduced} requires
+\begin{equation}\label{sim:consistency}
+ q=J_3/J_4,\qquad J_k=\int_0^\infty f_\delta^{-k}\,dy .
+\end{equation}
+
+\begin{proposition}\label{sim:root}
+Equation \eqref{sim:consistency} has exactly one solution with finite
+moments. It satisfies
+$1.42557838419<q_\infty<1.42557838420$ and
+$2.1748717006384<\delta_0<2.1748717006661$.
+\end{proposition}
+
+\begin{proof}
+Since $Z_q(x)\sim x^\delta$, both moments exist precisely for $\delta<3$, equivalently
+$q>5/4$, and integration by parts gives $J_k=k\int_1^\infty Z_q(x)x^{-k-1}dx$.
+Thus $J_3/J_4$ is $3/4$ times the mean of $x$ under the density proportional
+to $Z_qx^{-5}$. Increasing $q$ tilts this measure by a strictly decreasing
+function $g$, since $\partial_q\partial_x\log Z_q=c'(q)x/(2(x+c)^2)<0$.
+The tilt lowers the mean by the sign of the covariance
+$\frac12\mathbb E[(x-y)(g(x)-g(y))]$ for independent samples.
+The ratio is continuous by local dominated convergence.
+
+For its signs at the stated $q$ endpoints set $w=c/(1+c)$.
+Substitution $r=1-1/x$ in $J_k$ gives the weight
+$r^{1/2}(1-r)^{k-1-\delta}(1-wr)^{\delta-1/2}$ with prefactor
+$k(1+c)^{c/2}$. Expand the last factor by the uniformly convergent
+binomial series. The beta recurrence $B(a,b+1)=bB(a,b)/(a+b)$ gives
+$J_3-qJ_4$ the sign of $\sum_{n\ge0}(n+\ell)u_n$, where
+\[
+ \ell=\tfrac92-\delta-\tfrac43(3-\delta)q,\quad u_0=1,\quad
+ \frac{u_{n+1}}{u_n}=
+ \frac{w(n+\tfrac12-\delta)(n+\tfrac32)}
+ {(n+1)(n+\tfrac{11}2-\delta)}.
+\]
+Here $2<\delta<5/2$ and $\ell>0$. For $n\ge2$ the terms are positive
+and their ratio is less than $w$, since $n+1/2-\delta<n$,
+$n(n+1+\ell)\le(n+1)(n+\ell)$ and $3/2<11/2-\delta$.
+Put $T=\sum_{n<60}(n+\ell)u_n$ and $E=(60+\ell)u_{60}/(1-w)$.
+At the lower and upper endpoints the recurrence gives respectively
+$(\lfloor10^{12}T\rfloor,\lfloor10^{12}E\rfloor)=(3,0),(-5,0)$
+by rational arithmetic. The sum lies between $T$ and $T+E$, proving
+existence and the bracket, with $\delta=1+1/(2(q-1))$.
+\end{proof}
+
+Write $Z=Z_{q_\infty}$, $f=f_{\delta_0}$, $c=2\delta_0-1$,
+$\chi=q_\infty-1$ and $\gamma_0=\delta_0\chi=q_\infty-1/2$.
+Then $\beta_0=\delta_0-2$, $\chi_m=\chi/6$ and
+$\gamma_0y f'=u_{q_\infty}(f)$. Since $f=1+r^2$ for $r$ the inverse
+of $r\mapsto r(1+c+r^2)^{c/2}$, $f$ is even and analytic with
+$f''(0)=2(1+c)^{-c}$.
+
+On a fixed closed neck $\mathcal Z$ assume $H>0$ is $C^1_{\widehat t}C^4_s$,
+with a unique nondegenerate minimum $s_c$ in its interior and $H_s\ne0$
+elsewhere on the arc. Set $\Lambda=\operatorname{sgn}(s-s_c)Z(x)$,
+$l^2=mf''(0)/H_{ss}(s_c)$, $l>0$, and $D_\sigma=\Lambda(\sigma,\mathcal Z)$.
+On the time interval in question assume the inverse satisfies
+\begin{equation}\label{sim:slope}
+ \mathcal S=(s(\sigma,\Lambda)-s_c)/l,\qquad
+ 0<a_1\le\mathcal S_\Lambda\le A_1\quad(\Lambda\in D_\sigma).
+\end{equation}
+In fact $s_c$ is $C^1$ by nondegeneracy. Taylor's integral formula
+factors $x-1$ as $(s-s_c)^2$ times a positive function with continuous
+mixed time and space derivative near $s_c$. Hence the signed root has
+a local inverse there, with $s(\sigma,0)=s_c$ and $s_\Lambda(\sigma,0)=l$.
+Away from $s_c$ regular inversion applies, also across the two endpoints.
+
+Put $p=q_b-q_\infty$ and $b=(\delta_0-1)(f-1)/(f+c)$.
+Since $\Lambda f'=(f-1)(f+c)/(\delta_0 f)$, dividing
+\eqref{sim:normalizedlaw} by $f'$ gives $\Lambda_\sigma|_s=V+\widetilde W$, with
+\[
+ V=\gamma_0\Lambda+p\Lambda(1+b),\qquad
+ \widetilde W=(E-E_c)/(mff').
+\]
+The height equation gives $E=H(H_{\widehat t}-1)+T$, so the quotient
+extends differentiably across the simple zero of $f'$.
+Let $M_0,M_1$ be the value and first derivative of
+$\widetilde W\mathcal S_\Lambda$ at zero and put
+$\mathcal W=\widetilde W\mathcal S_\Lambda-M_0-M_1\mathcal S$.
+The inverse label satisfies $s_\sigma=-(V+\widetilde W)s_\Lambda$.
+Evaluation and differentiation at zero give
+$s_{c,\sigma}=-lM_0$ and $(\log l)_\sigma=-(\gamma_0+p+M_1)$.
+Substituting $s=s_c+l\mathcal S$ yields
+\begin{equation}\label{sim:inverse}
+ \mathcal S_\sigma+V\mathcal S_\Lambda=(\gamma_0+p)\mathcal S-\mathcal W .
+\end{equation}
+
+\section{Scalar stability in the signed coordinate}\label{sim:stability}
+
+With $\psi=f^{-3}-q_\infty f^{-4}$,
+$j=\int_{\mathbb R} f^{-4}$ and
+$\mathfrak E=m^3\int(E-E_c)H^{-4}\,ds$, the period constraint gives
+\begin{equation}\label{sim:tension}
+ p=\frac{\int (x^{-3}-q_\infty x^{-4})\,ds+\mathfrak E}{\int x^{-4}\,ds}.
+\end{equation}
+Its linear response to the chart displacement has kernel
+\begin{equation}\label{sim:kernel}
+ k(v)=j^{-1}\int_{\mathbb R}\Lambda\psi'(\Lambda)b(e^{-\gamma_0 v}\Lambda)\,d\Lambda .
+\end{equation}
+
+\begin{lemma}\label{sim:gain-analytic}
+For some \(0<\mu\le1/100\) the response satisfies
+\(\mathcal K_\mu:=\int_0^\infty e^{\mu v}|k(v)|\,dv<1\).
+\end{lemma}
+\begin{proof}
+By \eqref{sim:consistency} and integration by parts,
+\(\Lambda\psi'\,d\Lambda\) has zero mass. Its density in \(x=f\) on
+the positive branch is \((4q_\infty-3x)Z(x)x^{-5}\). Subtracting
+\(b(e^{-\gamma_0v}Z(4q_\infty/3))\) in \eqref{sim:kernel} gives
+\(k\le0\) since \(b\) increases in \(|\Lambda|\).
+Use the probability density \(P\propto Zx^{-5}\) from the selection
+proof. Its mean is \(t=4q_\infty/3\), and \(j=8\int Zx^{-5}\,dx\).
+Consequently \(\mathcal K_0=\tfrac34\operatorname{Cov}(x,w)\), where
+\(w(x)=\int_0^\infty b(e^{-\gamma_0v}Z(x))\,dv\).
+Changing variable to \(f(e^{-\gamma_0v}Z(x))\), whose speed is
+\(-\chi(x-1)(x+c)/x\) at \(x\), gives \(w'(x)=A x/(x+c)^2\),
+\(A=(\delta_0-1)/\chi=(c-1)^2/2\). In particular \(w=O(\log x)\)
+at infinity, justifying the interchange of integrals above.
+
+Put \(d=3-\delta_0\), \(U=x/(x+c)\), \(G=x(x-1)\).
+The logarithmic derivative of \(P\) gives
+\((GP)'/P=4-dx-c(c+1)U/2\). Integration against \(1\) and \(w\)
+has zero boundary terms since \(GP=O(x^{-d})\) at infinity and
+vanishes at one. With \(z=\mathbb E U\) this gives
+\[
+ z=\frac{2(4-dt)}{c(c+1)}
+   =\frac{4(c+3)(c-2)}{3c(c-1)(c+1)}\ge\tfrac13,\qquad
+ d\operatorname{Cov}(x,w)\le\mathbb E[G w']=A\mathbb E[(x-1)U^2].
+\]
+The first inequality is \((c-3)(8+c-c^2)\ge0\) on
+\(10/3<c<67/20\), and the second uses the nonnegative covariance
+of the increasing functions \(U,w\). Since \((x+c)U^2=x-cU\),
+Jensen gives
+\(\mathbb E[(x-1)U^2]\le t-cz-(c+1)z^2\le40/21-10/9-13/27=59/189\).
+Now \(3A/(4d)<8/3\) on the same \(c\)-range, so \(\mathcal K_0<5/6\).
+For \(0<h<3/\delta_0-1\), \(b(u)\lesssim |u|^h\) and
+\(\int|\Lambda|^h|\Lambda\psi'|\,d\Lambda<\infty\) by the profile equation.
+Thus \(k(v)=O(e^{-h\gamma_0v})\) and \(\mathcal K_\mu\to\mathcal K_0\)
+as \(\mu\downarrow0\).
+\end{proof}
+
+Fix this \(\mu\), and put \(\eta_0=3/200,\ a=3\delta_0/20,\ \vartheta=\mu/\gamma_0\).
+Let $D_\sigma$ denote the signed image of the fixed neck, with
+$[-L_h,L_h]\subset D_0\subset[-L_b,L_b]$, $L_h\ge e^{a+1}$.
+Write $\langle y\rangle=(1+y^2)^{1/2}$. Assume $H\ge c_0>0$ off the neck
+and the following continuous forcing bounds:
+\begin{equation}\label{sim:forcing}
+ \begin{aligned}
+ |M_0|+|M_1|&\le\epsilon_M e^{-\kappa\sigma},&
+ |\mathfrak E|/l&\le\epsilon_Ie^{-\kappa_I\sigma},\\
+ |\mathcal W|&\le\epsilon_W e^{-\kappa\sigma}|\Lambda|
+       \min(|\Lambda|,1)^\alpha\langle\Lambda\rangle^\theta .
+ \end{aligned}
+\end{equation}
+Here $\vartheta<\alpha<1$, $\vartheta<\theta<\nu=3/\delta_0-1$,
+$\kappa>\theta\gamma_0$ and $\kappa_I\ge\mu$. Put
+\begin{align}
+ a_W&=a_1^{-1}\left(\epsilon_M(1+A_1)/\kappa+
+ \frac{2^{\theta/2}\epsilon_W(e^{a+1}L_b)^\theta}{\kappa-\theta\gamma_0}
+               \right),\label{sim:edge}\\
+ \mathcal D&=d_0+\epsilon_W+\epsilon_I+
+       \frac{S m(0)^3}{l(0)c_0^3}+L_h^{\vartheta-\nu},\qquad
+ d_0=\sup_{0<|\Lambda|\le L_h}
+       \frac{|\mathcal S_\Lambda(0,\Lambda)-1|}{|\Lambda|^\vartheta}.
+ \label{sim:small-data}
+\end{align}
+
+\begin{proposition}\label{sim:forced}
+There are $\eta_p\in(0,3\mu/20]$ depending only on the profile, and
+$d_*>0$ depending also on the forcing exponents and slope bounds
+$a_1,A_1$, with the following property. Under the chart hypotheses
+of \eqref{sim:inverse}, \eqref{sim:slope} and the preceding assumptions,
+$\epsilon_M\le\kappa/2$, $a_W<1$, $\mathcal D<d_*$ imply
+$|p(\sigma)|\le\Theta\eta_pe^{-\mu\sigma}$ with
+$\Theta=(1+\mathcal K_\mu)/2<1$. On the whole half-line,
+$\widehat T=\int_0^\infty m\,d\sigma<\infty$ and, with
+$\widehat\tau=\widehat T-\widehat t$, there are $s_*$ and $\lambda_L>0$ such that
+\[
+ m/\widehat\tau\to\chi,\qquad l/\widehat\tau^{\delta_0}\to\lambda_L,\qquad
+ |s_c-s_*|=O(le^{-\kappa\sigma}),\qquad H(s_c+ly,\widehat t)/m\to f(y)
+\]
+locally uniformly in $y$ for the last limit.
+\end{proposition}
+\begin{proof}
+While $|p|\le\eta_pe^{-\mu\sigma}$, a trajectory of $V$ ending at $\Lambda$
+satisfies $|\Lambda_r|\le e^ae^{-\gamma_0(\sigma-r)}|\Lambda|$, since
+$|1+b|\le\delta_0$. The physical endpoints also feel $\widetilde W$.
+For $1\le|\Lambda|\le e^{\gamma_0r+a+1}L_b$, the identity
+$\widetilde W=(\mathcal W+M_0+M_1\mathcal S)/\mathcal S'$ and
+\eqref{sim:forcing} bound the time integral of
+$|\widetilde W/\Lambda|$ there by $a_W$. Integration of the endpoint
+logarithm therefore gives
+$e^{\gamma_0r-a-a_W}L_h\le|\Lambda_{\pm}(r)|
+\le e^{\gamma_0r+a+a_W}L_b$. These strict improvements exclude first exit
+through either provisional bound. Thus the $V$-flow of
+$[-e^{-2a-a_W}L_h,e^{-2a-a_W}L_h]$ stays inside $D_r$.
+Call its image $D'_r$. Both ends have modulus at least
+$Y_r=e^{\gamma_0r-3a-1}L_h$.
+
+On $D'_\sigma$ put $F=\mathcal S/\Lambda-1$, with its continuous value
+at zero, and let
+\[
+ B(\sigma,\Lambda)=\int_0^\sigma p(r)b(e^{-\gamma_0(\sigma-r)}\Lambda)\,dr .
+\]
+This is the linear response along unperturbed trajectories.
+Since $|b(u)|+|ub'(u)|\le C\min(1,u^2)$ (indeed $ub'=2b/f$),
+substitution $u=e^{-\gamma_0v}|\Lambda|$ bounds $|B|+|\Lambda B_\Lambda|$
+by $C\eta_pe^{-\mu\sigma}|\Lambda|^\vartheta$:
+the remaining integral is $\gamma_0^{-1}\int_0^\infty\min(1,u^2)u^{-1-\vartheta}\,du$.
+Writing $D_V=\partial_\sigma+V\partial_\Lambda$, equation \eqref{sim:inverse} gives
+\[
+ (D_V+pb)(F+B)=-\mathcal W/\Lambda+
+       p\{b B+\Lambda(1+b) B_\Lambda\}.
+\]
+The integrating factor on any time interval is bounded above and below
+since $\int |pb|\le3(\delta_0-1)/20$. The initial term is bounded by
+$d_0|\Lambda_0|^\vartheta$ by integration of the initial slope defect.
+Along the trajectory,
+$e^{-\mu r}|\Lambda_r|^\vartheta\le C e^{-\mu\sigma}|\Lambda|^\vartheta$,
+and the quadratic source has the additional factor $|p(r)|$ of
+integral at most $\eta_p/\mu$. The forcing is bounded by
+$C\epsilon_W e^{-\kappa r}(|\Lambda_r|^\vartheta+|\Lambda_r|^\theta)$:
+here $\alpha>\vartheta$, $\theta>\vartheta$ and $\kappa>\theta\gamma_0$.
+Integrating yields
+\begin{equation}\label{sim:variation}
+ |F+B|\le e^{-\mu\sigma}\big(C_0\eta_p^2|\Lambda|^\vartheta+
+     C(d_0+\epsilon_W)\langle\Lambda\rangle^\theta\big).
+\end{equation}
+Here $C_0$ depends only on the profile and $C$ may also use the fixed
+slopes and exponents.
+
+For $g=\psi$ or $f^{-4}$, integration of $ds/l=(1+(\Lambda F)')\,d\Lambda$
+on $D'_\sigma$ gives $\int g+[g\Lambda F]-\int\Lambda g'F$ there.
+By the profile equation, $|g|+|\Lambda g'|\le C_0\langle\Lambda\rangle^{-1-\nu}$.
+Thus \eqref{sim:variation} is integrable against $|\Lambda g'|$.
+The endpoint terms, the remaining neck, and the omitted tails of $\int g$
+cost $C Y_\sigma^{-\nu}$ since $|\mathcal S'|,|F|\le 1+A_1$.
+Extending the linear term $\int\Lambda g' B$ to the line costs
+$C_0\eta_pe^{-\mu\sigma}Y_\sigma^{\vartheta-\nu}$. For $g=\psi$ the
+unperturbed integral vanishes, and the linear term is $j(k*p)(\sigma)$.
+Outside the neck $|x^{-3}-q_\infty x^{-4}|\le x^{-3}$ and the integral
+divided by $l$ is at most $Sm^3/(lc_0^3)$. The modulation laws give
+\[
+ m^3/l=(m(0)^3/l(0))
+       \exp[-\nu\gamma_0\sigma-2\textstyle\int_0^\sigma p+\int_0^\sigma M_1].
+\]
+Since $\nu\gamma_0>\mu$ and $\int |M_1|\le1/2$, the exterior and tail
+errors in the numerator cost at most $C\mathcal D e^{-\mu\sigma}$.
+For the denominator it suffices to retain the integral on $D'_\sigma$.
+Consequently \eqref{sim:tension} gives
+\[
+ e^{\mu\sigma}|p|\le
+ \frac{j\mathcal K_\mu\eta_p+C_0\eta_p^2+C\mathcal D}
+      {j-C_0\eta_p-C\mathcal D}.
+\]
+Choose $\eta_p$ small, then $d_*$ small, to make this less than $\Theta\eta_p$.
+At time zero both trajectory integrals vanish, so the same comparison
+starts with numerator $C\mathcal D$ and denominator $j-C\mathcal D$,
+without assuming a bound on $p(0)$. Continuity closes the estimate.
+
+Finally $(\log m)_\sigma=-\chi-p$ and
+$(\log l)_\sigma=-\delta_0\chi-p-M_1$ with integrable errors.
+Thus $me^{\chi\sigma}$ and $le^{\delta_0\chi\sigma}$ have positive
+limits. Integration of $m$ gives $\widehat\tau\sim m/\chi$, and
+integration of $s_{c,\sigma}=-lM_0$ gives the claimed drift.
+On each compact signed interval $F\to0$ by \eqref{sim:variation}.
+The uniform slope bounds pass this convergence to the inverse chart,
+which proves the profile limit.
+\end{proof}

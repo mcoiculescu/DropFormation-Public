@@ -1,0 +1,189 @@
+\documentclass[11pt]{article}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage[margin=1.15in]{geometry}
+\usepackage{microtype}
+\usepackage[hidelinks,bookmarksdepth=2]{hyperref}
+\hypersetup{pdftitle={Self-Similar Pinch-Off for Axisymmetric Stokes Flow},
+            pdfauthor={}}
+
+\newtheorem{theorem}{Theorem}[section]
+\newtheorem{lemma}[theorem]{Lemma}
+\newtheorem{proposition}[theorem]{Proposition}
+\newtheorem{corollary}[theorem]{Corollary}
+\theoremstyle{definition}
+\newtheorem{definition}[theorem]{Definition}
+\theoremstyle{remark}
+\newtheorem{remark}[theorem]{Remark}
+\newcommand{\R}{\mathbb R}
+\newcommand{\T}{\mathbb T}
+
+\title{Self-Similar Pinch-Off for Axisymmetric Stokes Flow}
+\author{\mbox{}}
+\date{December 4, 2026\\[2pt]\small Working draft}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+We consider the evolution of a periodic axisymmetric thread driven by
+surface tension in the Stokes regime. We prove that an open set of slender initial profiles pinches off in finite time. The minimum radius vanishes linearly, and the rescaled
+interface converges to the similarity profile of the viscous thread
+equation on an axial scale of order \((T_*-t)^{\beta_0}\), where
+\(\beta_0\) is approximately \(0.17487\). The interface converges smoothly
+and remains positive away from the pinch point. The argument uses an
+exact reduction along volume labels, a stability estimate for the
+one-dimensional profile, and estimates for the error between the
+reduced and exact equations.
+\end{abstract}
+
+\setcounter{tocdepth}{1}
+\tableofcontents
+
+\section{Introduction}
+
+In the slender-thread model of Papageorgiou \cite{Papageorgiou}, the
+radius and axial length shrink at different rates. The tension
+constraint selects their exponents. Eggers obtained the profile and
+its linear stability in volume labels \cite[\S\S II, IV, V]{Eggers2012}.
+See also \cite[Chapter~7]{EggersFontelos}. We prove convergence to this
+profile for the free-boundary Stokes equations. The main issue is to
+control the effect of the full three-dimensional flow in a shrinking neck.
+
+Let \(L>0\) and \(\mathbb T_L=\mathbb R/L\mathbb Z\). For a positive
+profile \(h=h(z,t)\) write
+\[
+ \Omega_h=\{(x_1,x_2,z)\in\mathbb R^2\times\mathbb T_L:
+                    x_1^2+x_2^2<h(z,t)^2\},
+ \qquad \Sigma_h=\partial\Omega_h.
+\]
+Let \(\eta>0\) be the viscosity and \(\gamma>0\) the surface tension.
+At each time we solve
+\begin{equation}\label{eq:stokes}
+ \begin{aligned}
+ -\eta\Delta u+\nabla p&=0,\qquad \nabla\cdot u=0 &&\text{in }\Omega_h,\\
+ (-pI+2\eta D(u))n&=-\gamma\kappa_h n &&\text{on }\Sigma_h,\\
+ \int_{\Omega_h}u_z\,dx&=0 .
+ \end{aligned}
+\end{equation}
+Here \(D(u)=(\nabla u+\nabla u^{\mathsf T})/2\), \(n\) is the outward
+unit normal, and
+\[
+ \kappa_h=\frac{1}{h\sqrt{1+h_z^2}}
+                  -\frac{h_{zz}}{(1+h_z^2)^{3/2}}.
+\]
+The velocity is axisymmetric and has zero swirl. The exterior has zero
+stress, and the integral condition fixes the constant axial velocity.
+The interface satisfies
+\begin{equation}\label{eq:kinematic}
+ \partial_t h=u_r(h(z,t),z,t)-h_z(z,t)u_z(h(z,t),z,t).
+\end{equation}
+For integers \(k\ge0\) and \(0<\alpha<1\), the little H\"older space
+\(c^{k,\alpha}(\mathbb T_L)\) is the closure of \(C^\infty(\mathbb T_L)\)
+in \(C^{k,\alpha}(\mathbb T_L)\). We also write \(c^{k+\alpha}=c^{k,\alpha}\).
+The instantaneous solution is understood in the periodic classical
+traction class. In particular the velocity and pressure are
+\(C^{2,\alpha}\) and \(C^{1,\alpha}\), respectively, when
+\(h\in c^{3,\alpha}\). The normalized \(H^1\times L^2\) weak solution
+agrees with the classical solution by Lemma~\ref{evo:augmented}.
+The classical solution is unique in the class
+\(u\in C^1(\overline\Omega_h)\cap C^2(\Omega_h)\),
+\(p\in C^0(\overline\Omega_h)\cap C^1(\Omega_h)\).
+
+\subsection{The result}
+
+For \(2<\delta<3\), let \(f_\delta\) be the even function on \(\R\) with
+values in \([1,\infty)\) determined by
+\[
+ |y|=(f_\delta(y)-1)^{1/2}(f_\delta(y)+2\delta-1)^{(2\delta-1)/2}.
+\]
+Let \(\delta_0\) be the solution of
+\begin{equation}\label{eq:consistency}
+ \frac{\displaystyle\int_{\R} f_{\delta_0}(y)^{-3}\,dy}
+      {\displaystyle\int_{\R} f_{\delta_0}(y)^{-4}\,dy}
+      =\frac{2\delta_0-1}{2(\delta_0-1)} .
+\end{equation}
+Proposition~\ref{sim:root} proves uniqueness. A finite recurrence in
+rational arithmetic gives
+\[
+ 2.1748717006384<\delta_0<2.1748717006661 .
+\]
+Set \(\beta_0=\delta_0-2\), \(\chi_m=1/(12(\delta_0-1))\) and
+\(v_\eta=\gamma/\eta\). The Eulerian profile \(\Phi\) is defined by
+\begin{equation}\label{eq:eulerian-profile}
+ \Phi(\xi(y))=\chi_m f_{\delta_0}(y),\qquad
+ \xi(y)=\chi_m^{-2}\int_0^y f_{\delta_0}(y')^{-2}\,dy'.
+\end{equation}
+The coordinate \(\xi\) is increasing and maps the whole line onto
+itself, since \(f_{\delta_0}(y)\sim |y|^{1/\delta_0}\) at infinity and
+\(\delta_0>2\).
+
+\begin{theorem}\label{thm:main}
+Fix \(L,\eta,\gamma>0\). For each \(s\geq12\), there exists a nonempty
+open set \(\mathcal U\) of positive profiles in \(H^s(\mathbb T_L)\)
+with the following properties. For every \(h_0\in\mathcal U\), there
+exists \(T_*<\infty\) such that, for every \(0<\alpha<1\), the problem
+\eqref{eq:stokes}--\eqref{eq:kinematic} has a positive solution with
+initial datum \(h_0\) and
+\[
+ h\in C([0,T_*);c^{3,\alpha}(\mathbb T_L))
+    \cap C^1([0,T_*);c^{2,\alpha}(\mathbb T_L))
+    \cap C^\infty((0,T_*)\times\mathbb T_L).
+\]
+The solution is unique in the indicated time
+continuity and differentiability class, and \(T_*\) is its maximal
+positive existence time for each \(\alpha\).
+
+As \(t\uparrow T_*\),
+\[
+ \min h(\cdot,t)=\chi_m v_\eta(T_*-t)(1+o(1)).
+\]
+There are \(z_*\in\mathbb T_L\) and \(\lambda>0\) such that, for each
+\(K>0\),
+\[
+ \sup_{|\xi|\leq K}
+ \left|
+ \frac{h(z_*+\lambda(T_*-t)^{\beta_0}\xi,t)}{v_\eta(T_*-t)}
+                  -\Phi(\xi)
+ \right|\longrightarrow 0 .
+\]
+On \(\mathbb T_L\setminus\{z_*\}\) the profiles converge in
+\(C^\infty_{\mathrm{loc}}\) to a strictly positive limit.
+\end{theorem}
+
+\paragraph{Outline of the proof.}
+The fixed period determines a scalar tension. In volume labels its
+linear response about the similarity profile has norm less than one.
+The remaining forcing comes from the three-dimensional Stokes solve.
+We estimate it on windows whose length and time are both comparable
+to the local radius. One derivative of smoothing on these windows
+recovers the high derivatives needed in the forcing estimate.
+
+The fourth derivative must also have a uniform spatial modulus of
+continuity. We compare it at two fixed volume labels. If the modulus
+were first attained at arbitrarily small slenderness, a rescaling
+would give a linear evolution on a cylinder. Its Fourier symbol is
+positive away from zero by an identity for the two modified Bessel
+functions of the cylinder. The resulting evolution stays bounded
+while the scalar radius equation supplies damping. Together they exclude a nonzero limiting increment.
+Section~\ref{asm:bootstrap} closes the estimates and locates the
+profile at a fixed Eulerian point.
+
+\input{reduction}
+\input{similarity}
+\input{stokes-estimates}
+\input{proof-forcing}
+\input{proof-evolution}
+\input{proof-bootstrap}
+\clearpage
+\appendix
+\input{proof-analytic-inputs}
+\input{proof-elliptic}
+\input{proof-window}
+\input{proof-famp}
+\input{proof-far}
+\input{proof-hierarchy}
+\input{proof-bootstrap-support}
+\input{proof-exterior}
+\input{references}
+
+\end{document}

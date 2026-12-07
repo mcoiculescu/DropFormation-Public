@@ -1,0 +1,35 @@
+printed_number	kind	pdf_page	tex_label	tex_label_aliases	tex_source	tex_line	lean_module	lean_file
+1.1	theorem	3	thm:main		reference/manuscript/stokes-pinch-off.tex	120	DropFormation.Manuscript.S01.Theorem01	formalization/DropFormation/Manuscript/S01/Theorem01.lean
+2.1	proposition	4	red:exact		reference/manuscript/reduction.tex	15	DropFormation.Manuscript.S02.Prop01	formalization/DropFormation/Manuscript/S02/Prop01.lean
+3.1	proposition	5	sim:root		reference/manuscript/similarity.tex	29	DropFormation.Manuscript.S03.Prop01	formalization/DropFormation/Manuscript/S03/Prop01.lean
+4.1	lemma	6	sim:gain-analytic		reference/manuscript/similarity.tex	123	DropFormation.Manuscript.S04.Lemma01	formalization/DropFormation/Manuscript/S04/Lemma01.lean
+4.2	proposition	7	sim:forced		reference/manuscript/similarity.tex	190	DropFormation.Manuscript.S04.Prop02	formalization/DropFormation/Manuscript/S04/Prop02.lean
+5.1	proposition	8	red:local-closure		reference/manuscript/stokes-estimates.tex	30	DropFormation.Manuscript.S05.Prop01	formalization/DropFormation/Manuscript/S05/Prop01.lean
+5.2	theorem	9	win:statement		reference/manuscript/stokes-estimates.tex	65	DropFormation.Manuscript.S05.Theorem02	formalization/DropFormation/Manuscript/S05/Theorem02.lean
+6.1	proposition	10	forcing:bounds		reference/manuscript/proof-forcing.tex	7	DropFormation.Manuscript.S06.Prop01	formalization/DropFormation/Manuscript/S06/Prop01.lean
+7.1	proposition	10	hier:lwp		reference/manuscript/proof-evolution.tex	6	DropFormation.Manuscript.S07.Prop01	formalization/DropFormation/Manuscript/S07/Prop01.lean
+7.2	lemma	10	evo:augmented		reference/manuscript/proof-evolution.tex	23	DropFormation.Manuscript.S07.Lemma02	formalization/DropFormation/Manuscript/S07/Lemma02.lean
+7.3	lemma	13	evo:cmr		reference/manuscript/proof-evolution.tex	198	DropFormation.Manuscript.S07.Lemma03	formalization/DropFormation/Manuscript/S07/Lemma03.lean
+8.1	proposition	15	boot:improvement		reference/manuscript/proof-bootstrap.tex	64	DropFormation.Manuscript.S08.Prop01	formalization/DropFormation/Manuscript/S08/Prop01.lean
+A.1	lemma	18	an:divergence		reference/manuscript/proof-analytic-inputs.tex	3	DropFormation.Manuscript.AppA.Lemma01	formalization/DropFormation/Manuscript/AppA/Lemma01.lean
+A.2	lemma	18	an:korn		reference/manuscript/proof-analytic-inputs.tex	46	DropFormation.Manuscript.AppA.Lemma02	formalization/DropFormation/Manuscript/AppA/Lemma02.lean
+A.3	lemma	18	an:trace		reference/manuscript/proof-analytic-inputs.tex	68	DropFormation.Manuscript.AppA.Lemma03	formalization/DropFormation/Manuscript/AppA/Lemma03.lean
+A.4	lemma	19	an:bessel		reference/manuscript/proof-analytic-inputs.tex	80	DropFormation.Manuscript.AppA.Lemma04	formalization/DropFormation/Manuscript/AppA/Lemma04.lean
+A.5	lemma	19	an:stokes		reference/manuscript/proof-analytic-inputs.tex	101	DropFormation.Manuscript.AppA.Lemma05	formalization/DropFormation/Manuscript/AppA/Lemma05.lean
+B.1	lemma	24	el:c51		reference/manuscript/proof-elliptic.tex	193	DropFormation.Manuscript.AppB.Lemma01	formalization/DropFormation/Manuscript/AppB/Lemma01.lean
+C.1	proposition	25	win:operator-estimates		reference/manuscript/proof-window.tex	29	DropFormation.Manuscript.AppC.Prop01	formalization/DropFormation/Manuscript/AppC/Prop01.lean
+C.2	lemma	25	win:lin:decay		reference/manuscript/proof-window.tex	53	DropFormation.Manuscript.AppC.Lemma02	formalization/DropFormation/Manuscript/AppC/Lemma02.lean
+C.3	lemma	26	win:lin:inf		reference/manuscript/proof-window.tex	96	DropFormation.Manuscript.AppC.Lemma03	formalization/DropFormation/Manuscript/AppC/Lemma03.lean
+C.4	lemma	27	win:lin:kernel	win:multiplier	reference/manuscript/proof-window.tex	142	DropFormation.Manuscript.AppC.Lemma04	formalization/DropFormation/Manuscript/AppC/Lemma04.lean
+C.5	lemma	27	win:lin:evolution		reference/manuscript/proof-window.tex	173	DropFormation.Manuscript.AppC.Lemma05	formalization/DropFormation/Manuscript/AppC/Lemma05.lean
+C.6	lemma	27	win:lin:localization		reference/manuscript/proof-window.tex	198	DropFormation.Manuscript.AppC.Lemma06	formalization/DropFormation/Manuscript/AppC/Lemma06.lean
+D.1	lemma	30	famp:propagator		reference/manuscript/proof-famp.tex	13	DropFormation.Manuscript.AppD.Lemma01	formalization/DropFormation/Manuscript/AppD/Lemma01.lean
+D.2	lemma	31	famp:freeze		reference/manuscript/proof-famp.tex	80	DropFormation.Manuscript.AppD.Lemma02	formalization/DropFormation/Manuscript/AppD/Lemma02.lean
+E.1	lemma	32	far:lemma		reference/manuscript/proof-far.tex	44	DropFormation.Manuscript.AppE.Lemma01	formalization/DropFormation/Manuscript/AppE/Lemma01.lean
+F.1	proposition	36	boot:data-open		reference/manuscript/proof-bootstrap-support.tex	3	DropFormation.Manuscript.AppF.Prop01	formalization/DropFormation/Manuscript/AppF/Prop01.lean
+F.2	lemma	37	boot:envelope		reference/manuscript/proof-bootstrap-support.tex	118	DropFormation.Manuscript.AppF.Lemma02	formalization/DropFormation/Manuscript/AppF/Lemma02.lean
+F.3	lemma	38	boot:frame-slice		reference/manuscript/proof-bootstrap-support.tex	154	DropFormation.Manuscript.AppF.Lemma03	formalization/DropFormation/Manuscript/AppF/Lemma03.lean
+F.4	lemma	38	boot:closure-recovery		reference/manuscript/proof-bootstrap-support.tex	179	DropFormation.Manuscript.AppF.Lemma04	formalization/DropFormation/Manuscript/AppF/Lemma04.lean
+F.5	lemma	39	boot:tc		reference/manuscript/proof-bootstrap-support.tex	227	DropFormation.Manuscript.AppF.Lemma05	formalization/DropFormation/Manuscript/AppF/Lemma05.lean
+F.6	lemma	39	boot:tc-limit		reference/manuscript/proof-bootstrap-support.tex	261	DropFormation.Manuscript.AppF.Lemma06	formalization/DropFormation/Manuscript/AppF/Lemma06.lean
+G.1	proposition	40	ext:eulerian-limit		reference/manuscript/proof-exterior.tex	16	DropFormation.Manuscript.AppG.Prop01	formalization/DropFormation/Manuscript/AppG/Prop01.lean

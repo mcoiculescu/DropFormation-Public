@@ -1,0 +1,96 @@
+\section{The closure and the moving windows}\label{red:closure}
+
+Normalize \(\eta=\gamma=1\). Write \(a_j=h^{j-1}\partial_z^jh\),
+\(\vartheta=T/h\), \(\mathcal D=h\partial_z\) and \(w=(1+h_z^2)^{1/2}\).
+One differentiation raises the weight of a monomial by one if \(a_j\)
+has weight \(j\), since
+\begin{equation}\label{red:jet}
+ \mathcal D a_j=(j-1)a_1a_j+a_{j+1},\qquad
+ \mathcal D\vartheta=-a_1\vartheta,\qquad
+ \mathcal D(w^{-1})=-a_1a_2w^{-3}.
+\end{equation}
+The second-order closure and its remainder are
+\begin{equation}\label{red:closure2}
+ E_2^*=\tfrac14\big((3h+T)h h_{zz}+(h-3T)h_z^2\big),\qquad R=E-E_2^* .
+\end{equation}
+In volume labels \(h_z=H^2 H_s\), giving
+\(4E_2^*=(3H+T)H^5H_{ss}+(7H-T)H^4H_s^2\).
+If a divergence-free comparison field has the same section force, let
+\(W\) be the velocity difference and \(m_W\) the section mean of \(W_z\).
+Integrating the divergence over a section gives
+\begin{equation}\label{red:trace}
+ E-E_a=-3h^2\partial_z m_W=6h[W_r-h_z(W_z-m_W)]_{r=h}.
+\end{equation}
+
+For \(h_0=h(z_0)\), set \(d=|\int_{z_0}^z h^{-1}\,dz|\) on the lift and
+\(s_{\nu,k}=\max_{j\le k,\,j\ge1}|a_j|^{1/\min(j,\nu)}\).
+Write \(A_{\mu,k}^{(x)}=\sup_{\R}e^{-\mu d/4}(1+|\vartheta|)s_{\nu,k}^x\)
+and \(B_k^{(x)}=\sup_{|z-z_0|\le h_0}(1+|\vartheta|)s_{\nu,k}^x\).
+
+\begin{proposition}\label{red:local-closure}
+Fix \(4<\nu<5\), \(0<\alpha_5<1\) and \(0<\mu\le\mu_C\), the rate
+in \eqref{el:sv-energy}. Suppose \(h>0\) is periodic and \(C^6\),
+and \(C^{10}\) on \(|z-z_0|\le h_0\). If \(s_{\nu,6}\) globally and
+\(s_{\nu,10}\) on this interval are sufficiently small in terms of
+\(\mu,\alpha_5\), then, for \(0\le j\le4\),
+\[
+ |\mathcal D^j(R/h)(z_0)|\le C\big(\mu^{-1/2}A_{\mu,6}^{(\nu)}
+                      + B_{10}^{(\min(4+j,\nu))}\big).
+\]
+On the concentric half-interval, differences at \(j=4\) gain the
+additional factor \((|z-z'|/h_0)^{\alpha_5}\).
+\end{proposition}
+\begin{proof}
+Use the comparison \eqref{el:closure-comparison} of weight five.
+Its closure differs from \(E_2^*\) by \(h\) times a polynomial of
+weight four. Formula \eqref{red:jet} raises the weight at each step,
+including one more derivative for the local H\"older bound.
+\end{proof}
+
+\subsection{Derivatives on the radius time scale}\label{red:regularity}\label{win:window-conditions}
+
+Follow \(Z'=\bar v(Z,t)\) through \((z_0,t_0)\). In the frame
+\begin{equation}\label{red:window}
+ \zeta=(z-Z(t))/h_0,\qquad \tau=(t-t_0)/h_0,\qquad b=h/h_0,
+ \qquad h_0=h(z_0,t_0),
+\end{equation}
+subtract \(Z'e_z\) from the velocity. Set \(r_0=b(0,\tau)\),
+\(\widetilde T=T/h_0\), \(e=(\widetilde T-r_0)/(3r_0^2)\).
+The cylinder field \(U=e(-x'/2,\zeta)\) has the prescribed force
+\(\pi\widetilde T\) at pressure \(r_0^{-1}-e\). The strain bound is
+\begin{equation}\label{red:window-energy}
+ \int_{|\zeta|<M,\,|x'|<b}|\nabla\widetilde u-\nabla U|^2
+                 \le K_E M^3\epsilon^2 .
+\end{equation}
+\begin{theorem}[Derivatives on moving windows]\label{win:statement}
+Consider a positive periodic Stokes evolution on \([0,t_b]\), smooth at
+positive times, with \(h\in C([0,t_b];C^{10+\alpha})\), \(0<\alpha<1\).
+Give each centre a positive continuous scale \(u\). For fixed
+\(A,K,K_E,B_D\ge1\) there are \(M_2,C,\epsilon_0>0\) with the following property.
+At every centre, including \(t_0=0\), set \(\epsilon=u(z_0,t_0)\le\epsilon_0\).
+On its window \(|\zeta|\le M\), \(-\min(1,t_0/h_0)\le\tau\le0\), suppose
+\(M_2\log(1/\epsilon)\le M\le2M_2\log(1/\epsilon)\),
+\(A^{-1}\epsilon\le u\le A\epsilon\), and
+\begin{enumerate}
+\item[(D1)] \(1/2\le b\le2\).
+\item[(D2)] \(|\partial_\zeta^j b|\le\epsilon^j\) for \(1\le j\le4\), and the spatial
+\(\alpha\)-seminorm of \(\partial_\zeta^4 b\) on pairs at distance at most one is at most \(\epsilon^{4+\alpha}\).
+\item[(D3)] \(\widetilde T\) is measurable with \(|\widetilde T|\le K\).
+\item[(D4)] The strain satisfies \eqref{red:window-energy}.
+\end{enumerate}
+When \(t_0<h_0\), assume also that
+\begin{equation}\label{win:data:initial}
+ |\partial_\zeta^j b(\zeta,-t_0/h_0)|\le B_D\epsilon^{4+\alpha}
+ \qquad (|\zeta|\le M,\ 5\le j\le11).
+\end{equation}
+Then
+\begin{equation}\label{red:window-output}
+ |\partial_\zeta^j b(0,0)|=|a_j(z_0,t_0)|\le C\epsilon^{\min(j,4+\alpha)}
+ \qquad(1\le j\le10).
+\end{equation}
+Only \(\epsilon_0\) depends on \(K_E\).
+\end{theorem}
+
+Appendix~\ref{win:section} proves the theorem by applying one derivative
+of smoothing to the ninth differentiated equation. Interpolation
+controls the intervening orders.

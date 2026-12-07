@@ -1,0 +1,79 @@
+\section{Volume labels and axial force}
+\label{red:section}
+
+Write $D(z,t)=\{x'\in\mathbb R^2:|x'|<h(z,t)\}$,
+$w=(1+h_z^2)^{1/2}$ and $\sigma=-pI+2\eta D(u)$.
+Let $Q=\int_{D(z,t)}u_z\,dx'$ and $\bar v=Q/(\pi h^2)$. Define the force
+and error by
+\begin{align}
+ F(z,t)&=\int_{D(z,t)}\sigma_{zz}\,dx'+2\pi\gamma h/w,
+       &T&=F/\pi,\\
+ E(z,t)&=T-\gamma h-3\eta h^2\partial_z\bar v.
+ \label{red:error}
+\end{align}
+
+\begin{proposition}\label{red:exact}
+Consider a positive classical solution of \eqref{eq:stokes}--\eqref{eq:kinematic} on a time interval, with
+$h$ jointly $C^1$ and $h(\cdot,t)\in C^2$. Assume the volume mean of
+$u_z$ is zero at each time. Then
+\[
+ F_z=0,\qquad \partial_t(h^2)+\partial_z(h^2\bar v)=0 .
+\]
+There is a label coordinate $s=s(z,t)$ with $s_z=h^2$ and
+$s_t+\bar v s_z=0$. It satisfies $s(z+L,t)=s(z,t)+S$ for the constant
+$S=\int_0^L h^2\,dz$. Let $z=z(s,t)$ be the inverse, and put
+$H=h\circ z$ and $\widehat E=E\circ z$. Then
+\begin{align}
+ \partial_t H &=\frac{\gamma}{6\eta}
+   \left(1-\frac{T-\widehat E}{\gamma H}\right),\\
+ L &= \int_0^S H^{-2}\,ds, &
+ T &= \frac{\displaystyle\gamma\int_0^S H^{-3}\,ds+
+                     \int_0^S\widehat E H^{-4}\,ds}
+              {\displaystyle\int_0^S H^{-4}\,ds}.
+ \label{red:period}
+\end{align}
+\end{proposition}
+
+\begin{proof}
+Apply the divergence theorem to $u$ on a slab of the liquid. The
+kinematic condition is $u\cdot n=h_t/w$, while the lateral area
+element is $hw\,d\theta\,dz$. It follows that
+$Q_z=-2\pi h h_t$, giving the mass equation and the constancy of $S$.
+For the force, $\sigma e_z$ is divergence free and
+$(\sigma n)_z=-\gamma\kappa_h n_z$. Since $n_z=-h_z/w$, the identity
+\[
+ hw\kappa_h n_z=-\partial_z(h/w)
+\]
+gives
+\[
+ \partial_z\int_{D(z,t)}\sigma_{zz}\,dx'
+       =-2\pi\gamma\partial_z(h/w).
+\]
+These slab integrations also hold with continuous boundary traces
+and interior classical derivatives. One can integrate first on the
+slab with radius $(1-a)h(z,t)$ and send $a\downarrow0$.
+
+The zero mean of $Q$ determines its constant of integration from $Q_z$.
+Consequently $Q,Q_z$ are jointly continuous. On the periodic lift we set
+\[
+ s(z,t)=\int_{z_0}^z h(\xi,t)^2\,d\xi
+             -\frac1\pi\int_{t_0}^t Q(z_0,t')\,dt'.
+\]
+Then $s_t=-Q/\pi$. Positivity and periodicity make $s(\cdot,t)$ an
+increasing bijection of the lift, and
+$z_s=H^{-2}$, $z_t=\bar v\circ z$. The chain rule and the mass equation
+give
+\[
+ H_t=(h_t+\bar v h_z)\circ z
+       =-\tfrac12 H(\partial_z\bar v)\circ z.
+\]
+Using \eqref{red:error} yields the first identity. For
+\eqref{red:period}, substitute $ds=h^2\,dz$ and integrate
+$(T-\gamma h-E)h^{-2}=3\eta\partial_z\bar v$ over the period.
+\end{proof}
+
+The axial component of the capillary traction integrates to zero over
+one period by the surface identity above. Equivariance under \(O(2)\) gives axisymmetry and
+zero swirl. The axial integral fixes the remaining translation, and
+Lemma~\ref{evo:augmented} gives the normalized weak and classical
+solution with zero axial multiplier.

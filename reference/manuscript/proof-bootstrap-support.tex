@@ -1,0 +1,306 @@
+\subsection{An open set of initial profiles}\label{boot:data-class}
+
+\begin{proposition}\label{boot:data-open}
+Fix \(s>23/2\). For all sufficiently small initial heights \(m>0\) and then
+all sufficiently small \(\varepsilon>0\), there is a nonempty open set
+\(\mathcal U_\varepsilon^s\subset H^s(\mathbb T_{L_1/\varepsilon})\)
+of positive profiles satisfying the initial estimates below. The jet and
+scale constants are independent of both small parameters.
+\end{proposition}
+
+\begin{proof}
+Write \(\delta=\delta_0\), \(\omega=3-\delta\). The profile equation
+\(\zeta f'=fP(1/f)\), with \(P\) polynomial, bounds every
+\((\zeta\partial_\zeta)^kf\) by \(C_k f\), by induction. Thus
+\begin{equation}\label{boot:data-f}
+ f^\delta\asymp\langle\zeta\rangle,\qquad
+ D_k:=\sup_\zeta\langle\zeta\rangle^k |f^{(k)}|/f<\infty .
+\end{equation}
+On the unit label circle \(-1/2\le x\le1/2\), choose a smooth nondecreasing
+\(\phi\) on \([0,1/2]\), equal to the identity on \([0,1/8]\) and
+constant on \([1/4,1/2]\). Put
+\begin{equation}\label{asm:model}
+ G(x)=m f(\phi(|x|)/m^\delta),\quad
+ S=\frac{L_1}{\varepsilon\int_{\mathbb T_1}G^{-2}dx},\qquad
+ z(x)=S\int_0^xG^{-2}dy,\quad h_\natural(z(x))=G(x).
+\end{equation}
+Evenness of \(f\) makes the profile smooth at zero. Its volume label is
+\(s=Sx\), since \(ds=h_\natural^2dz\), and its Eulerian period is
+\(L_1/\varepsilon\). For any such profile let \(m_0=H_0(s_0)\) at its minimum
+and \(l_0^2=m_0 f''(0)/H_0''(s_0)\). For the model \(s_0=0\), \(m_0=m\).
+Since \(G^\delta\asymp m^\delta+|x|\) and \(2/\delta<1\),
+\(\int G^{-2}dx\asymp1\) uniformly. On \(|x|\le1/8\) the label profile is
+\begin{equation}\label{asm:initialscales}
+ H_0(s)=m f(s/l_0),\qquad l_0=S m^\delta,\qquad
+ c_\lambda\varepsilon<m^\delta/l_0=1/S<C_\lambda\varepsilon
+\end{equation}
+with fixed strict margins. Fix \(0<c_0\le1\) below the uniform lower bound
+of \(G\) on \(|x|\ge1/16\). Then \(\{H_0<c_0\}\) is one arc in
+\(|s|<S/16\), with transversal ends and a unique nondegenerate minimum.
+The signed inverse is the identity there, \(X_0=f\), and its endpoint
+moduli \(L_h=L_b=\Lambda_h=\bar\Lambda=Z(c_0/m)\asymp m^{-\delta}\) exceed
+\(\max(e^{a+1},8)\) at small stage.
+
+Equation~\eqref{boot:data-f} gives \(|\partial_x^iG|\le C_iG^{1-i\delta}\)
+on the inner arc and on its complement, where \(G\asymp1\) and all
+scaled derivatives of \(f\) are bounded. As \(\partial_z=S^{-1}G^2\partial_x\),
+\(a_j=h^{j-1}\partial_z^j h\) is \(S^{-j}\) times a sum of products of \(3j\) factors
+of \(G\) and its derivatives, of total order \(j\). Thus the model obeys
+\(|a_j|\le C_j(\varepsilon\min(1,h)^\omega)^j\) through order eleven.
+Fix \(B_d>2\max_{1\le j\le11} C_j\). Throughout the open set we retain
+\begin{equation}\label{boot:data-jets}
+ |a_j|<B_d(\varepsilon w_0)^{b_j},\qquad w_0=\min(1,h_0)^\omega,
+ \qquad b_j=j\ (1\le j\le5),\quad b_j=\kappa\ (6\le j\le11).
+\end{equation}
+In natural distance \(d=\min_{\rm arcs}\int|dz|/h\),
+\(D=h\partial_z=H^3\partial_s\). Thus \eqref{red:jet} gives \(|\partial_sH_0^\delta|\lesssim\varepsilon\) and
+\(|\partial_sa_4|\lesssim\varepsilon^5 H_0^{5\omega-3}\).
+For two labels let \(\lambda\) be their shorter separation and \(\bar H\)
+their mean height. If \(\varepsilon\lambda\le\bar H^\delta\), the first
+bound gives \(H_0\lesssim\bar H\) along that arc. Integrating the second,
+using \(5\omega-3>0\), gives
+\begin{equation}\label{boot:data-Da}
+ |\Delta a_4|\le K_{\rm init}\varepsilon^\kappa\bar H^{4\omega-\delta\alpha_*}
+ \lambda^{\alpha_*} .
+\end{equation}
+For larger separations add the endpoint jet bounds. In both cases
+\(K_{\rm init}\) depends only on \(B_d\) and the exponents.
+
+For the model, \(\int H_0^{-k}ds=l_0m^{-k}\int_{-L_h}^{L_h}f^{-k}d\zeta
++O(Sc_0^{-k})\) for \(k=3,4\). The relative errors vanish as
+\(m\to0\) since \(\delta<3\), and \eqref{sim:consistency} yields
+\begin{equation}\label{boot:data-q}
+ q_0=\frac{\int H_0^{-3}ds}{m_0\int H_0^{-4}ds},\qquad |q_0-q_\infty|<\eta_p/4 .
+\end{equation}
+Set \(v=m_0^3/l_0=\varepsilon_{N,0}\), \(\nu=3/\delta-1\),
+\(\theta_W=(5-2\delta)/\delta\), \(\kappa_I=\gamma_c=\omega\chi\), \(\kappa_T=2\gamma_c\),
+\(e_*=e^{4/5}\) and \(\mathcal H_{\rm out}=c_0+B_dL_1/2+1\).
+Use the relaxed slope interval \([1/4,4]\) and set
+\begin{equation}\label{boot:data-budgets}
+ \epsilon_M=\epsilon_W=C_Fv^2,\qquad \epsilon_I=C_F\varepsilon v .
+\end{equation}
+A single \(C_F\) suffices in Proposition~\ref{forcing:bounds}, since
+\(vL_h^\nu\lesssim m_0^\delta/l_0\lesssim\varepsilon\)
+by \(\delta\nu=\omega\), and \(S\varepsilon^2\lesssim\varepsilon\)
+by the upper height and period. Fix \(C_F\) before the initial height.
+For the model \(Sv=m^\omega\) and \(v^2 L_h^{\theta_W}=O(\varepsilon^2m)\).
+Since \(d_0=0\) for the model,
+\eqref{sim:edge}--\eqref{sim:small-data} with \((\kappa_T,\theta_W)\) give
+\(a_W<1,\ \epsilon_M<\kappa_T/2,\ \mathcal D<d_*\) uniformly for
+\(\varepsilon\le1\) at small stage. Choose the initial height below the threshold of
+Section~\ref{boot:order} with a strict margin, so every nearby datum satisfies
+\begin{equation}\label{boot:data-stage}
+ m_0<\bar m.
+\end{equation}
+
+Finally \(H^s\hookrightarrow C^{11}\), so the normalized label map \(s/S\),
+its inverse and the label profile vary continuously through eleven derivatives.
+Strict convexity near the minimum, monotonicity with nonzero derivative
+elsewhere on the model neck, the transversal crossings and the exterior
+height gap persist. The minimum and curvature scale vary continuously.
+Each perturbed endpoint has height \(c_0\), so
+\(L_h=L_b=\Lambda_h=\bar\Lambda=Z(c_0/m_0)\) there as well.
+The integral in
+\eqref{boot:chart-quotient} gives continuous inverse derivatives through
+order four on the moving neck. The slope defect defining \(d_0\) extends
+uniformly by zero at the origin since \(\mathcal S_0'(0)=1\),
+\(\mathcal S_0''\) is locally bounded and \(\vartheta<1\).
+Shrinking the neighborhood preserves all strict bounds, including
+\(c_\lambda\varepsilon<m_0^\delta/l_0<C_\lambda\varepsilon\),
+\(\overline{\mathcal Z}\subset\{|s-s_0|<S/8\}\), \(2/3<\mathcal S'_0<3/2\),
+\(\langle\Lambda\rangle^{j-1}|\mathcal S_0^{(j)}|<1/2\) for \(2\le j\le4\),
+and \(\|X_0^{(j)}\|_{\infty,[-1,1]}<
+\|f^{(j)}\|_{\infty,[-1,1]}+1/2\) for \(j=3,4\).
+\end{proof}
+
+\subsection{From four derivatives to the Stokes closure}\label{boot:windows}
+
+\begin{lemma}\label{boot:envelope}
+For \(w=C_\sigma\varepsilon\min(1,H)^\omega\) one has
+\begin{align}
+ |a_j|&\le w^j\quad(1\le j\le4),\label{boot:eone}\\
+ |\Delta(w^{-1})|&\le\omega d,\label{boot:etwo}\\
+ |\Delta a_4|&\le C_4 w(s_1)^\kappa d^{\alpha_*}\quad(d\le2).\label{boot:efour}
+\end{align}
+On the neck \(w\lesssim\varepsilon_N X^\omega\asymp\varepsilon H^\omega\).
+The constants are uniform in \(\bar m,\varepsilon\).
+\end{lemma}
+\begin{proof}
+Integrating \(\partial_\sigma\log(m^{\delta_0}/l)=-(\delta_0-1)p+M_1\)
+costs at most \(3(\delta_0-1)/20+1/2\), so \eqref{asm:initialscales} gives
+\(m^{\delta_0}/l\asymp\varepsilon\). Since
+\(|\mathcal S(\Lambda)|\asymp|\Lambda|\), \eqref{boot:data-f} gives
+\(X^{\delta_0}\asymp\langle\zeta\rangle\), hence
+\(H^3/(l\langle\zeta\rangle)\asymp\varepsilon_N X^\omega\asymp\varepsilon H^\omega\).
+Inserting the relaxed shape bounds \eqref{sup:shape} in
+\begin{equation}\label{boot:label-jets}
+ a_j=\varepsilon_N^j X^{j-1}(X^2\partial_\zeta)^jX
+\end{equation}
+gives \(|a_j|\lesssim (H^3/(l\langle\zeta\rangle))^j\) through order four.
+Globally \(H\le\mathcal H_{\rm out}\) by \eqref{boot:data-jets}, \(6H_t\le1+\eta_0\)
+and \(t\le1.04\tau_m(0)\). Off the neck \(H\ge b\), so the relaxed
+global bounds complete \eqref{boot:eone} on choosing \(C_\sigma\).
+The inequality \(|\mathcal D\log w|\le\omega|a_1|\le\omega w\) gives
+\eqref{boot:etwo} and, for \(20\omega C_\sigma\varepsilon\le\mu_C\),
+\begin{equation}\label{boot:weighted}
+ e^{-\mu_C d(s,s_0)/4}w(s)^x\le w(s_0)^x\qquad(0<x\le5).
+\end{equation}
+For \(d\le2\), \(|\mathcal D\log H|=|a_1|\) gives \(H\asymp H(s_1)\)
+along the arc and \(\Delta s\lesssim H(s_1)^3d\).
+Thus \eqref{hier:natural} yields \eqref{boot:efour}
+since \(q+3\alpha_*=\omega\kappa\).
+\end{proof}
+
+\begin{lemma}[Bounds on a time slice]\label{boot:frame-slice}
+Suppose \(0<T/h<3/2,\ |a_1|\le w,\ |a_j|\le Cw^j\) through order
+four and \eqref{boot:efour} holds for \(d\le1\), with
+\(w=C_\sigma\varepsilon\min(1,h)^\omega\).
+Put \(w_\rho=C_\sigma\varepsilon\min(1,\rho)^\omega\).
+If \(3/4\le h(Z)/\rho\le5/4\), \(M\ge2\), \((M+3)w_\rho\le1/8\),
+then (D1), (D2), (D4) hold for \(b(x)=h(Z+\rho x)/\rho\) on
+\(|x|\le M\) with \(\epsilon_D=C_D'w_\rho\) and uniform
+\(C_D'\ge3,K_E\) for sufficiently small \(\varepsilon\).
+\end{lemma}
+\begin{proof}
+Until \(b\) exits \([1/2,2]\), \(|b'|\le2^\omega w_\rho\).
+Since \(2^\omega/8<1/4\), the band holds through \(M+3\) in both
+directions. Now \(b^{(j)}=b^{1-j}a_j\). For \(|\Delta x|\le1\)
+the natural arc has length at most \(2|\Delta x|\).
+Splitting once if needed, differencing \(b^{-3}a_4\) costs
+\(C(w_\rho^\kappa|\Delta x|^{\alpha_*}+w_\rho^5|\Delta x|)\),
+giving (D2). Globally \(s_{2,4}\lesssim w\) and the slope and
+scaled curvature are small. Equation~\eqref{boot:weighted}, valid
+here by \(|a_1|\le w\), gives \(\mathcal E_M\lesssim w_\rho^2\)
+at tile centres within \(M+2.01\). The rescaled energy
+\eqref{el:window-energy} is therefore
+\(O(M^3w_\rho^2+(M+3)\mu_C^{-1}w_\rho^4)\), giving (D4).
+\end{proof}
+
+\begin{lemma}\label{boot:closure-recovery}
+Under the bootstrap bounds, \eqref{boot:t-range} and \(H\ge b+5t/48\)
+off \(\mathcal Z\), put \(L_j=H^{3j}\partial_s^j\), \(D=H^3\partial_s\),
+\(r=R/H\). The thresholds of Section~\ref{boot:order} give
+\begin{align}
+ s_{\kappa,10}&\le C_5w,\label{asm:graded}\\
+ |e|&\le C_{R0}(1+\sup|T/H|)w^2\le .0025,\label{boot:point}\\
+ |L_j r|+|D^j r|&\le\Psi_R w^{\min(4+j,\kappa)},\label{boot:r}\\
+ |L_j e|+|D^j e|&\le C w^{\min(2+j,\kappa)}
+ \qquad (0\le j\le4).\label{sup:forcing-env}
+\end{align}
+The fourth-order remainder bound also holds for the local natural
+\(\alpha_*\)-H\"older seminorm after scaling by the central \(H^{12}\).
+\end{lemma}
+\begin{proof}
+In \eqref{red:window}, put \(\rho=h(z_0,t_0)\), \(u=C_D'w_\rho\),
+\(M=2M_2\log(1/u)\). The scalar law and relaxed \(|e|\le\eta_0\) give \(|H_t|<1/4\), so on
+the previous \(\min(t_0,\rho)\) units of time the central radius
+lies in \([3\rho/4,5\rho/4]\) and \(T/\rho<2\).
+As \(u\log(1/u)\to0\), Lemma~\ref{boot:frame-slice} gives the
+window hypotheses simultaneously at every centre, with scale ratios
+in \([2^{-\omega},2^\omega]\). On an initial face \eqref{boot:data-jets} gives
+\(|b^{(j)}|=b^{1-j}|a_j(h_0)|\le B_Du^\kappa\) for \(5\le j\le11\).
+Proposition~\ref{hier:lwp} and \(H^s\hookrightarrow C^{11}\subset
+c^{10,\alpha_*}\) give time continuity in the latter space, also after
+translation by smooth approximation. Theorem~\ref{win:statement}
+gives \eqref{asm:graded} at positive times, and \eqref{boot:data-jets} gives it
+at zero. Thus \(|a_j|\le C_Dw^\kappa,\ C_D=C_5^\kappa\)
+for \(5\le j\le10\).
+
+In Proposition~\ref{red:local-closure} take \(\nu=\kappa,\mu=\mu_C,\alpha_5=\alpha_*\).
+Equation~\eqref{boot:weighted} controls the screened terms and \(w\le
+2^\omega w_\rho\) on the local window. The weight-five comparison gives
+the stated natural derivatives of the remainder. Each \(D\) raises
+weight by one in the explicit \(E_2^*/H\) of \eqref{red:closure2},
+whose weight is two. A monomial of weight \(k\) costs
+\(O(w^{\min(k,\kappa)})\) by \eqref{asm:graded}. Adding the remainder
+proves the natural bounds on \(e\), including \eqref{boot:point} by
+\(C_{R0}C_\sigma^2\varepsilon^2\le10^{-3}\). Since
+\(L_{j+1}=(D-3ja_1)L_j\), the coefficient of \(D^i\) in \(L_j\)
+has weight \(j-i\), giving the ordinary label bounds.
+Differencing this expansion gives the local modulus using
+the next derivative for \(i<4\) and the proposition's modulus for \(i=4\),
+where \(d\asymp|\Delta z|/\rho\) on the half window. Freezing \(H^{12}\) at the centre costs a ratio with natural derivative \(O(w)\).
+\end{proof}
+
+\subsection{Continuity at the bootstrap endpoints}
+
+\begin{lemma}\label{boot:tc}
+The level-seven positive evolution of Proposition~\ref{hier:lwp} has
+\(T\in C_t\), \(\widehat E,\widehat R\in C_tC_s^8\) and
+\(H\in C_tC_s^{10}\cap C_t^1C_s^8\), including time zero.
+A unique nondegenerate minimum persists locally with \(s_c,m,l\in C^1\).
+If it lies inside the closed neck and \(H_s\ne0\) elsewhere there,
+the signed chart and inverse vary continuously in \(C^4\).
+The scalars \(E_c,p,M_0,M_1\) and the bootstrap suprema are continuous.
+\end{lemma}
+\begin{proof}
+On the fixed cylinder Lemma~\ref{evo:augmented} gives continuous
+velocity and pressure in \(C^{9+\alpha}\times C^{8+\alpha}\).
+Disc averaging gives \(\bar v\in C_t C^{9+\alpha}\), and
+\eqref{red:error} gives continuous section force and \(E,R\in C_t C^8\).
+The positive inverse lift has \(z_s=h^{-2}\circ z\), \(z_t=\bar v\circ z\),
+hence \(z\in C_tC_s^{11}\cap C_t^1C_s^9\) by differentiation.
+Composition and \(6H_t=1-(T-\widehat E)/H\) give the claimed orders.
+Convexity near the minimum, the height gap away from it and the
+implicit function theorem for \(H_s=0\) give persistence and \(C^1\) dependence,
+one-sided at zero.
+
+For \(P=(X-1)(X+c)^c\), Taylor integration gives
+\begin{equation}\label{boot:chart-quotient}
+ \Lambda=\zeta\sqrt{\int_0^1(1-v)P''(v\zeta)\,dv}.
+\end{equation}
+The integral equals one at zero. Positive slope then gives the
+\(C^4\) inverse by differentiation, up to both edges.
+The divided difference in Proposition~\ref{forcing:bounds} gives
+continuous modulation jets. Parametrize each moving interval linearly.
+The quotient in \eqref{hier:natural} extends continuously by zero
+on the fixed diagonal since \(H>0\), \(a_4\) is locally uniformly
+Lipschitz, and \(\alpha_*<1\). Compactness gives continuity of the maxima.
+\end{proof}
+
+\begin{lemma}\label{boot:tc-limit}
+The chart and its slope bounds extend to a time \(t_b\) of positive
+evolution if \(s_c\to s_b\), \(l\to l_b>0\), \(a\le\mathcal S'\le A\) with
+\(a>0\), and \(H\ge m+g\) off the neck interior for some \(g>0\).
+\end{lemma}
+\begin{proof}
+Continuity and the gap put the limiting minimum \(s_b\) in the interior.
+For each neck label the signed square root converges, including at
+\(s_b\) since \(|\Lambda|\le |s-s_c|/(al)\).
+Passing \((s'-s)/(Al)\le\Lambda(s')-\Lambda(s)\le(s'-s)/(al)\)
+to the limit for \(s<s'\) gives strict monotonicity and both slope
+bounds wherever the chart is differentiable. Thus \(H=m f(\Lambda)\)
+has a unique minimum, with curvature \(m(t_b)f''(0)/l_b^2>0\) by
+normalization. Formula \eqref{boot:chart-quotient} gives differentiability
+also there.
+\end{proof}
+
+
+\subsection{Choice of constants}\label{boot:order}
+
+Fix the model constants \(B_d,c_0,c_\lambda,C_\lambda,K_{\rm init}\).
+Appendix~\ref{sup:section} fixes \(x_*,\Lambda_c,V\) in that order from
+the profile and the initial bounds. With the relaxed targets,
+\eqref{sup:shape} and \eqref{boot:label-jets} give
+\(|a_j|\le B_{\rm n}\varepsilon^j\) on the neck independently of
+the global target. Take \(B\ge\max(B_{\rm n},B_d+1,1)\).
+The pointwise coefficients used in Lemma~\ref{far:lemma} depend only
+on these shape bounds, \(B_d,c_0\) and the upper height.
+They fix the pair target \(\mathcal K\) before the moving windows
+determine \(C_\sigma,C_D',C_5\), the closure constants and \(C_F\).
+Choose the logarithmic radius in Section~\ref{famp:frame} for its
+exponential tails, and the separation \(M\) by \eqref{far:lowerneck}.
+
+Take \(\bar m\le\chi_m c_0/4\) with
+\(P_{\rm out}\bar m\le c_0(\chi-\eta_0)\) in \eqref{far:outer-threshold};
+this is where the exterior estimate uses the higher-order constants.
+Proposition~\ref{boot:data-open} now chooses the model height.
+Finally take \(\varepsilon\) small enough for
+\(20\omega C_\sigma\varepsilon\le\mu_C\),
+\(C_{R0}C_\sigma^2\varepsilon^2\le\min(10^{-3},\eta_p/32)\)
+and the traction and window thresholds.
+Here \(\varepsilon_N\lesssim\varepsilon\) and
+\(u=C_D'w\le u_*=C_D'C_\sigma\varepsilon\).
+By \eqref{boot:epsilon-decay} the signed forcing has arbitrarily
+small time integral. At fixed \(M\) the local comparison errors in
+Section~\ref{far:section} tend uniformly to zero as \(u_*\downarrow0\).

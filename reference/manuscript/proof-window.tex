@@ -1,0 +1,402 @@
+\section{The local derivative estimates}\label{win:section}
+
+\subsection{The graph velocity at fixed force}
+
+Fix \(R\in[1/2,2]\), \(|T|\le K\) and the corresponding strain
+\(e=(T-R)/(3R^2)\). For a graph \(h=R+w\) straight outside
+\([-M,M]\), let \(u\) be the capillary velocity with \(D(u-U),p-P_U\in L^2\),
+where \((U,P_U)\) is the stretching solution of Section~\ref{red:regularity}. With \(m_u\) the axial section mean and traces
+evaluated on \(r=h(\zeta)\), put
+\begin{equation}\label{win:operator}
+ \mathcal V(h)=u_r-h'(u_z-m_u),\qquad
+ \mathcal V_1(h)=\mathcal V(h)+eh/2 .
+\end{equation}
+Constant background stress and uniqueness modulo axial translations
+make \(\mathcal V\) translation equivariant, and \(\mathcal V_1(R)=0\).
+Disc integration of divergence gives \(m_u'=-2\mathcal V(h)/h\).
+Hence in the frame with \(m_u(0)=0\) the graph velocity is
+\begin{equation}\label{win:frame}
+ G_{\rm fr}(h)=\mathcal V(h)-e\zeta h'+\beta_h h',\qquad
+ \beta_h(\zeta)=\int_0^\zeta (2\mathcal V_1(h)/h)(z)\,dz .
+\end{equation}
+Differentiating axial translations gives the chain rule
+\begin{equation}\label{win:partitions}
+ \partial_\zeta^j\mathcal V(h)=\sum_{\pi}D^{|\pi|}\mathcal V(h)
+                   [h^{(|B|)}]_{B\in\pi},
+\end{equation}
+summed over partitions of \(\{1,\ldots,j\}\).
+
+\begin{proposition}\label{win:operator-estimates}
+Fix \(0<\sigma<1\), an integer \(k\ge1\), and \(M\ge1\). Let \(I_d\) have
+radius \(d\) and write \(\|\cdot\|_a=\|\cdot\|_{C^a(\mathbb R)}\).
+For \(w\) and directions supported in \([-M,M]\) with
+\(\|w\|_{2+\sigma}\le r_M/4\), \(r_M=c_0(1+M)^{-3/2}\), the following hold with
+\(P_*=C_*(1+M)^{p_*}\) and constants depending only on \(K,k,\sigma\).
+\begin{enumerate}
+\item[(a)] \(\mathcal V\) is analytic into \(C^{1+\sigma}\), with
+\(\|D^m\mathcal V(h)[f_i]\|_{1+\sigma}\le P_*\prod_i\|f_i\|_{2+\sigma}\)
+for \(1\le m\le k+2\). Its cylinder derivative is the multiplier
+\(A_{R,e}=R^{-1}\Omega(RD)+e(B_e(RD)-1/2)\) of \eqref{win:lin:radial-symbol}.
+\item[(b)] For \(w\in C^{3+\sigma}\), \(\|(D\mathcal V(h)-A_{R,e})f\|_\sigma\le
+ P_*\|w\|_{3+\sigma}\|f\|_{1+\sigma}\) for smooth \(f\).
+\item[(c)] For \(1\le m\le k+2\), if one direction vanishes on \(I_d\), then
+\(\|D^m\mathcal V(h)[f_i]\|_{C^\sigma(I_{d/2})}
+ \le P_*e^{-c_*d}\prod_i\|f_i\|_{2+\sigma}\).
+\end{enumerate}
+\end{proposition}
+
+\subsection{Stokes estimates on a long tube}\label{win:lin:tubes}
+
+Normalize the cylinder radius to one. Assume \(.9\le h\le1.1\),
+\(|h'|,|hh''|\le1/40\), and use \(O(2)\)-equivariant fields.
+
+\begin{lemma}\label{win:lin:decay}
+For a homogeneous Stokes pair with zero traction and zero axial force
+on \([a,b]\), let \(E(d)\) denote its strain energy on
+\([a+d,b-d]\). Then \(E(d)\le\theta^{\lfloor(d-1)/3\rfloor}E(0)\)
+for \(1\le d\le(b-a)/2\), with absolute \(0<\theta<1\).
+\end{lemma}
+\begin{proof}
+Test with \(\chi w\), where \(\chi\) rises linearly from zero to one
+on \([a+d,a+d+1]\) and falls on the reflected ramp.
+The resulting error is \(-\int\chi'(2Dw-qI)e_z\cdot w\).
+Zero sectional force permits subtracting an independent axial translation
+on each ramp. The slab Korn and pressure estimates
+\eqref{el:kornlocal}, \eqref{el:pressure} bound this error by
+\(C(E(d-1)-E(d+2))\), using the one-unit enlargements of the ramps.
+The left side dominates \(2E(d+2)\). Iterate from \(d=2\) in steps
+of three and use monotonicity. For radius \(R\) measure lengths in units of \(R\).
+\end{proof}
+
+Consider square-integrable data on the infinite tube, with body
+and lateral loads \(F,G\) supported
+in \(|z|\le M\), \(M\ge1\), with \(\int F_z+\int G_z=0\).
+For divergence \(d\) and flux load \(-\int\Psi:\nabla v\) on a test field \(v\), the solution with \(w\in H^1_{\rm loc}\) and \(Dw,q\in L^2\)
+is unique modulo axial translations and satisfies
+\begin{equation}\label{win:lin:energy-inverse}
+ \|\nabla w\|_2+\|q\|_2\le C\big((1+M)(\|F\|_2+\|G\|_2)
+                                  +\|d\|_2+\|\Psi\|_2\big).
+\end{equation}
+Indeed the mean translations on overlapping unit-scale slabs spaced by
+\(1/2\) differ by at most the two local strain norms times \(C\)
+by \eqref{el:kornlocal}. Telescoping by Cauchy--Schwarz and summing
+local Korn and trace estimates gives a global gradient bound by strain
+and bounds the bulk and wall norms on \([-M,M]\) by
+\(C(1+M)\|Dw\|_2\) after subtracting the central translation.
+The strain quotient is complete by local \(H^1\) convergence.
+Summing the end-zero lifts of \eqref{el:pressure} on disjoint unit
+slabs and averaging under \(O(2)\) gives a bounded divergence inverse.
+Lift \(d\), apply Riesz representation on the solenoidal quotient to
+the compatible load, and compose the residual with that inverse to
+recover \(q\in L^2\). For uniqueness the homogeneous sectional force
+is constant by testing with \(\varphi(z)e_z\) and square integrable, hence zero.
+Lemma~\ref{win:lin:decay} on expanding intervals gives zero strain,
+and \eqref{el:pressure} gives zero pressure.
+
+\begin{lemma}\label{win:lin:inf}
+If \(h=1\) outside \([-M,M]\), the unique capillary solution
+normalized by \(m_u(0)=0\) with \(D(u-U),p-P_U\in L^2\), where
+\(U=e(-re_r/2+ze_z),\ P_U=1-e,\ e=(T-1)/3\), has force \(\pi T\) and
+\begin{equation}\label{win:lin:infenergy}
+ \|D(u-U)\|_2\le C(1+M)^{3/2}(1+|T|)\|h-1\|_{C^2}.
+\end{equation}
+\end{lemma}
+\begin{proof}
+The residual traction is \((1-\kappa)n-3en_ze_z\). Its axial integral
+is \(2\pi[-h^2/2+h/(1+h'^2)^{1/2}+3eh^2/2]_{-M}^M=0\).
+Its supremum is \(O((1+|T|)\|h-1\|_{C^2})\).
+Apply \eqref{win:lin:energy-inverse}. On the straight ends the
+difference of the constant force from \(\pi T\) belongs to \(L^2(dz)\).
+\end{proof}
+
+\subsection{The cylindrical multipliers}\label{win:lin:symbol}
+
+For unit radial displacement of frequency \(x>0\), varying normal and
+curvature gives traction \((1-x^2,3eix)\) at radius one.
+Writing \(I_j=I_j(xr)\), regular radial velocity, axial velocity and
+pressure amplitudes are
+\[
+ CI_1+PrI_0/2,\quad i(C+P/x)I_0+iPrI_1/2,\quad PI_0 .
+\]
+Substitution using \(I_0'=I_1,\ I_1'=I_0-I_1/(xr)\) verifies
+momentum and divergence. At \(r=1\) the traction equations have
+rows \((2(xI_0-I_1),xI_1)\), \((2xI_1,xI_0+I_1)\) and right side
+\((1-x^2,3ex)\). Solving gives radial trace \(\Omega+eB_e\), where
+\begin{equation}\label{win:lin:radial-symbol}
+ \mathcal B=x^2(I_0^2-I_1^2)-I_1^2,\quad
+ \Omega=\frac{(1-x^2)I_1^2}{2\mathcal B},\quad
+ B_e=\frac{3x(x(I_0^2-I_1^2)-I_0I_1)}{2\mathcal B}.
+\end{equation}
+Scaling the displacement by \(1/R\), the frequency and strain by
+\(R\), and adding the variation \(-e/2\) of the base trace gives
+\(A=m(D)\), \(m(k)=R^{-1}\Omega(Rk)+e(B_e(Rk)-1/2)\).
+
+The ratio \(u=I_1/I_0\) is the mean of \(\cos\theta\) under density
+proportional to \(e^{x\cos\theta}\) by Lemma~\ref{an:bessel}.
+Its derivative is the variance, so \(0<u'<1\).
+Since \(u(0)=0\) and \(u'=1-u/x-u^2\),
+\(\mathcal B/I_0^2=x^2u'+u(x-u)>0\).
+The even symbols extend across zero by their
+series, with \(\mathcal B/x^2\to3/4,\ \Omega(0)=1/6,\ B_e(0)=1\).
+
+\begin{lemma}\label{win:lin:kernel}\label{win:multiplier}
+Uniformly for \(1/2\le R\le2,\ |e|\le K_e\), the kernel of \(A\)
+satisfies \(|K^{(j)}(z)|\le C_j|z|^{-2-j}e^{-c_4|z|}\) off zero.
+For \(0<\sigma<1\), \(A:C_b^{1+\sigma}\to C_b^\sigma\), and
+\begin{equation}\label{win:lin:comm}
+ \|[\chi,A]f\|_{C^\sigma}\le C\|\chi'\|_{C^2}\|f\|_{C^\sigma}.
+\end{equation}
+For \(f\) vanishing within distance \(d\) of \(\operatorname{supp}\chi\)
+the right side may be replaced by
+\(C\|\chi\|_{C^1}(1+d^{-2})e^{-c_4d}\|f\|_\infty\).
+\end{lemma}
+\begin{proof}
+With \(c=e^k/\sqrt{2\pi k}\), Lemma~\ref{an:bessel} gives
+\(\mathcal B/c^2=k+O(1)\) and
+\((k(I_0^2-I_1^2)-I_0I_1)/c^2=O(k^{-1})\) in the right sector
+\(|\arg k|\le\pi/4\). Thus \(\Omega+k/2=O(1),\ B_e=O(k^{-1})\).
+Evenness covers the left sector. Compactness and real-axis positivity
+give a common holomorphic strip. Cauchy's estimate in sector discs
+there gives \(\partial_k^l(m\pm k/2)=O(\langle\Re k\rangle^{-l})\)
+on the respective half-strips. Hence \(\partial_k^{j+2}(k^jm)\in L^1\)
+uniformly on narrower horizontal lines, since differentiation kills
+the leading polynomial. Shifting its Fourier inversion by
+\(ic_4\operatorname{sgn}z\) bounds \(z^{j+2}K^{(j)}\) as claimed.
+Integrating \(K,K'\) outside \(|z|<d\) bounds \(Af\) in \(C^1\) on intervals at distance \(d\) from the support, giving the distant-support estimate. The dyadic estimate
+\eqref{evo:lp} on the line gives the mapping property and bounds
+\((im')(D)\) on \(C_b^\sigma\). In the commutator expand
+\(\chi(x)-\chi(x-z)=z\chi'(x)+z^2r(x,z)\).
+The first term gives \(\chi'(im')(D)f\). For the second integrate
+using \(z^2K\in L^1\) and \(\sup_z\|r(\cdot,z)\|_{C^1}\le C\|\chi'\|_{C^2}\).
+\end{proof}
+
+\begin{lemma}\label{win:lin:evolution}
+On \(J\subset[-1,0]\) ending at zero let \(R,e\) be measurable in
+the above ranges. Set \(\lambda(s)=\exp\int_0^se\),
+\(\Theta_sf(y)=f(\lambda(s)y)\). In this coordinate
+\(A(s)-e(s)z\partial_z\) becomes \(A_y(s)=\Theta_sA(s)\Theta_s^{-1}\), whose propagator has symbol
+\(\mu_{s,r}(k)=\exp\int_r^s m_v(k/\lambda(v))\,dv\).
+It preserves bounded \(C^\sigma,C^{1+\sigma}\) norms uniformly and
+for bounded spatially \(C^\sigma\), pointwise time-measurable forcing,
+\begin{equation}\label{win:lin:maxreg}
+ \Big\|\int_{s'}^s\mu_{s,r}(D)F(r)\,dr\Big\|_{1+\sigma}
+ \le C\sup_J\|F\|_\sigma .
+\end{equation}
+\end{lemma}
+\begin{proof}
+Since \(\lambda'=e\lambda\) a.e., transport cancels and dilation
+preserves the kernel bounds with fixed losses. On \(|k|\asymp N=2^j\),
+\(|\mu|+N|\partial_k\mu|\le C(1+N(s-r))e^{-cN(s-r)}\).
+Thus \eqref{evo:annular} gives uniform block bounds and gains
+\(N^{-1}\) upon integration, with bounded low block on \(J\).
+The band convolutions are measurable by Fourier inversion and
+joint measurability of \(F\), and summable since \(\sigma>0\).
+\end{proof}
+
+\subsection{Comparison at fixed axial force}\label{win:lin:replace}
+
+\begin{lemma}\label{win:lin:localization}
+Assume (D1)--(D4), \(M>20\) and \(\epsilon M\) sufficiently small.
+Use the coordinates \(s=\tau,\zeta\) of \eqref{red:window} and a smooth cutoff \(\chi\) supported in \((-1,1)\), equal to one on
+\([-1/2,1/2]\). Set \(R=b(0,s)\), \(\chi_M=\chi(\cdot/M)\) and \(b^\sharp=R+\chi_M(b-R)\). Let \(u^\sharp\)
+be the solution of Lemma~\ref{win:lin:inf} for this graph at force
+\(\pi\widetilde T\), and \(d=\widetilde u-u^\sharp\), both velocities
+normalized to central section mean zero. On \(|\zeta|\le M/4\),
+\begin{equation}\label{win:lin:remeq}
+ b_s=G_{\rm fr}(b^\sharp)+\mathrm{Rem},\qquad
+ \mathrm{Rem}=(d_r-b'd_z)|_{r=b} .
+\end{equation}
+For \(4\le m\le9\), \(0<\sigma\le\alpha\), \(0<\rho\le M/4-5\),
+assume \(\|b\|_{C^{m+1+\sigma}([-\rho-4,\rho+4])}\le L\). Then
+\begin{equation}\label{win:lin:rem}
+ \|\mathrm{Rem},m_d\|_{C^{m+\sigma}([-\rho,\rho])}
+ \le C_{m,\sigma}(L)(1+K)(1+K_E)M^{7/2}e^{-c_1M}\epsilon,
+ \qquad c_1=\tfrac1{48}\log(1/\theta).
+\end{equation}
+\end{lemma}
+
+\begin{proof}
+By (D2), \(|b-R|\le M\epsilon\) and the cutoff product gives
+\(\|b^\sharp-R\|_{3+\sigma}\le C M\epsilon\). Scaling by
+\(R\in[1/2,2]\), \eqref{win:lin:infenergy} and (D4) bound the strain
+norm of \(d\) on \(|\zeta|<M/2\) by \(C(1+K)(1+K_E)M^{5/2}\epsilon\).
+Here the graphs and forces agree, so \(d\) has homogeneous traction
+and zero axial force, and subtracting graph velocities gives
+\eqref{win:lin:remeq}. Lemma~\ref{win:lin:decay} adds the factor
+\(Ce^{-c_1M}\) on \(|\zeta|<M/4\), since the discarded width is at
+least \(M/8\) in radius units and strain is measured in \(L^2\).
+
+On segments scaled by their central radius the profile is within
+\(4\epsilon\) of one in \(C^1\). Their half-lengths are at most two.
+Thus \eqref{el:c5-estimate} bounds \(\nabla d\) in \(C^{m-1+\sigma}\)
+on each inner half-segment centred in \([-\rho,\rho]\) by
+\(Q=C_{m,\sigma}(L)(1+K)(1+K_E)M^{5/2}e^{-c_1M}\epsilon\).
+The central axial mean vanishes and \(d_r=0\) on the axis.
+Integration along radii and the axis gives \(\|d\|_\infty\le CMQ\).
+Composing with \((y,\zeta)\mapsto(b(\zeta)y,\zeta)\) and averaging
+on the unit disc bounds \(m_d\) by \(CMQ\) in \(C^{m+\sigma}\).
+The same bound holds for the traces and their product with \(b'\).
+Pairs less than \(1/4\) apart share an inner segment, and larger
+separations use the supremum.
+\end{proof}
+
+\subsection{Proof of Proposition~\ref{win:operator-estimates}}\label{win:pstar:proof}
+
+Pull the disturbance \((u-U,p-P_U)\) back to \(B_R\times\mathbb R\) by
+\(\Theta(y',z)=(hy'/R,z)\), obtaining \((V,Q)\). Put \(J=(D\Theta)^{-1}\),
+\(N=\sqrt{1+h'^2}\) and \(S_U=\operatorname{diag}(-1/R,-1/R,-1/R+3e)\).
+The transformed divergence, weak stress and wall load are respectively
+\[
+ \operatorname{tr}(\nabla VJ),\qquad
+ (h/R)^2(2\operatorname{sym}(\nabla VJ)-QI)J^t,\qquad
+ (hN/R)(-\kappa_h I-S_U)n .
+\]
+Its axial integral vanishes since \(\kappa_h h h'=(h/N)'\) and \(h=R\) at both ends.
+For compatible flux, divergence and wall data supported in \(|z|\le M+1\),
+\eqref{win:lin:energy-inverse} and Lemma~\ref{el:c51} on overlapping
+unit-scale slabs bound \(X=\|(\nabla V,Q)\|_{L^2\cap C^\sigma}\) by
+\(C(1+M)^{3/2}\) times their \(C^\sigma\) norms. The support costs
+\(O(\sqrt{1+M})\) in \(L^2\). The wall trace
+\(V_r-h'(V_z-m_V)\) costs \(CX\) in \(C^{1+\sigma}\) by radial integration
+and differentiation on the fixed cylinder.
+
+A graph increment \(v\) adds flux and divergence of size
+\(C\|v\|_{2+\sigma}X\). The coefficients and load are analytic in
+\(v,v',v''\) near zero. The Neumann series bounds the inverse by
+\(2C(1+M)^{3/2}\) on \(\|v\|_{2+\sigma}<r_M\) with support in
+\([-M-1,M+1]\), for \(c_0\) small. Cauchy estimates on the half ball
+bound the derivatives of \(\mathcal V\) through order \(k+3\) by
+a polynomial \(P(M)\) in \(1+M\), which may increase below.
+At the cylinder the linearized tractions \((g''+g/R^2,3eg')\) give
+\(D\mathcal V(R)=A_{R,e}\) by \eqref{win:lin:radial-symbol}.
+Fourier transformation of the energy solution away from zero is justified
+by \(\nabla V,Q\in L^2\) and mode uniqueness by the strain test.
+Disc Poincar\'e and trace give \(V_r(R)\in L^2(dz)\), excluding a
+zero-frequency discrepancy with the order-one multiplier applied to \(g\).
+
+For \(B=D\mathcal V(h)-A_{R,e}\), integrating the second derivative along
+\([R,h]\) gives \(\|BG\|_{1+\sigma}\le P(M)\|w\|_{2+\sigma}\|G\|_{2+\sigma}\). Write \(g=G'+b\) with
+\(b=(\int g)M^{-1}\phi(z/M)\) for a smooth unit-integral bump on
+\((-1,1)\). The compact primitive \(G=\int_{-\infty}^z(g-b)\) satisfies
+\(\|G\|_{2+\sigma}+\|b\|_{2+\sigma}\le C(1+M)\|g\|_{1+\sigma}\).
+Translation equivariance gives
+\(BG'=(BG)'-D^2\mathcal V(h)[w',G]\), proving (b). The support margin
+permits translation and mollification. Mollify \(w\) in \(C^{2+\sigma}\)
+with its \(C^{3+\sigma}\) bound preserved.
+
+Profiles agreeing on \(I_d\) at fixed \(R,T\) give a homogeneous Stokes
+difference there with zero section force and strain bounded by \(P(M)\),
+since their capillary section terms agree and the background cancels.
+Lemma~\ref{win:lin:decay}, then local pressure and traction estimates,
+bound their trace difference on \(I_{d/2}\) by \(P(M)e^{-cd}\) in
+\(C^{1+\sigma}\). For bounded \(d\) use the global bound.
+In the \(m\)-fold forward difference in unit directions, pair vertices
+differing in the remote direction. Take \(t=(r_M/(4m))e^{-cd/(m+1)}\),
+so the parameter cube lies in the half ball. After division by \(t^m\),
+the vertex sum costs \(2^mP(M)t^{-m}e^{-cd}\). Integration over the
+cube bounds the error from replacing this difference by the mixed
+derivative by \(C_mP(M)t\), using order \(m+1\). Both bounds have decay
+\(e^{-cd/(m+1)}\) with polynomial factors in \(1+M\), proving (c).
+
+\subsection{Proof of Theorem~\ref{win:statement}}\label{win:induction}
+
+Put \(\sigma=\alpha/2\), \(\kappa=4+\alpha\), and write \(\|\cdot\|_r\)
+for the spatial \(C^r\) norm. For \(c=(z,t)\), let \(\rho=h(c)\),
+\(u=u(c)\), and \(b_c(x)=h(z+\rho x,t)/\rho\). Set
+\[
+ \mathcal N(T)=\sup_{t\le T,z}\max_{5\le i\le10}
+     u^{-\kappa}\|b_c^{(i)}\|_{C^\sigma([-1,1])}.
+\]
+Positivity, compactness and continuity into \(C^{10+\alpha}\) give
+continuity of \(\mathcal N\) by interpolation after rescaling.
+The initial bounds through order eleven give \(\mathcal N(0)\le CB_D\).
+
+Assume \(\mathcal N(T)\le B\). On each backward window ending by \(T\),
+(D2) and recentering give
+\begin{equation}\label{win:indhyp}
+ \|b^{(i)}\|_{C^\sigma([-M,M])}\le C(1+B)u^{\min(i,\kappa)}
+ \quad(1\le i\le10).
+\end{equation}
+Indeed the radii and parameters are comparable by hypothesis, and pairs
+at separation at most \(1/2\) fit the unit chart at their first point.
+Use supremum bounds for larger separations. On each interval of radius two
+in the window subtract the degree-four Taylor polynomial of \(b\) at its
+centre. By (D2) and integration the remainder is bounded by \(Cu^\kappa\) in
+\(C^{4+\sigma}\). After a cutoff supported there and equal to one on the concentric unit interval
+its \(C^{10+\sigma}\) norm is at most \(C(1+B)u^\kappa\).
+Dyadic interpolation by \eqref{evo:lp} and the same pair covering give
+\[
+ \|b^{(4+k)}\|_{C^\sigma([-M/2,M/2])}
+       \le Cu^\kappa(1+B)^{k/6},\qquad 1\le k\le5 .
+\]
+
+Write \(h^\sharp=R+\chi_M(b-R)\), \(v=\partial^9h^\sharp\),
+\(P=D\mathcal V(h^\sharp)-A_{R,e}\), \(U=\mathcal V_1(h^\sharp)\),
+and \(\beta=\beta_{h^\sharp}\), with \(\partial=\partial_\zeta\).
+By \eqref{win:frame} and \eqref{win:lin:remeq}, on \(|\zeta|<M/4\),
+\[
+ v_s=(A_{R,e}-e\zeta\partial)v-9ev+H,\qquad
+ H=Pv+\beta\partial v+F+\partial^9\mathrm{Rem}.
+\]
+The terms in \(F\) are the multiblock partitions of \eqref{win:partitions}
+and the nine Leibniz terms \(\binom9i\beta^{(i)}\partial^{10-i}h^\sharp\),
+where \(\beta'=2U/h^\sharp\).
+
+On any fixed central interval we obtain, for constants \(p,c>0\)
+independent of \(B,K_E\),
+\[
+ \|H\|_\sigma\le C(B)(1+K_E)(1+M)^p(u^{\kappa+1}+e^{-cM}).
+\]
+The cutoff satisfies \(\|h^\sharp-R\|_{3+\sigma}\le CMu\), which is
+at most \(r_M/4\) for small \(u\) since \(M=O(\log(1/u))\).
+Proposition~\ref{win:operator-estimates} with \(k=7\) covers the order-nine
+partitions, and (b) bounds \(P\) by \(CP_*Mu\) on \(C^{1+\sigma}\to C^\sigma\).
+Its argument \(\chi_M\partial^9 b\) has norm at most \(CBu^\kappa\).
+The remaining cutoff terms
+are remote, bounded in \(C^{2+\sigma}\) by \eqref{win:indhyp} since their
+orders are at most eight. Apply part (c) and the off-support bound for
+\(A_{R,e}\). Since \(\mathcal V_1(R)=0\), part (a) gives
+\(\|U\|_\sigma\le CP_*Mu\), hence the same local bound for
+\(\beta=\int_0^\zeta 2U/h^\sharp\). Equation~\eqref{win:lin:rem} at order nine applies since
+\eqref{win:indhyp} bounds \(b\) in \(C^{10+\sigma}\) on the comparison window.
+
+For \(F\) use \(U=\mathcal V(h^\sharp)+(e/2)h^\sharp\),
+\eqref{win:partitions} and Leibniz' rule on reciprocal factors.
+Split each direction in the shape derivative, of order \(l\le8\), with a cutoff supported
+in \(|\zeta|<M/4\) and equal to one through \(M/8\).
+Part (c) controls any remote contribution, since the global norms of the directions
+through \(C^{2+\sigma}\) are bounded by \(C(B)\).
+Each localized direction is bounded by \(C(B)u^{\min(l,\kappa)}\) in that norm by
+\eqref{win:indhyp}. Positive orders sum to nine. With two or more factors
+their truncated orders sum to at least \(\kappa+1\). A lone ninth derivative
+is multiplied by undifferentiated \(U\). This proves the claim.
+
+Dilate by \(\Theta_s\) from Lemma~\ref{win:lin:evolution}. Let
+\(Z=\psi\varphi\Theta_sv\), where \(\varphi\) equals one on \([-1,1]\)
+and vanishes outside \([-2,2]\). Take \(\psi=1\) if \(t_0<h_0\). Otherwise take a smooth \(\psi\)
+vanishing near \(s=-1\) and equal to one near zero.
+Then
+\[
+ Z_s-A_yZ=(\psi'-9e\psi)\varphi\Theta_sv+
+ \psi[\varphi,A_y]\Theta_s v+\psi\varphi\Theta_s H .
+\]
+For the commutator use \eqref{win:lin:comm} with the same inner cutoff.
+Interpolation bounds its inner contribution by \(Cu^\kappa(1+B)^{5/6}\),
+the outer by \(C(B)e^{-cM}\) since the dilation is bounded in both directions.
+Choose \(M_2\) so \((1+M)^pe^{-cM}=O(u^6)\). After fixing \(B\),
+small \(\sup u\) then bounds the entire right side by
+\(Cu^\kappa(1+(1+B)^{5/6})\), with \(C\) independent of \(B,K_E\).
+
+On interior times the compactly supported \(Z\) is Lipschitz in \(L^1\)
+and its forcing is measurable by smoothness and the Lipschitz dilation.
+Testing against \(\mu_{s,r}(D)\phi\) with smooth compact Fourier support
+gives Duhamel's formula by the backward multiplier equation, evenness and
+density. Continuity of the initial trace in \(C^{1+\sigma}\) follows by
+interpolation from \(C_tC^{10+\alpha}\) after dilation. Its norm is zero
+for the time cutoff and at most \(CB_Du^\kappa\) otherwise by
+\eqref{win:data:initial}. Thus \eqref{win:lin:maxreg} bounds the tenth
+derivative where \(\varphi=1\) at \(s=0\), when \(\lambda=1\).
+Together with interpolation this gives
+\(\mathcal N(T)\le C(1+B_D+(1+B)^{5/6})\).
+Choose \(B\) making this less than \(B/2\), then choose the smallness
+threshold. Continuity excludes first contact and proves \eqref{red:window-output}.

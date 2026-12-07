@@ -1,0 +1,245 @@
+\section{Closing the bootstrap and locating the pinch point}\label{asm:bootstrap}
+
+Normalize \(\gamma=\eta=1\). For the derivative estimates we use one
+H\"older exponent, \(\alpha_*=1/2\). Put \(\kappa=4+\alpha_*=9/2\)
+and \(\omega=3-\delta_0\). On the period
+\(L_1/\varepsilon\), Proposition~\ref{boot:data-open} constructs an
+open neighbourhood of a similarity neck joined to a positive plateau.
+We use the bootstrap form of \cite[Chapter~4]{AlbrittonEtAlVishik}.
+
+\subsection{The bootstrap inequalities}\label{hier:neck}
+Let \([0,T_*)\) be the interval of positive existence. The fixed neck
+\(\mathcal Z\) is the closed initial sublevel arc at height \(b=c_0\).
+On a bootstrap interval it has a unique, interior nondegenerate
+minimum, with \(H_s\) of strict sign on either side. Write \(s_c,m,l\)
+for the minimum label, height and curvature scale of Section~\ref{sim:profile},
+\(E_c=E(s_c,t)\), \(e=E/H\), and
+\begin{equation}\label{asm:tension}
+ \tau_m=m/\chi_m,\qquad p=(T-E_c)/m-q_\infty,\qquad
+ \sigma=\int_0^t(6m)^{-1}\,dv .
+\end{equation}
+Use the profile \(X(\zeta)=H(s_c+l\zeta)/m\), inverse chart
+\(\zeta=\mathcal S(\Lambda)\) and scalar constants of
+Section~\ref{sim:stability}. Set \(\gamma_c=\omega\chi\),
+\(\kappa_T=2\gamma_c\). Let \(\widehat\Lambda\) be the largest
+absolute signed coordinate on the neck. Impose the following bounds
+with the targets of Section~\ref{boot:order}.
+
+\paragraph{Scalar bounds.}
+We require
+\begin{equation}\label{boot:bounds-scalar}
+ |p|\le\eta_pe^{-\mu\sigma},\qquad
+ |e|\le\eta_0,\qquad
+ \int_0^\sigma |M_1|\,du\le\frac{\epsilon_M}{\kappa_T},\qquad
+ \widehat\Lambda\le e^{\gamma_0\sigma+a+1}\overline\Lambda .
+\end{equation}
+
+\paragraph{Neck bounds.}
+Require \(1/4\le\mathcal S'\le4\) on the neck. The improved lower and
+upper bounds are \(1/2\) and \(2\). With one bound \(V\) for the signed
+derivatives and one bound \(x_*\) near the minimum, require
+\begin{equation}\label{boot:bounds-neck}
+ \begin{aligned}
+ |\mathcal S^{(j)}|&\le2V\langle\Lambda\rangle^{1-j}
+       &&(2\le j\le4,\ |\Lambda|\ge\Lambda_c),\\
+ |X^{(j)}|&\le2x_* &&(j=3,4,\ |\zeta|\le\zeta_c).
+ \end{aligned}
+\end{equation}
+These imply the bounds for the derivatives of \(X\) on the whole neck
+by \eqref{sup:shape}.
+\paragraph{Bounds on the whole period.}
+For the dimensionless derivatives \(a_j=h^{j-1}\partial_z^jh\) set
+\[
+ \Delta s=\operatorname{dist}_{\mathbb T_S}(s_1,s_2),\qquad
+ \overline H=(H(s_1)+H(s_2))/2,\qquad q=4\omega-\delta_0\alpha_* .
+\]
+At every time require
+\begin{align}
+ |a_j|&\le2B\varepsilon^j\quad(1\le j\le4),\label{boot:bounds-global}\\
+ |a_4(s_1)-a_4(s_2)|&\le
+   2\mathcal K\varepsilon^\kappa\overline H^{\,q}
+               (\Delta s)^{\alpha_*}\quad(s_1,s_2\in\mathbb T_S).
+ \label{hier:natural}
+\end{align}
+\begin{proposition}[Bootstrap improvement]\label{boot:improvement}
+Choose the targets and scales as in Section~\ref{boot:order}, and
+take initial data in \(\mathcal U_\varepsilon^s\).
+On any bootstrap interval the following estimates hold.
+\begin{enumerate}
+\item The graded jet and closure estimates \eqref{asm:graded},
+\eqref{boot:point} and \eqref{boot:r} hold. In particular \(|e|\le.0025\).
+\item The first, third and fourth bounds in \eqref{boot:bounds-scalar}
+improve by the respective factors \(\Theta<1\) of Proposition~\ref{sim:forced},
+\(1-e^{-\kappa_T\sigma}\), and \(e^{a_W-1}<1\).
+Also \(|M_0|+|M_1|\le\epsilon_Me^{-\kappa_T\sigma}\).
+\item All the neck and whole-period bounds hold with their undoubled targets.
+\end{enumerate}
+\end{proposition}
+
+\subsection{Proof of the improvement}\label{boot:improvement-proof}
+
+\begin{proof}[Proof of Proposition~\ref{boot:improvement}]
+\textbf{1. Recovering the Stokes closure.}
+The minimum law gives \(-\tau_m'=1+p/\chi\) and
+\(T/m=q_\infty+p+e(s_c,t)\). The stage bound \eqref{boot:data-stage}
+gives \(\tau_m(0)<b/4\). Off the neck and at its ends, whenever
+\(H\ge b\) the first three inequalities below give \(T/H<1/8\) and
+hence \(H_t\ge5/48\). Since \(H(0)\ge b\), first exit gives
+\(H\ge b+5t/48\). Thus \(m\) is the global minimum and
+\begin{equation}\label{boot:t-range}
+ .9647\le-\tau_m'\le1.0353,\qquad 1\le T/m<3/2,\qquad
+ T\le .10325\tau_m,\qquad 0<T/H<3/2 .
+\end{equation}
+The endpoint heights grow and \(m\) decreases, so the signed neck
+contains its initial interval. Lemma~\ref{boot:envelope} supplies
+the local scale \(w=C_\sigma\varepsilon\min(1,H)^\omega\).
+Lemma~\ref{boot:closure-recovery} applies Theorem~\ref{win:statement}
+on that scale and gives item~1.
+
+\noindent\textbf{2. Scalar estimates.}
+Apply \eqref{far:conversion} with the provisional constant \(2\mathcal K\)
+to bound \(X\) in \(C^{4,\alpha_*}([-2,2])\).
+The envelope gives \(w\lesssim\varepsilon_N X^\omega\) and
+\(lw/H^3\lesssim X^{-\delta_0}\), so \eqref{boot:point} and
+\eqref{boot:r} give the hypotheses of Proposition~\ref{forcing:bounds}
+with the relaxed slopes. On the whole period \(\sup H\le\mathcal H_{\rm out}\)
+from Lemma~\ref{boot:envelope}, and \(S\le L_1\mathcal H_{\rm out}^2/\varepsilon\);
+thus \(S c_0^{-4}(\sup_{\mathcal Z^c}|E|+|E_c|)\lesssim\varepsilon\).
+Since
+\((\log\varepsilon_N)_\sigma=-\gamma_c-2p+M_1\),
+\begin{equation}\label{boot:epsilon-decay}
+ \varepsilon_N\le e_* v e^{-\gamma_c\sigma},\qquad
+ v=m(0)^3/l(0),\qquad e_*=e^{4/5}.
+\end{equation}
+Here \(\int|p|\le3/20\) and \(\int|M_1|\le1/2\).
+By \eqref{asm:initialscales} and the endpoint bound,
+\(v\langle\widehat\Lambda\rangle^\nu\lesssim
+\varepsilon e^{\gamma_c\sigma}\), where
+\(\nu=3/\delta_0-1\) and \(\nu\gamma_0=\gamma_c\).
+Consequently Proposition~\ref{forcing:bounds} gives the budgets
+\eqref{boot:data-budgets} with decay rates \(2\gamma_c\) for the
+velocity and modulation, and \(\kappa_I=\gamma_c>\mu\) for the tension error.
+Proposition~\ref{sim:forced} and integration of \eqref{forcing:jets}
+give item~2.
+
+\noindent\textbf{3. Derivative estimates.}
+Appendix~\ref{sup:section} improves the neck bounds by
+integrating the differentiated equation along characteristics.
+Off the neck the fixed-label derivative equations improve the
+pointwise bounds in the short time allowed by \eqref{boot:t-range};
+see \eqref{far:outer-threshold}. Lemma~\ref{far:lemma} improves
+the fourth-derivative modulus on the whole period. This gives item~3.
+\end{proof}
+
+\subsection{Starting and closing the bootstrap}\label{boot:closure}
+
+At time zero the jet bounds \eqref{boot:data-jets} already give
+\eqref{asm:graded}. The slope gives comparability of \(w\) on unit
+windows and \eqref{boot:weighted} on the lift. Proposition~\ref{red:local-closure}
+at \(j=0\) and \eqref{red:closure2} therefore give
+\(\|e\|_\infty\le b_e(1+|T|/m)\), with
+\(b_e=C_{R0}C_\sigma^2\varepsilon^2\le\min(10^{-3},\eta_p/32)\).
+By \eqref{red:period}, \(|T/m-q_0|\le q_0\|e\|_\infty\) for the
+unforced data ratio \(q_0\) of \eqref{boot:data-q}. Since \(q_0<3/2\),
+absorption gives \(|T|/m\le q_0(1+b_e)/(1-b_eq_0)<2\), whence
+\(\|e\|_\infty\le3b_e\) and
+\(|p(0)|\le\eta_p/4+(1+q_0)3b_e<\eta_p/2\).
+The other initial margins hold by construction.
+
+Lemma~\ref{boot:tc} now starts the bootstrap. If its maximal
+endpoint \(t_b\) satisfies \(t_b<T_*\), then \(m(t_b)>0\) and
+\(\sigma(t_b)<\infty\). The length and drift equations give limits
+\(l(t_b)>0\) and \(s_c(t_b)\), and the exterior gap exceeds \(b-m(0)\)
+at positive times. Lemma~\ref{boot:tc-limit} extends the regular
+neck chart to \(t_b\). By continuity all provisional bounds hold
+there, and Proposition~\ref{boot:improvement} makes them strict.
+In \eqref{hier:natural} the quotient extends continuously by zero
+at equal labels, since \(a_4\) is Lipschitz and \(\alpha_*<1\).
+Thus the bootstrap extends past \(t_b\), a contradiction.
+
+\subsection{The limit at the singular time}\label{boot:limit}
+
+By \eqref{boot:t-range} the time of positive existence satisfies
+$T_*\leq\tau_m(0)/.9647$. If $m$ were bounded below, the global
+hierarchy would give a uniform $C^4$ bound. Since $\alpha_*<1$,
+this family is precompact in the little H\"older continuation
+space $c^{3,\alpha_*}$ and all its limit points are positive.
+Proposition~\ref{hier:lwp} consequently gives continuation, a
+contradiction. Therefore $m\downarrow0$. For $\tau=T_*-t$ we obtain
+\begin{equation}\label{asm:tau}
+ \tau_m(t)=\int_t^{T_*}(1+p/\chi)\,dv,
+ \qquad .9647\tau\leq\tau_m\leq1.0353\tau,
+ \qquad \sigma\longrightarrow\infty,
+ \qquad m/\tau\longrightarrow\chi_m.
+\end{equation}
+Here $\sigma\to\infty$ by the upper bound on $m$, and $p\to0$ by
+the bootstrap. For any $\alpha\in(0,1)$ the initial datum is in
+$c^{3,\alpha}$. Local uniqueness identifies the solutions on
+common intervals, and positive-time smoothness continues the same
+solution in each class up to $T_*$. The vanishing minimum rules
+out a positive extension there.
+
+Proposition~\ref{sim:forced} gives $l/\tau^{\delta_0}\to\lambda_*>0$,
+where $\lambda_*=6^{-\delta_0}\lambda_L$, and a limiting label $s_*$
+with $|s_c-s_*|=O(l e^{-\kappa_T\sigma})$.
+The same proposition gives $X(\zeta,t)\to f(\zeta)$ locally uniformly.
+
+\paragraph{The pinch point and the exterior.}
+Put \(r(s)=\operatorname{dist}_{\mathbb T_S}(s,s_*)\).
+On the neck, \(X=f(\Lambda)\gtrsim\langle\zeta\rangle^{1/\delta_0}\)
+by the inverse-slope bound and \eqref{boot:data-f}. Since
+\(l\asymp m^{\delta_0}\) and \(|s_c-s_*|=o(l)\), this yields,
+for all late times,
+\begin{equation}\label{boot:radius-lower}
+ H(s,t)\ge c\big(\tau_m^{\delta_0}+r(s)\big)^{1/\delta_0}.
+\end{equation}
+Off the neck the same bound follows from \(H\ge b\) and \(r\le S/2\).
+The scalar law and \eqref{boot:t-range} bound \(|H_t|\) uniformly.
+Equation~\eqref{asm:graded} bounds the first five homogeneous jets.
+Proposition~\ref{ext:eulerian-limit} thus gives uniform convergence
+of the lift to \(z_\infty\), a positive exterior limit and a bounded
+mean velocity there. Let \(z_*=z_\infty(s_*)\).
+
+To locate the profile on its own axial scale, evaluate
+\eqref{ext:label-velocity} at the \emph{fixed} label \(s_*\).
+Set \(s=s_*+ly\) on the lift \(|y|<S/(2l)\), and write \(X_*=H(s,t)/m\).
+After division by \(l/m^3\) the integrand is
+\[
+ \tfrac16 K_{s_*}(s_*+ly)X_*^{-3}
+       \big(1-(T/m)/X_*+e(s_*+ly,t)\big).
+\]
+Extended by zero, it is bounded by
+\(C\langle y\rangle^{-3/\delta_0}\) by \eqref{boot:radius-lower}.
+This is integrable because \(\delta_0<3\).
+Locally \(X_*\to f\) since \((s_c-s_*)/l\to0\). Thus
+\(H\to0\) at each fixed \(y\), and \eqref{boot:point} gives \(e\to0\)
+there and at \(s_c\). Hence \(T/m=q_\infty+p+e(s_c,t)\to q_\infty\).
+For \(y\ne0\) the kernel tends to \(\operatorname{sgn} y\).
+The limiting integrand is odd, so dominated convergence gives
+\(z_t(s_*,t)=o(l/m^3)=o(\tau^{\beta_0-1})\). Integrating to \(T_*\)
+gives \(z(s_*,t)-z_*=o(\tau^{\beta_0})\).
+
+Finally, \(z_s=H^{-2}\) gives locally uniformly in \(y\)
+\[
+ \frac{z(s_*+ly,t)-z_*}{\lambda_*\tau^{\beta_0}}
+ =o(1)+\frac{l}{m^2\lambda_*\tau^{\beta_0}}
+           \int_0^y X_*(y',t)^{-2}\,dy' \longrightarrow \xi(y).
+\]
+These increasing maps have inverses converging locally uniformly
+because \(\xi\) is strictly increasing and onto. Composing with
+\(mX_*/\tau\to\chi_m f\) proves \eqref{eq:eulerian-profile} as the
+Eulerian profile at \(z_*\). The exterior smoothing argument in
+Section~\ref{ext:smooth-limit} uses \eqref{boot:t-range},
+\eqref{boot:eone} and \eqref{asm:graded} to give the claimed
+\(C^\infty_{\rm loc}\) convergence.
+
+The dilation $h(z,t)\mapsto a h(z/a,t/a)$ with
+$a=\varepsilon L/L_1$ gives period $L$. It is a homeomorphism on
+the data space. For surface tension $\gamma$ and viscosity $\eta$
+use normalized time $v_\eta t$, where $v_\eta=\gamma/\eta$.
+The singular time, point and axial scale become
+$(a/v_\eta)T_*$, $az_*$ and
+$a^{1-\beta_0}v_\eta^{\beta_0}\lambda_*$, respectively. The minimum
+is asymptotic to $\chi_m v_\eta$ times the physical time remaining.
+
+This proves Theorem~\ref{thm:main}.

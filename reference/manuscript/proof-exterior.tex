@@ -1,0 +1,179 @@
+\section{Exterior estimates}\label{ext:outer}
+
+We use physical time with \(\gamma=\eta=1\).
+Set \(G=H^{-3}H_t\). Differentiating \(z_s=H^{-2}\) gives
+\((z_t)_s=-2G\), so \(\int_{\mathbb T_S}G\,ds=0\). The axial
+normalization gives
+\(\int_{\mathbb T_S}z_t\,ds=\int_0^L h^2\bar v\,dz
+=\pi^{-1}\int_{\Omega_h}u_z\,dx=0\).
+Integration by parts over \([s_0,s_0+S]\) gives
+\begin{equation}\label{ext:label-velocity}
+ z_t(s_0,t)=\int_{\mathbb T_S}K_{s_0}(s)G(s,t)\,ds,\qquad
+ K_{s_0}(s)=1-2(s-s_0)/S\quad(s_0\le s<s_0+S),
+\end{equation}
+where \(K_{s_0}\) is extended periodically.
+
+\begin{proposition}\label{ext:eulerian-limit}
+Suppose a positive solution in volume labels on \([0,T_*)\), \(T_*<\infty\),
+has \(|H_t|+H\le C\) near \(T_*\). Assume that for all such times,
+for some fixed label \(s_*\), \(p>2\), and \(c>0\),
+\[
+ H(s,t)\ge c\,\operatorname{dist}_{\mathbb T_S}(s,s_*)^{1/p}.
+\]
+If \(a_j\), \(1\le j\le5\), are uniformly bounded on compact label arcs
+off \(s_*\) near \(T_*\), the lifts \(z(t)\) converge uniformly to a
+strictly increasing lift \(z_\infty\). The profiles converge in
+\(C^4_{\rm loc}\) to a positive \(C^{4,\alpha}_{\rm loc}\) limit off
+\(z_*=z_\infty(s_*)\) for every \(0<\alpha<1\), and the mean axial
+velocity is bounded on compact subsets there.
+\end{proposition}
+\begin{proof}
+Write \(x\in[-S/2,S/2)\) for the signed distance from \(s_*\).
+The bound on \(H_t\) gives uniform convergence to \(H_\infty\), positive
+off \(s_*\). Since \(2/p<1\), dominated convergence with majorant
+\(c^{-2}|x|^{-2/p}\) gives \(z_s=H^{-2}\to H_\infty^{-2}\) in \(L^1\).
+The mean of the lift over a fixed period is constant by axial
+normalization. Thus its primitives converge uniformly, and
+\(z_s\ge C^{-2}\) gives a strictly increasing limit with period shift
+\(L\) and uniformly convergent inverses.
+
+Each compact Eulerian arc off \(z_*\) therefore pulls back, for all
+late times, into a compact label set off \(s_*\). There the radius
+has a positive lower bound. Hence \(h=H\circ z^{-1}\) converges
+uniformly and \(\partial_z^jh=h^{1-j}a_j\) is bounded through order
+five. Compactness on slightly larger arcs gives convergence in
+\(C^4\) with locally Lipschitz fourth derivative of the limit.
+
+For a label \(s_0\) in such a compact set, subtract
+\(K_{s_0}(s_*)\) in \eqref{ext:label-velocity}, since \(\int G=0\).
+Near \(s_*\) the kernel difference is \(-2x/S\), uniformly for
+these labels, and \(|G|\le C'|x|^{-3/p}\). The product is integrable
+because \(1-3/p>-1\). Elsewhere it is bounded. This bounds
+\(z_t=\bar v\circ z\) and proves the velocity assertion.
+\end{proof}
+
+\subsection{Smoothing away from the pinch point}\label{ext:smooth-limit}
+
+On each compact Eulerian arc \(I_0\) off \(z_*\), Proposition~\ref{ext:eulerian-limit}
+bounds \(h,h^{-1},\bar v\) near \(T_*\). By \eqref{asm:graded},
+\(\partial_z^ih=h^{1-i}a_i\) is bounded there through order ten.
+We prove a local gain of one derivative which can be iterated at this
+same slenderness.
+
+\paragraph{Local bounds for the Stokes field.}
+At \(z_0\in I_0\) put \(\rho=h(z_0,t)\). By \eqref{boot:eone},
+\(s_{2,4}\le w\le C_\sigma\varepsilon\le\mu_C/4\), which bounds
+the slope and scaled curvature. On \(|z-z_0|\le2\rho\) we have
+\(|h/\rho-1|\le1/100\) by the slope bound. With \(M=2,\mu=\mu_C\)
+and \(0<T/h<3/2\), both amplitudes in \eqref{el:window-energy}
+are bounded. The constant strain there has size \(O(\rho^{-1})\),
+and the volume is at most \(16\pi\rho^3\). Hence
+\(\int_{|z-z_0|<2\rho}|\nabla u|^2\le C\rho\), integrating over the tube.
+Rescale the slab \(|z-z_0|<\rho\) to unit radius. Its graph satisfies
+the hypotheses of \eqref{el:pressure}, and its traction is bounded
+since \(\rho|\kappa_h|\lesssim1+|a_2|\). This bounds \(p\) in
+\(L^2\) on the slab, uniformly since \(c\le\rho\le C\).
+A finite cover by intervals of radius \(\min(c/2,L/4)\) gives these
+bounds over \(I_0\). Disk Poincar\'e with sectional mean
+\((0,0,\bar v)\) also bounds \(u\) in \(L^2\) there.
+
+\paragraph{Localization of the graph equation.}
+Fix \(0<\alpha<1\) and put \(X_i=c^{2+i,\alpha}(\mathbb T_L)\)
+for \(i=0,1\). Suppose that \(h\) is uniformly bounded in
+\(C^{j+2+\alpha}(I_a)\) for \(t\ge t_a\), \(I_a\subset I_0\),
+\(j\ge3\). On a smaller arc extend it to the positive periodic
+profile \(f=c+\chi(h-c)\), with \(0\le\chi\le1\) smooth, supported
+in the interior of \(I_a\), equal to one on a neighborhood of the
+desired output arc \(I_b\Subset I_a\). All such \(f(t)\) and their
+translates lie in the compact \(X_1\)-closure of profiles with these
+common \(C^{j+2+\alpha}\) and lower radius bounds. The analytic
+Stokes inverse of Section~\ref{evo:traction} thus bounds \(u[f],p[f]\)
+in \(L^2\). The estimates of Lemma~\ref{evo:cmr} for \(DG(f)\) on
+intervals of length at most one have a common constant \(C_0\).
+A small perturbation in \(\mathcal L(X_1,X_0)\) is absorbed in that
+estimate, and finitely many neighborhoods cover the compact set.
+
+Near each meridian point the surface is the graph
+\(x_1=(h(z)^2-x_2^2)^{1/2}\) on balls of uniform radius within
+the buffer, since \(h\ge c\). Lemma~\ref{an:stokes} at order \(j-1\)
+bounds \(G(h)=u_1-h_z u_3\) in \(C^{j+1+\alpha}\) on
+\(\operatorname{supp}\chi\), using the \(L^2\) bounds above and
+capillary traction in \(C^{j+\alpha}\). Thus \(f_t\) is bounded in
+\(X_1\). Where \(f=h\), the difference of their Stokes fields has
+zero traction. The same lemma at order \(j\) gives the meridian trace
+\(W=(u[h]-u[f])(h(z),0,z)\) a uniform \(C^{j+2+\alpha}\) bound
+on a neighborhood of \(I_b\). There
+\[
+ h_t=G(f)+W_1-W_3 h_z .
+\]
+
+\paragraph{Differentiation by a local shift.}
+For a smooth cutoff \(\psi\) set \(Z_a(z)=z+a\psi(z)\).
+The map \(\mathcal F(a,v)=G(v\circ Z_a^{-1})\circ Z_a\)
+is analytic from a neighborhood of each \((0,f)\) in
+\(\mathbb R\times X_1\) into \(X_0\). Indeed, pull back the Stokes
+problem by \((y,z)\mapsto(v(z)y,Z_a(z))\). Its physical derivatives are
+\(v^{-1}\nabla_y\) and \((Z_a')^{-1}(\partial_z-(v'/v)y\cdot\nabla_y)\).
+The surface slope is \(v'/Z_a'\), the axial volume weight is
+\(v^2 Z_a'\), and the meridian trace is evaluated at \(y=e_1\).
+These formulas give analytic coefficients, curvature and output
+in the spaces of Section~\ref{evo:traction}, with \(v>0\),
+\(Z_a'>0\). The inverse at \(a=0\) persists by its Neumann series.
+Its derivatives to each fixed order are uniformly bounded near
+the compact family above for translates of one fixed cutoff
+(the translation parameter also ranges over a compact circle).
+
+For smooth \(f\), differentiate
+\(\mathcal F(a,f\circ Z_a)=G(f)\circ Z_a\) \(j\) times at zero.
+In the term with \(j\) derivatives on one argument we obtain
+\[
+ \psi^j\partial_z^j G(f)=DG(f)y+R,\qquad
+ y=\psi^j\partial_z^j f,\qquad \|R\|_{X_0}\le C_\psi .
+\]
+Every other argument is \(\psi^i\partial_z^i f\), \(i\le j-1\),
+bounded in \(X_1\) by the induction hypothesis. This also covers
+terms differentiated explicitly in \(a\).
+
+\paragraph{Removing the drift.}
+For \(z_c\in I_b\) take a translate \(\psi\) supported in
+\(|z-z_c|<\ell/2\), equal to one in \(|z-z_c|<\ell/4\).
+Set \(d_0(t)=W_3(z_c,t)\), and extend \(W_3-d_0\) from
+\(\operatorname{supp}\psi\) by a smooth cutoff supported in
+\(|z-z_c|<\ell\), calling the result \(F\). Then
+\(\|F\|_\infty\le C\ell\) and \(\|F\|_{X_0}\le C_\ell\).
+Differentiating the local graph equation gives on the whole circle
+\[
+ y_t=DG(f)y-(d_0+F)y_z+g,\qquad
+ \|g\|_{X_0}+\|y\|_{X_0}\le C_\ell .
+\]
+Indeed the differentiated transport products outside the leading
+term contain at most \(j\) derivatives of \(h\) and \(W_3\).
+The cutoff derivative, \(\psi^j\partial_z^j W_1\), and \(R\)
+have the same bound.
+
+On \(J=[t-d,t]\) denote translation by \(-\int_s^t d_0(v)\,dv\)
+at time \(s\) by a tilde. It cancels \(d_0\partial_z\).
+Since \(G\) commutes with translations and \(f_t,f_z,d_0\) are
+bounded in \(X_1,X_1,\mathbb R\), respectively,
+\(\|DG(\tilde f)-DG(f(t))\|_{X_1\to X_0}\le Cd\) for small \(d\),
+by analyticity on the compact family. Multiply \(\tilde y\) by
+a time cutoff zero at \(t-d\), one at \(t\), with derivative at
+most \(2/d\), to obtain \(Y\). By \eqref{evo:prod} and interpolation,
+\[
+ \|\tilde F Y_z\|_{X_0}
+ \le(C\ell+\nu C_\ell)\|Y\|_{X_1}+C_{\ell,\nu}\|Y\|_{X_0}
+ \quad(\nu>0),
+\]
+using \(\|Y\|_{C^3}\le\nu\|Y\|_{X_1}+C_\nu\|Y\|_{X_0}\).
+Apply Lemma~\ref{evo:cmr} with \(DG(f(t))\) and zero initial value.
+Choose \(\ell,\nu,d\) successively so that
+\(C_0(C\ell+\nu C_\ell+Cd)<1/2\). Absorption bounds
+\(\|Y\|_{C(J;X_1)}\) uniformly in \(t,z_c\), since the forcing
+and cutoff derivative cost at most \(C_\ell(1+2/d)\).
+At \(t\) this bounds \(\partial_z^jh\) in \(X_1\) locally where
+\(\psi=1\). Finitely many such intervals give \(C^{j+3+\alpha}(I_b)\)
+after any prescribed delay by decreasing \(d\).
+Start at \(j=3\) and iterate on nested arcs with positive delays.
+On each compact exterior arc, compactness in \(C^k\) now follows
+from the \(C^{k+1}\) bound, and uniform convergence identifies the
+limit for every \(k\).

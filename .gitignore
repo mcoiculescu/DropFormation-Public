@@ -1,0 +1,4 @@
+/.venv/
+/numerics/figures/
+/reference/build/
+__pycache__/

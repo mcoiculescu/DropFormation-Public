@@ -1,0 +1,297 @@
+\section{Graph evolution and continuation}\label{hier:wellposed}
+
+For noninteger \(s>0\), let \(\mathcal O^s\) be the set of positive
+profiles in \(c^s(\mathbb T_L)\).
+
+\begin{proposition}\label{hier:lwp}
+For \(0<\nu<1\), \(h_0\in\mathcal O^{3+\nu}\), the Stokes graph
+problem \eqref{eq:stokes}--\eqref{eq:kinematic} has a unique maximal positive
+solution in \(C_t c^{3,\nu}\cap C_t^1 c^{2,\nu}\). It depends locally
+analytically on \(h_0\), with common lifetimes on compact sets of data, and
+is smooth at positive times. A datum in \(c^{j+3,\nu}\), \(j\ge0\) an integer,
+gives a solution in \(C_t c^{j+3,\nu}\cap C_t^1 c^{j+2,\nu}\).
+\end{proposition}
+
+\subsection{The augmented traction problem}\label{evo:traction}
+Use fields equivariant under horizontal \(O(2)\), set \(N=(1+h_z^2)^{1/2}\),
+and adjoin a scalar multiplier \(\ell\) to the Stokes system,
+\begin{equation}\label{evo:aug}
+ -\eta\Delta u+\nabla p=f+\ell e_z,\quad \operatorname{div}u=d,\quad
+ \sigma n=b,\quad \int_{\Omega_h}u_z=c .
+\end{equation}
+
+\begin{lemma}\label{evo:augmented}
+For \(m\ge0\) an integer, \(0<\nu<1\), and \(0<h\in C^{m+3+\nu}\),
+\eqref{evo:aug} has a bounded inverse from data
+\((f,d,b,c)\in C^{m+\nu}\times C^{m+1+\nu}\times C^{m+1+\nu}\times\mathbb R\)
+to \((u,p,\ell)\in C^{m+2+\nu}\times C^{m+1+\nu}\times\mathbb R\).
+The vector \(b\) is prescribed on the wall.
+\end{lemma}
+
+\begin{proof}
+Set \(F=f-\eta\nabla d\). In the weak stress equation
+\begin{equation}\label{evo:weak-traction}
+ \int_{\Omega_h}\sigma:\nabla\varphi
+ =\int_{\Omega_h}(F+\ell e_z)\cdot\varphi+\int_{\Sigma_h} b\cdot\varphi ,
+\end{equation}
+the axial test fixes \(\ell|\Omega_h|=-\int F_z-\int b_z\).
+Lemma~\ref{an:divergence} lifts the divergence datum. Average this lift over \(O(2)\)
+and adjust its axial integral by translation. The only equivariant periodic
+rigid fields are axial translations. After subtracting the lift, Korn's
+inequality, the trace bound and Lax--Milgram solve on the solenoidal
+space of zero axial integral. The residual functional on zero-mean-axial
+tests vanishes on that space. Composition with the divergence lift of zero
+axial integral represents it by an \(L^2\) pressure, including its constant.
+The axial test and averaging give the weak equation on all tests. These
+bounds and Lemma~\ref{an:stokes} yield the asserted inverse and uniqueness.
+The classical class of \eqref{eq:stokes} obeys the weak identity by
+integration on the smaller tubes \((1-a)h\) and continuity of the
+stress as \(a\downarrow0\).
+\end{proof}
+
+Pull back by \(\Phi_h(y,z)=(h(z)y,z)\) on \(B_1\times\mathbb T_L\).
+The physical derivatives become \(h^{-1}\partial_{y_i}\) and
+\(\partial_z-(h_z/h)y\cdot\nabla_y\), the normal is
+\((e_r-h_z e_z)/N\), and the volume Jacobian is \(h^2\).
+Thus the pulled-back operator and the load \(b=-\gamma\kappa_h n\)
+are analytic in \(h\) in the spaces of Lemma~\ref{evo:augmented},
+by multiplication and the power series for reciprocal and square root.
+The Neumann series gives an analytic inverse. The capillary load has
+zero axial resultant by Proposition~\ref{red:exact}, hence \(\ell=0\).
+The graph velocity \(G(h)=(u_r-h_z u_z)\circ\Phi_h|_{y=e_1}\) is
+therefore analytic \(\mathcal O^{m+3+\nu}\to c^{m+2,\nu}\).
+Indeed smooth data and their solutions approximate little H\"older data
+and solutions by continuity, and the restricted derivatives take values
+in the same closed subspaces. Uniqueness gives translation equivariance.
+
+Let \(\mathcal N_h g\) denote the graph velocity for load \(gn\) and
+\(f=d=c=0\). The same inverse bounds
+\(\mathcal N_h:c^{1,\nu}\to c^{2,\nu}\). Differentiation gives
+\begin{equation}\label{hier:mobility}
+ DG(h)v=\gamma\mathcal N_h(N^{-3}v'')-u_z|_{r=h}v'+K_hv,\qquad
+ K_h:c^{2,\nu}\longrightarrow c^{2,\nu}\ \text{bounded}.
+\end{equation}
+Indeed \(\kappa_h=(hN)^{-1}-h''N^{-3}\). Its leading variation supplies
+the displayed normal load and the graph trace supplies the transport.
+All other boundary and divergence data contain at most \(v'\).
+The only remaining \(v''\) arises on differentiating the pulled-back
+Laplacian and is required only in \(C^\nu\). Applying the inverse
+at \(m=0\) gives the bound, with little H\"older range by density.
+
+\subsection{The principal part of the mobility}
+
+For \(h\in\mathcal O^{3+\beta}\), \(0<\beta<1\), define
+\(P_hv=\gamma\mathcal N_h(N^{-3}v'')+\gamma(2\eta N)^{-1}|D|v\),
+where \(|D|\) has symbol \(|2\pi k/L|\). For every \(e>0\),
+\begin{equation}\label{evo:mrem}
+ \|P_hv\|_{2+\beta}\le e\|v\|_{3+\beta}+C_{h,e}\|v\|_{3+\beta/2}.
+\end{equation}
+To prove this, fix \(z_0\), put \(N_0=N(z_0)\), and let \(O\) have
+columns \((h'(z_0),1)/N_0\) and \(n_0=(1,-h'(z_0))/N_0\) in the
+\((r,z)\) plane. In the coordinates \(Y=(s,a)\),
+\[
+ a=(r-h(z))/N_0,\qquad s=N_0(z-z_0)+h'(z_0)a ,
+\]
+the liquid is \(a<0\). At \(P=(h(z_0),z_0)\), \(DY=O^{\mathsf T}\).
+On the half-cylinder of period \(N_0 L\) take the mean-zero flat
+Stokes field \((U,\Pi)\) with outward normal load
+\(N_0^{-3}v''(z_0+s/N_0)\). Reflecting the normal in
+\eqref{an:flat-traction} and setting the second tangential frequency
+to zero gives a purely normal boundary velocity with
+\[
+ U_a(N_0(z-z_0),0)=-N_0^{-2}|D|v(z)/(2\eta).
+\]
+The annular kernel estimates there apply after one-dimensional
+periodization. The zero mode of the load vanishes and the nonzero
+frequencies are uniformly separated from zero. Thus
+\(\|U,\Pi\|_{C^{2+\theta}\times C^{1+\theta}}\le C\|v\|_{3+\theta}\)
+for \(\theta=\beta,\beta/2\).
+
+Lift \(O(U\circ Y)\) as a meridian field \(V\), and \(\Pi\circ Y\)
+as \(p_V\). Write \(H=\|v\|_{3+\beta}, M=\|v\|_{3+\beta/2}\).
+The true solution \((w,p,\ell)\) for load \(N^{-3}v''\) satisfies
+\(\|w,p,\ell\|_{C^2\times C^1\times\mathbb R}\le CM\) by
+Lemma~\ref{evo:augmented}. On a three-dimensional ball of radius
+\(\rho<\min h/2\) about the generator at \(P\), let \(F,d,B\)
+be the force \(-\operatorname{div}\sigma\), divergence, and traction
+of \((w-V,p-p_V)\). Subtracting the flat equations gives
+\[
+ [F]_\beta+[\nabla d]_\beta+[\partial_{\tan}B]_\beta
+ \le C\rho H+CM,\qquad
+ \|F\|_\infty+\|d,B\|_{C^1}\le CM .
+\]
+Indeed the coefficients of the top derivatives \(\nabla^2U,\nabla\Pi\)
+in these three expressions agree at \(P\) with the flat ones by
+\(DY(P)=O^{\mathsf T}\) and orthogonal invariance of stress. Their
+differences and \(N^{-3}-N_0^{-3}\) multiplying \(v'''\) on the
+wall have supremum \(C\rho\) and bounded \(C^\beta\) norms. Leibniz'
+rule puts the top seminorm on these fields with coefficient \(C\rho\). Their suprema and all lower terms cost \(CM\). In particular the
+additional divergence \(V_r/r\), the cylindrical Laplacian terms of
+order at most one and the derivatives of \(e_r\) cost only \(CM\).
+
+Apply \eqref{an:stokes-estimate} on the concentric half-radius ball.
+In unit coordinates pressure scales by \(\rho\), and \(F,d,B\) by
+\(\rho^2,\rho,\rho\). Dividing the top estimate by \(\rho^{2+\beta}\)
+leaves the three seminorms above with uniform coefficients and bounds
+the other terms by \(C_\rho M\). The rescaled wall has uniformly bounded
+\(C^{2+\beta}\) norm. Taking the graph trace gives
+\(\|Nn\cdot(w-V)\|_{2+\beta}\le C\rho H+C_\rho M\)
+on \(|z-z_0|<\rho/(4\sup N)\). As \(Nn\cdot V=(Nn\cdot n_0)U_a\)
+there, the remaining coefficient in \(P_h\) is proportional to
+\(N^{-1}-(Nn\cdot n_0)N_0^{-2}\). It vanishes at \(z_0\) and is
+bounded in \(C^{2+\beta}\), so its product with \(|D|v\) has the
+same local bound. Longer pairs use the global \(C^2\) bound \(CM\).
+Taking \(\rho\) small proves \eqref{evo:mrem}.
+
+\subsection{Fourier estimates}
+Let \(\Delta_j\) be smooth dyadic cutoffs on the line or circle,
+with one low-frequency block. At noninteger \(s>0\),
+\begin{equation}\label{evo:lp}
+ \|v\|_s\asymp\sup_{j\ge0}2^{js}\|\Delta_jv\|_\infty .
+\end{equation}
+The high kernels annihilate Taylor polynomials. Conversely, for
+\(s=k+\beta\) differentiate each block \(k\) times and bound the
+increment at distance \(d\le1\) by \(C2^{-j\beta}\min(1,2^jd)\)
+times the displayed supremum. Summation gives \(Cd^\beta\).
+Truncation and smooth approximation characterize the little space
+on the circle by a vanishing dyadic tail. On each enlarged annulus
+the multiplier kernel has \(L^1\) norm bounded by the \(H^1\) norm
+of the rescaled symbol, by weighted Cauchy--Schwarz and Plancherel. Periodization preserves this bound. Consequently symbols of order
+\(r\) with annular bounds \(C2^{jr}\) and bounded low block act
+from \(C^{s+r}\) to \(C^s\) at positive noninteger orders.
+
+For a Fourier propagator \(U(t,r)\) with high annular kernel bounds
+\(Ce^{-c2^j(t-r)}\) and bounded low kernel on \(0\le r\le t\le T\le1\),
+integration of each block gives, for positive noninteger \(s\),
+\begin{equation}\label{evo:annular}
+ \sup_{t\le T}\left\|U(t,0)x+\int_0^tU(t,r)f(r)\,dr\right\|_{s+1}
+ \le C\big(\|x\|_{s+1}+\sup_{r\le T}\|f(r)\|_s\big).
+\end{equation}
+Indeed the kernel time integral is \(O(2^{-j})\) on the \(j\)th annulus.
+Two further bounds, for noninteger \(s,s_0,s_1\) and \(k=\lfloor s\rfloor\), are
+\begin{align}
+ \|v\|_{(1-\theta)s_0+\theta s_1}
+ &\le C\|v\|_{s_0}^{1-\theta}\|v\|_{s_1}^{\theta},
+ \quad 0<\theta<1,\quad (1-\theta)s_0+\theta s_1\notin\mathbb Z,\label{evo:lp-int}\\
+ \|uv\|_s&\le\|u\|_\infty\|v\|_s+C\|u\|_s\|v\|_{C^k} .\label{evo:prod}
+\end{align}
+These follow by a geometric mean of the block estimates and by
+Leibniz' rule, respectively. For a smooth cutoff \(\psi\),
+\begin{equation}\label{evo:comm}
+ \|[\psi,|D|]v\|_s\le C_{\psi,s}\|v\|_s .
+\end{equation}
+In fact \(|D|=H\partial_z\) with \(H\) the bounded multiplier
+\(-i\operatorname{sgn}k\). Thus \([\psi,|D|]v=[\psi,H]v'-H(\psi'v)\).
+In the first term only frequencies of different signs (including zero)
+interact. Both have size at most the shift \(|l|\), so its \(C^{k+1}\)
+norm costs \(C\|v\|_\infty\sum_l(1+|l|)^{k+3}|\widehat\psi(l)|\).
+For a smooth partition of unity \(\chi_i\) on arcs of length
+\(O(\delta)\) about mesh points \(z_i\), with bounded overlap,
+\begin{equation}\label{evo:patch}
+ \|v\|_s\le C\sup_i\|\chi_i v\|_s .
+\end{equation}
+Only a bounded number of terms enter at either point of a difference
+quotient, so \(C\) is independent of \(\delta\).
+
+\subsection{The linear evolution}
+
+\begin{lemma}\label{evo:cmr}
+Fix \(0<\nu<1\), \(h\in\mathcal O^{3+\nu}\), \(q>0\) and \(b_0\in\R\).
+Put \(A=qDG(h)+b_0\partial_z\), \(X=c^{2,\nu}\) and \(Y=c^{3,\nu}\).
+For \(x\in Y\) and \(f\in C([0,T];X)\), the equation
+\(v_t-Av=f,\ v(0)=x\), has a unique solution in
+\(C_tY\cap C_t^1X\), with norm at most
+\(C(\|x\|_Y+\|f\|_{C_t X})\), uniformly for bounded \(T\).
+\end{lemma}
+
+\begin{proof}
+By \eqref{hier:mobility} and \eqref{evo:mrem},
+\(A=-a|D|+b\partial_z+B\), where \(a=q\gamma/(2\eta N)>0\),
+\(b=b_0-qu_z|_{r=h}\), and \(a,b\in X\).
+The remainder \(B\) satisfies \eqref{evo:mrem} at exponent \(\nu\),
+since the term \(qK_h\) is bounded on \(X\).
+
+For constant coefficients \(a,b\) and \(B=0\), the Fourier
+propagator is \(e^{-at|D|}\) followed by translation by \(bt\).
+On an annulus of radius \(2^n\) its kernel has \(L^1\) norm
+at most \(Ce^{-c2^n t}\), by the rescaled multiplier estimate
+in \eqref{evo:lp} applied to the exponential before translation.
+The finitely many low modes are bounded for \(0\le t\le1\).
+Thus \eqref{evo:annular} bounds the Fourier solution in \(C_tY\),
+uniformly for \(a\) in a compact positive interval.
+Smooth spatial Fourier cutoffs of \(x,f\) converge in the
+data norms, uniformly in time by compactness of the range of \(f\).
+The equation then gives convergence of the time derivatives in
+\(C_t X\). Uniqueness holds in each Fourier mode.
+
+For variable coefficients interpolate from \(-a_*|D|\) to \(A\),
+where \(a_*=\min a\), along the straight segment. Write
+\(A_0=-a|D|+b\partial_z\) for the principal part at any point of
+this segment, absorbing its parameter into \(a,b,B\).
+For a path with zero initial value put \(f=v_t-(A_0+B)v\).
+With the mesh in \eqref{evo:patch}, freeze
+\(A_j=-a(z_j)|D|+b(z_j)\partial_z\). Then
+\[
+ (\partial_t-A_j)(\chi_jv)=\chi_j(f+Bv)
+              +\chi_j(A_0-A_j)v+[\chi_j,A_j]v .
+\]
+The coefficients \(\chi_j(a-a(z_j)),\chi_j(b-b(z_j))\)
+have supremum \(O(\delta)\) and \(X\) norm at most \(C_\delta\).
+By \eqref{evo:prod} the coefficient errors in \(X\) cost
+\(C\delta\|v\|_Y+C_\delta\|v\|_{3+\nu/2}\), using the multiplier
+bound at \(2+\nu/2\) for the lower derivatives of \(|D|v\).
+The commutator costs \(C_\delta\|v\|_X\) by \eqref{evo:comm}.
+Apply the constant-coefficient estimate on \([0,T]\), \(T\le1\),
+and sum by \eqref{evo:patch}. First choose \(\delta\) to absorb
+the coefficient error and then choose the top coefficient in
+\eqref{evo:mrem} to absorb \(C_\delta\|Bv\|_X\).
+By \eqref{evo:lp-int} the remaining lower norm is bounded by
+\(e\|v\|_Y+C_e\|v\|_X\) for every \(e>0\).
+Absorbing once more gives
+\(\|v\|_{C_tY}\le C(\|f\|_{C_tX}+\|v\|_{C_tX})\), uniformly on
+the segment. Since \(v(0)=0\),
+\(\|v\|_{C_tX}\le T\|v_t\|_{C_tX}
+\le T(C\|v\|_{C_tY}+\|f\|_{C_tX})\).
+A fixed sufficiently small \(T\) thus gives the full path estimate.
+
+On the zero-initial path space the operators \(\partial_t-A_0-B\)
+vary Lipschitz continuously into \(C_t X\). The uniform estimate
+bounds each existing inverse, so a Neumann series extends invertibility
+a fixed parameter distance from each such point. The constant case
+starts the continuation. Subtract the constant path \(x\) for
+general data. Iteration on intervals of the fixed length covers
+bounded times, with matching derivatives at joins by the equation.
+\end{proof}
+
+\subsection{Existence and smoothing}
+To prove Proposition~\ref{hier:lwp}, set \(F(v;q,b)=qG(v)+b\partial_z v\).
+At datum \(x>0\) and parameters \(q_0>0,b_0\), freeze
+\(A=D_vF(x;q_0,b_0)\). With \(S_T(y,f)\) the inverse from
+Lemma~\ref{evo:cmr}, solve \(v=S_T(y,F(v;q,b)-Av)\) on paths in
+a small closed \(c^{3,\nu}\)-ball of positive radii about \(x\).
+Continuity gives \(\|D_vF-A\|<1/(4\|S_T\|)\) there for nearby
+parameters, uniformly for \(T\le1\). At the constant path \(x\)
+with reference datum and parameters the image approaches \(x\)
+uniformly as \(T\downarrow0\). For small \(T\) and nearby \(y,q,b\)
+the map therefore takes the ball into itself and contracts. The equation
+gives the second time norm, and the analytic implicit function theorem
+gives analytic dependence in both norms, since the path derivative
+of the right side has norm below \(1/4\). Linear uniqueness puts
+any solution in this fixed point equation near its starting time.
+Restart gives uniqueness and maximality, and a finite cover gives a
+common lifetime on compact sets of data.
+
+The solution restarted at \(t_0\) with parameters \(q,b\) near \(1,0\)
+is \(h(z+bt,t_0+qt)\) by equivariance. For every positive target
+time \(t_*\), compactness of its neighboring orbit segment permits
+choosing \(t_0<t_*\) so the parameter family covers \(t=t_*-t_0\).
+Point evaluation then gives joint analyticity near \((z,t_*)\).
+For \(x\in c^{j+3,\nu}\), the translated data \(x(\cdot+s)\)
+are \(C^j\) in \(c^{3,\nu}\) by integration of their translated
+derivatives and smooth approximation. The analytic solution map
+takes this curve to \(h(\cdot+s,t)\) in \(C_t c^{3,\nu}\).
+Its distributional \(j\)th derivative at zero gives the higher
+initial regularity, and \(h_t=G(h)\) gives the corresponding time derivative.
+The pullback of the Stokes solution depends continuously on \(h\)
+at each of these orders. Thus its disc integrals and
+\eqref{red:error} extend continuously to the initial time.

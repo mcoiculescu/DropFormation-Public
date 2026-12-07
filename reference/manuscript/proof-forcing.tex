@@ -1,0 +1,49 @@
+\section{Forcing by the Stokes closure}\label{forcing:section}
+
+At a fixed time put \(\delta=\delta_0,\ \omega=3-\delta,\ \varepsilon_N=m^3/l\)
+and \(L=\max_{D_\sigma}|\Lambda|\). Write \(X=H/m,\ r=R/H\) in
+\(\zeta=(s-s_c)/l\), so \(X\circ\mathcal S=f\).
+
+\begin{proposition}\label{forcing:bounds}
+Assume \eqref{sim:slope}, \([-1,1]\subset D_\sigma\),
+\(1\le T/m\le2\), \(H\ge c_0>0\) off the neck, and
+\(|E/H|\le B\varepsilon_N^2X^{2\omega}\) on it. For
+\(I=[-1/A_1,1/A_1]\), \(v=\min(1,\varepsilon_N)\), \(0<\alpha<1\), suppose
+\(\|X\|_{C^{4,\alpha}(\mathcal S(I))}\le B\) and
+\(|\partial_\zeta^j r|\le Bv^{\min(4,4+\alpha-j)}\) there for \(0\le j\le3\).
+Then, with constants depending only on \(B,\alpha,a_1,A_1,f\),
+\begin{align}
+ |M_0|+|M_1|&\le\Psi_M\varepsilon_N^2,\label{forcing:jets}\\
+ |\mathcal W|&\le\Psi_W\varepsilon_N^2|\Lambda|\min(|\Lambda|,1)^\alpha
+             \langle\Lambda\rangle^{(5-2\delta)/\delta},\label{forcing:modulated}\\
+ |\mathfrak E|/l&\le\Psi_I\varepsilon_N^2\langle L\rangle^{\omega/\delta}
+    +\varepsilon_N B_{\rm out}.\label{forcing:tension}
+\end{align}
+Here \(B_{\rm out}=S c_0^{-4}(\sup_{\mathcal Z^c}|E|+|E_c|)\).
+\end{proposition}
+\begin{proof}
+Formula \eqref{red:closure2} expresses \(E_2^*/m\) as \(\varepsilon_N^2\)
+times a polynomial in \(X,X',X'',T/m\).
+Since \(|\Delta r''|\lesssim\min(v^{2+\alpha},v^{1+\alpha}|\Delta\zeta|)
+\le v^2|\Delta\zeta|^\alpha\), the full \(E/m=E_2^*/m+Xr\)
+has \(C^{2,\alpha}(\mathcal S(I))\) norm \(O(\varepsilon_N^2)\).
+For \(g=(X-1)(X+c)^c\), the factor \(g/\zeta^2=\int_0^1(1-t)g''(t\zeta)\,dt\)
+has bounded \(C^{2,\alpha}\) norm and is at least \(A_1^{-2}\) by the
+slope bounds. Thus \(\Lambda=\zeta\sqrt{g/\zeta^2}\) and its inverse
+have bounded \(C^{2,\alpha}\) norm there. For \(U=(E/m)\circ\mathcal S\),
+\[
+ \widetilde W=\frac{\Lambda}{ff'}\int_0^1 U'(t\Lambda)\,dt,\qquad
+ \frac{\Lambda}{ff'}=\delta(f+c)^{c-1}.
+\]
+Hence \(\widetilde W\mathcal S'\) is \(O(\varepsilon_N^2)\) in \(C^{1,\alpha}(I)\).
+Its first two Taylor coefficients give \(M_0,M_1\). Subtracting
+\(M_0+M_1\mathcal S\) gives \eqref{forcing:modulated} on \(I\).
+
+On the whole neck \(|E-E_c|/m\lesssim\varepsilon_N^2f^{1+2\omega}\).
+Outside \(I\), \(|f'|\asymp f/|\Lambda|\) by the formula for \(Z\).
+Division by \(f|f'|\), followed by the same subtractions, proves
+\eqref{forcing:modulated} since \(2\omega-1=5-2\delta\).
+In \(\mathfrak E/l\) the neck density is \(f^{-4}\mathcal S'(E-E_c)/m\),
+bounded by \(C\varepsilon_N^2\langle\Lambda\rangle^{3/\delta-2}\).
+Integrate to the endpoints and use \(H\ge c_0\) on the complement.
+\end{proof}

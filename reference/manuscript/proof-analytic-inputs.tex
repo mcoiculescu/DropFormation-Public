@@ -1,0 +1,268 @@
+\section{Divergence and traction estimates}\label{an:section}
+
+\begin{lemma}\label{an:divergence}
+If $U\subset\R^3$ of diameter $d$ is star-shaped about every point of a
+ball of radius $\rho$, divergence has a linear right inverse
+$L^2_0(U)\to H^1_0(U;\R^3)$ of gradient norm $C(d/\rho)^{5/2}$.
+The subscript on $L^2$ denotes zero integral. On a fixed positive $C^2$
+periodic tube, divergence has a bounded right inverse $L^2\to H^1$.
+\end{lemma}
+
+\begin{proof}
+Scale the ball to $B_1(0)$ and put $D=d/\rho$. For
+$\omega\in C_c^\infty(B_1)$ of integral one and smooth compactly
+supported $q$ of integral zero, set
+\begin{equation}\label{an:bog-formula}
+ \int Bq\cdot v=\int_0^1\iint q(y)\omega(z)(z-y)
+                  \cdot v((1-t)y+tz)\,dy\,dz\,dt .
+\end{equation}
+The segments form a compact subset of $U$. Testing against a gradient
+gives $\operatorname{div}Bq=q$ by integration in $t$.
+Following \cite[\S\S1--2]{Duran12}, separate each component into products
+$g(y)\phi(z)$ with $(g,\phi)=(q,z_i\omega)$ or $(y_iq,\omega)$.
+For $t\le1/2$ the Fourier transform of a derivative has integrand
+$i\xi_j\widehat\phi(t\xi)\widehat g((1-t)\xi)$. Put
+$M=\sup_{\xi\ne0}|\xi|\int_0^\infty|\widehat\phi(t\xi)|\,dt<\infty$.
+Weighted Cauchy--Schwarz bounds the squared $L^2$ norm of the integral by
+\[
+ M\int_0^{1/2}\int |\xi|\,|\widehat\phi(t\xi)|
+             |\widehat g((1-t)\xi)|^2\,d\xi\,dt\le CM^2\|g\|_2^2,
+\]
+using $\zeta=(1-t)\xi$, $s=t/(1-t)$. For $t\ge1/2$ integrate in
+$z$ first. The derivative kernel $t^{-4}(\partial_j\phi)((x-(1-t)y)/t)$
+has bounded $L^2_x$ norm, giving $C\|g\|_1$. Since $|y_i|\le D$ and
+$|U|\le CD^3$, the gradient bound follows. Truncating at $t=\epsilon$
+gives compactly supported approximants bounded in $H^1_0$ by Poincar\'e.
+Their distributional limit has the same bound. Smooth mean-zero
+functions are dense by subtracting a fixed bump of integral one times the integral.
+On a cut tube the map $F(y,z)=(h(z)y,z)$ from the straight cylinder
+transports this inverse by $v\circ F=DF\,w/\det DF$, where
+$\operatorname{div}w=(\det DF)q\circ F$. Testing against a gradient
+proves the divergence identity. The $C^2$ map and inverse control the
+$H^1$ norm, and the zero end traces give periodicity. A multiple of
+$(x_1,x_2,0)/2$ lifts the mean.
+\end{proof}
+
+\begin{lemma}\label{an:korn}
+On such a tube, or a bounded Lipschitz domain with the zero-trace
+inverse above, $\|v\|_{H^1}\le C(\|Dv\|_2+\|v\|_2)$. The constant is
+uniform on images of a fixed convex cap under uniformly bounded $C^2$
+maps with uniformly bounded $C^2$ inverses. On a fixed domain,
+$\|v\|_{H^1}\le C\|Dv\|_2$ for $v$ orthogonal in $L^2$ to the rigid velocities.
+\end{lemma}
+
+\begin{proof}
+Let $g=\partial_jv_i$ and test
+$\partial_l g=\partial_lD_{ij}+\partial_jD_{il}-\partial_iD_{jl}$
+against the zero-trace divergence lift of $g-\langle g\rangle$,
+on the cut domain for a periodic tube. Integration by parts gives
+$\|g-\langle g\rangle\|_2\le C\|Dv\|_2$. For a test function $\psi$
+of integral one,
+$\langle g\rangle=-\int v_i\partial_j\psi-\int(g-\langle g\rangle)\psi$.
+Transport the lift as above and $\psi$ as a density for uniformity.
+If the second inequality failed, unit $H^1$ fields with strain tending
+to zero would converge along a subsequence in $L^2$ to a rigid field
+by the derivative identity. Orthogonality and the first bound give a contradiction.
+\end{proof}
+
+\begin{lemma}\label{an:trace}
+On a fixed $C^1$ chart, including the lateral wall of a tube segment,
+$H^1$ has bounded $L^2$ trace.
+\end{lemma}
+
+\begin{proof}
+In flattened collar coordinates cut off in the inward direction $s$.
+Integration of $\partial_s|v|^2$ gives the bound
+$2\|v\|_2\|\partial_s v\|_2$ for the squared trace. Use the chart
+Jacobians and density, extending across the ends for a segment.
+\end{proof}
+
+\begin{lemma}\label{an:bessel}
+For $\nu=0,1$, $0<\delta<\pi/2$ and $|\arg z|\le\pi/2-\delta$,
+\[
+ I_\nu(z)=\frac{e^z}{\sqrt{2\pi z}}
+    \left(1+\frac{1/8-\nu/2}{z}+O_\delta(|z|^{-2})\right)
+ \quad(|z|\to\infty)
+\]
+with principal square root.
+\end{lemma}
+
+\begin{proof}
+Extract the $\nu$th Fourier coefficient of $e^{z\cos\theta}$ by its
+power series. Substitution $t=1-\cos\theta$ gives
+$I_\nu(z)=e^z\pi^{-1}\int_0^2 e^{-zt}(1-\nu t)/\sqrt{t(2-t)}\,dt$.
+On $[0,1]$ the factor $(1-\nu t)/\sqrt{2-t}$ equals
+$2^{-1/2}(1+(1/4-\nu)t+O(t^2))$. Integrate the first two terms by
+$\int_0^\infty e^{-zt}t^{s-1}\,dt=\Gamma(s)z^{-s}$. Since
+$\Re z\ge|z|\sin\delta$, the remainder integral is $O_\delta(|z|^{-5/2})$
+and the tails beyond one are exponentially small.
+\end{proof}
+
+\begin{lemma}\label{an:stokes}
+Fix $\eta>0$, $0<\beta<1$ and an integer $m\ge-1$. Set $k=m+1$,
+$j=\max(2,k+1)$, $Y_m=C^{m,\beta}$ for $m\ge0$, and $Y_{-1}=L^\infty$.
+Take $V=Q=U$ for a fixed positive periodic $C^{j,\beta}$ tube $U$, or
+$V=U\cap B_r$, $Q=U\cap B_R$ for concentric balls $0<r<R$ in an
+interior or $C^{j,\beta}$ boundary chart. Suppose $(u,p)\in H^1(Q)\times L^2(Q)$
+has divergence $d$ and, for tests supported away from artificial boundaries,
+\[
+ \int_Q S:\nabla v=\int_Q f\cdot v+\int_{\partial U\cap\overline Q} b\cdot v,
+ \qquad S=2\eta D(u)-pI+\Phi .
+\]
+Then, with data norms on $Q$ and its physical boundary,
+\begin{equation}\label{an:stokes-estimate}
+ \|u\|_{C^{k+1,\beta}(\overline V)}+\|p\|_{C^{k,\beta}(\overline V)}
+ \le C\big(\|f\|_{Y_m}+\|\Phi,d,b\|_{C^{k,\beta}}+\|u,p\|_{L^2(Q)}\big).
+\end{equation}
+Tuple norms are sums. Local constants depend only on $m,\beta,\eta,r,R$
+and the graph bound. At $m\ge0$, little H\"older charts and data give
+little H\"older solutions at the stated orders.
+\end{lemma}
+
+\begin{proof}
+\emph{Flat domains.}
+Start with smooth fields and data supported in a fixed ball of $\R^3$
+or of $y=x_3\ge0$. Extend half-space volume data at order $a+\beta$ by
+$\sum_{i=1}^{a+1}\lambda_i v(x',-iy)$, where
+$\sum_i\lambda_i(-i)^n=1$ for $0\le n\le a$. Matching jets preserves
+the norm. Single reflection suffices for bounded data.
+For $F=f+\operatorname{div}\Phi+\eta\nabla d$ and $e=\xi/|\xi|$,
+Fourier transformation of $-\eta\Delta v+\nabla\pi=F$, $\operatorname{div}v=d$ gives
+\begin{equation}\label{an:flat-volume}
+ \widehat v=\frac{(I-e\otimes e)\widehat F}{\eta|\xi|^2}
+               -\frac{i\xi\widehat d}{|\xi|^2},\qquad
+ \widehat\pi=\eta\widehat d-\frac{i\xi\cdot\widehat F}{|\xi|^2}.
+\end{equation}
+On $(f,\Phi,d)$ the velocity orders are $(-2,-1,-1)$ and the pressure
+orders $(-1,0,0)$. At frequency $2^n$ the annular kernel of order $a$
+is bounded by $C_N2^{(3+a)n}(1+2^n|x|)^{-N}$ by scaling and integration
+by parts. Vanishing moments gain $2^{-(l+\beta)n}$ against a
+$C^{l,\beta}$ Taylor remainder. Thus for $n\ge0$ the blocks of
+$(\nabla^{k+1}v,\nabla^k\pi)$ are $O(2^{-\beta n})$ in supremum norm
+per unit data norm, including the $O(2^{-n})$ bounded force contribution
+at $k=0$. One more derivative costs $2^n$, so splitting increments at
+$2^n|\Delta x|=1$ gives $C^\beta$. Low blocks sum by the kernel
+supremum and compact support. Summing the kernel bound off zero gives
+$C|x|^{-3-a}$ for $a=-2,-1,0$. Hence $v=O(|x|^{-1})$ and
+$\nabla v,\pi=O(|x|^{-2})$ at infinity.
+
+The residual traction $G=b-(2\eta D(v)-\pi I+\Phi)(-e_3)$ on the
+plane therefore has bounded $C^{k,\beta},L^{6/5},L^2$ norms. A normal
+cutoff tending to the half-space indicator gives this boundary value
+in the weak equation by continuity of the stress. For $t=|\xi|>0$,
+$\omega=\xi/t$, the homogeneous traction correction has tangential modes
+\begin{equation}\label{an:flat-traction}
+ \begin{aligned}
+ \widehat w&=(A+yB)e^{-ty},& \widehat q&=ce^{-ty},\\
+ A'&=(I-\omega\otimes\omega/2)\widehat G'/(\eta t),
+ &A_3&=\widehat G_3/(2\eta t),\\
+ c&=\widehat G_3-i\omega\cdot\widehat G',& B&=c(-i\omega,1)/(2\eta).
+ \end{aligned}
+\end{equation}
+Primes denote tangential components. Momentum fixes $B$, divergence
+gives $c=2\eta(tA_3-i\xi\cdot A')$, and the two traction equations give
+$\widehat G'=\eta t(I+\omega\otimes\omega)A'$, $\widehat G_3=2\eta tA_3$.
+For $l$ derivatives the annular kernel $L^1$ bounds are
+$C_l2^{(l-1)n}e^{-c_12^ny}$ for $w$ and $C_l2^{ln}e^{-c_12^ny}$
+for $q$, since rescaled frequency derivatives introduce only polynomial
+factors in $2^ny$. The preceding increment split applies in all
+directions. For $n<0$, Young's inequality on the plane gives
+$\|G_n\|_\infty\le C2^{5n/3}\|G\|_{6/5}$, summable even at order $-1$.
+The annuli reconstruct $G$ since $G\in L^2$.
+
+Plancherel and normal integration bound
+$\|\nabla w_n,q_n\|_2+\|w_n\|_6\le C2^{-n/2}\|G_n\|_2$
+with a slightly enlarged data block. For the $L^6$ term use the
+velocity factor $2^{-n}$, planar Bernstein $2^{2n/3}$ and normal
+integration $2^{-n/6}$. The series sums by
+$\|G_n\|_2\le C\min(2^{2n/3}\|G\|_{6/5},\|G\|_2)$.
+Subtracting the constructed fields leaves a homogeneous pair $(V,P)$
+with $V\in L^6$, $\nabla V,P\in L^2$. Test with $\chi_R^2V$, with
+$\chi_R$ cutting off across $A_R=B_{2R}\setminus B_R$ and
+$|\nabla\chi_R|\le C/R$. The error is at most
+$C\|DV,P\|_{L^2(A_R)}\|V\|_{L^6(A_R)}\to0$. Thus $V$ is rigid and
+$P$ constant, both zero by integrability.
+
+\emph{Localization.}
+Rotate to the tangent plane, scale by $\lambda$ and flatten by
+$\Theta(y)=(y',y_3+a(\lambda y')/\lambda)$. The scaling factors for
+$(p,f,\Phi,d,b)$ are $(\lambda,\lambda^2,\lambda,\lambda,\lambda)$.
+On a fixed box $J=(D\Theta)^{-1}$ satisfies
+$\|J-I\|_{C^{k,\beta}}\le C\lambda$ since $\nabla a(0)=0$ and $j\ge\max(2,k+1)$.
+The transformed stress and divergence are
+$(2\eta\operatorname{sym}(\nabla u J)-pI+\Phi\circ\Theta)J^{\mathsf T}$
+and $\operatorname{tr}(\nabla u J)$, with unit volume Jacobian and
+the surface Jacobian on $b$. Their solution-dependent errors in the
+flux and divergence norms are $O(\lambda)\|\nabla u,p\|_{C^{k,\beta}}$,
+absorbed by the flat estimate for supported pairs.
+
+On nested half-boxes $Q_s=(-s,s)^2\times(0,s)$, $1\le s<t\le2$,
+cut off to $Q_t$ by $\chi=1$ on $Q_s$. In physical coordinates
+$(\chi u,\chi p)$ has total stress $\chi S$ with flux
+$\chi\Phi-2\eta\operatorname{sym}(u\otimes\nabla\chi)$, force
+$\chi f-S\nabla\chi$, divergence $\chi d+u\cdot\nabla\chi$ and
+traction $\chi b$. Thus with $X_s$ the top norm and $Y_s$ its
+$C^{k+1}\times C^k$ part, $X_s\le C(t-s)^{-N}(D+Y_t)$ for data norm
+$D$ on $Q_2$. Indeed the force uses only $Y_m$ of the stress.
+Finite reflection across the box faces followed by convolution at
+scale $l$ gives $Y_t\le Cl^\beta X_t+Cl^{-A}\|u,p\|_2$ by the
+H\"older increments and Cauchy--Schwarz on the kernel derivatives.
+Choose $Cl^\beta(t-s)^{-N}=\theta$ and iterate on $s_i=2-2^{-i}$.
+The resulting geometric series converges for $\theta 2^{N(1+A/\beta)}<1$,
+and the smooth remainder $\theta^iX_2$ vanishes. Interior boxes use
+the full-space bound. The graph norm and $R-r$ give a uniform box
+size. Nearby pairs lie in a common box and separated pairs use the
+supremum.
+
+\emph{Weak solutions.}
+Use a fixed smooth convex cap whose flat face contains the larger
+patch. Apply the graph shear, cut off beyond the patch, and extend a
+localized pair by zero using the preceding cutoff identity. In the
+interior use the undeformed cap. Add $\rho u$ to momentum with smooth
+$\rho\ge0$ supported off the target and positive on an open set.
+Lemmas~\ref{an:divergence}--\ref{an:korn} give a bounded mixed inverse
+$(H^1)^*\times L^2\to H^1\times L^2$. Indeed the Piola lift and an
+affine field realize every divergence. Compactness gives shifted Korn
+coercivity since a rigid field vanishing on $\{\rho>0\}$ is zero.
+Lax--Milgram on solenoidal fields and testing against the lift recover
+velocity and pressure.
+
+On smooth caps with smooth data, cutoff tangential translations
+$(y',y_3)\mapsto(y'+h\zeta(y),y_3)$ in flattened coordinates preserve
+the domain for small $h$. Pulled-back mixed operators and data depend
+smoothly on $h$ in norm by the Jacobian formulas. Differentiating the
+inverse on $\{\zeta=1\}$ gives all tangential derivatives in
+$H^1\times L^2$. Interior translations give all derivatives there.
+At a boundary graph $N=(-\nabla a,1)$ the differentiated divergence
+and momentum equations for pullbacks $U,P$ give
+\[
+ N\cdot\partial_3^2U=\partial_3(d\circ\Theta)-\sum_{i=1}^2\partial_i\partial_3 U_i,
+ \qquad -\eta|N|^2\partial_3^2U+N\partial_3P=K .
+\]
+Here $K$ uses smooth data, at most one normal velocity derivative
+and only tangential pressure derivatives. Dotting with $N$ recovers
+$\partial_3P$, then $\partial_3^2U$. Normal differentiation and
+induction give all higher derivatives in $L^2$, hence smoothness.
+
+On the fixed cap the localized shifted data are $L^2$ in all four
+slots and agree with the original data near the target. Cut off there,
+reflect and mollify the inner data with uniform stated norms, including
+the bounded force at $m=-1$. Approximate the outer data in $L^2$ by
+smooth data supported off a smaller box. Mollify the graph with
+uniform $C^{j,\beta}$ bounds and convergence in $C^2$, keeping the
+shift zero on that box. The pulled-back operators converge in norm
+by the Jacobian formulas. The right sides converge in the mixed data
+space by the trace bound. Inversion gives strong $H^1\times L^2$
+convergence, while the local smooth estimate gives compactness through
+the top integer orders. Its H\"older quotients pass to the weak limit.
+A cover, lifted locally on periodic tubes, gives \eqref{an:stokes-estimate}.
+
+For little H\"older charts and data at $m\ge0$, mollification converges
+in their full norms. On common flattened boxes apply the estimate for
+one graph to differences of approximants. The additional flux and
+divergence are coefficient differences times solution factors uniformly
+bounded on a larger box. These vanish in $C^{k,\beta}$ and the remainder
+in $L^2$. The smooth pullbacks therefore converge in the top norms.
+The chain rule and smooth approximation of the chart give the
+little H\"older conclusion in physical coordinates.
+\end{proof}

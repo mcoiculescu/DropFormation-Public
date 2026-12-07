@@ -1,0 +1,113 @@
+\section{Derivative bounds along volume labels}\label{sup:section}\label{sup:targets}
+
+On a bootstrap interval use the coordinates of Section~\ref{hier:neck}
+and set \(X_j=\partial_\zeta^j X\), \(q=T/m\), \(\alpha=\alpha_*\).
+We first express the shape bounds in terms of the two derivative
+bounds \(x_*\) and \(V\) from \eqref{boot:bounds-neck}.
+
+The relaxed bounds imply, for any fixed
+\(x_*,V,0<\zeta_c\le1\) and \(\Lambda_c=\zeta_c/16\),
+\begin{equation}\label{sup:shape}
+ |X_j|\le C_j X\langle\zeta\rangle^{-j}\qquad(1\le j\le4).
+\end{equation}
+On \(|\zeta|\le\zeta_c\), integrate from \(X_1(0)=0\), \(X_2(0)=f''(0)\).
+Elsewhere \(|\Lambda|\ge\Lambda_c\) because \(\mathcal S(0)=0\) and
+\(1/4\le\mathcal S'\le4\). Write \(h=\langle\Lambda\rangle\asymp\langle\zeta\rangle\).
+The derivatives through order four at zero of
+\([\mathcal S(\Lambda+hy)-\mathcal S(\Lambda)]/h\) are bounded, the
+first from below by \(1/4\). Differentiate its inverse and compose
+with \(f(\Lambda+hy)/f(\Lambda)\), using \eqref{boot:data-f}.
+
+\paragraph{The forcing.}
+On the neck \(w\lesssim v=\varepsilon_N X^\omega\lesssim\varepsilon\) and
+\(lw/H^3\lesssim X^{-\delta_0}\) by Lemma~\ref{boot:envelope}. Thus the ordinary label estimate \eqref{sup:forcing-env} for \(e=E/H\) gives
+\begin{equation}\label{sup:window-remainder}
+ |\partial_\zeta^j e|\le C v^{\min(2,\kappa-j)}X^{-j\delta_0} \qquad(0\le j\le4).
+\end{equation}
+In particular all four derivatives and the value of \(e\) are
+\(O(\varepsilon_N^\alpha)\) on a fixed core, with \(e(0)=O(\varepsilon_N^2)\).
+
+\paragraph{The core.}
+By Lemma~\ref{boot:tc}, \(H\in C_tC_s^{10}\cap C_t^1C_s^8\) and
+\(s_c,m,l\in C^1\). This also permits four differentiations on
+the signed branches up to their physical endpoints. A dot denotes
+\(d/d\sigma\) at fixed label. The modulation laws preceding \eqref{sim:inverse} give
+\[
+ \dot\zeta=a\zeta+M_0,\qquad
+ \dot X=u_q(X)-e(0)X+e,\qquad a=\gamma_0+p+M_1,
+ \quad u_q(x)=(q-1)x+1-q/x .
+\]
+Choose \(x_*=4(1+12f''(0)^2+\max_{j=3,4}\|f^{(j)}\|_{\infty,[-1,1]})\).
+For \(j=3,4\), differentiation gives
+\[
+ \dot X_j=(u_q'(X)-e(0)-ja)X_j+G_j+\partial_\zeta^j e,
+ \qquad G_j=\partial_\zeta^j u_q(X)-u_q'(X)X_j .
+\]
+As \(\zeta_c\downarrow0\), the relaxed bound \(|X_3|\le2x_*\)
+gives \(X_1\to0\) and \(X_2\to f''(0)\) uniformly on
+\(|\zeta|\le\zeta_c\). By the chain rule \(G_3=o(1)\) and
+\(G_4=3u_q''(1)f''(0)^2+o(1)\), uniformly for \(1\le q\le2\) by \eqref{boot:t-range}.
+Since \(|u_q''(1)|\le4\), fix \(\zeta_c\) so that \(|G_j|\le x_*/4\).
+The coefficient of \(X_j\) is at most
+\(-(j-2)(\gamma_0+p)+e(0)-jM_1<-1/2\),
+using \(X\ge1\), \(q=q_\infty+p+e(0)\) and \eqref{forcing:jets}
+for small slenderness. Then \(|\partial_\zeta^j e|\le x_*/4\) and
+\(a\zeta+M_0\) points out at both core endpoints. Integration back
+to time zero gives \(|X_j|\le x_*\) by the initial bounds.
+
+Put \(P=(X-1)(X+c)^c\), so \(P''(0)=2\) and \(\|P\|_{C^4}\le C(x_*)\)
+on the core. The square root in \eqref{boot:chart-quotient} and
+\(P'(\zeta)/\zeta=\int_0^1P''(t\zeta)dt\) give
+\(\Lambda'=1+O_{x_*}(\zeta_c)\). Shrink \(\zeta_c\) so that
+\(|\mathcal S'-1|\le1/20\) on \(|\Lambda|\le\Lambda_c\), which lies
+in the core. At its two ends the derivatives through order four of
+\(\pm\sqrt P\) and its inverse are bounded in terms of \(x_*,\Lambda_c\),
+since \(P=\Lambda_c^2>0\) there.
+
+\paragraph{The signed branches.}\label{sup:signed}
+Put \(d=\delta_0\), \(h=\langle\Lambda\rangle\), \(g=\Lambda(1+b)\) and
+\(W=(f\,e\circ\mathcal S-e(0))/(ff')\).
+Fix \(|\Lambda|\ge\Lambda_c\) in the chart and put \(F=f(\Lambda)\).
+Evaluate functions at \(\Lambda+hy\), holding \(h,F\) fixed.
+The \(y\)-derivatives at zero of \(f/F\), \(g/h\) and \(F^2/(hff')\)
+are bounded through order four.
+Indeed \(\Lambda f'=P(f)=(f-1)(f+c)/(df)\), so
+\(\Lambda\partial_\Lambda\) acts on rational functions of \(f\) by
+\(P\partial_f\), preserving their degree bound at infinity.
+Use \(g/\Lambda=1+(d-1)(f-1)/(f+c)\),
+\(1/(ff')=\Lambda/(fP(f))\), and smoothness on compact cut intervals.
+The relaxed bounds control the positive-order derivatives of
+\(\mathcal S/h\) in this scale. Since \(h\asymp f^d\),
+\eqref{sup:window-remainder} and the chain rule bound the derivatives
+of \(e\circ\mathcal S\), including its value, by \(C v^\alpha\).
+Thus, with \(v=\varepsilon_N f^{3-d}\),
+\[
+ D_W:=\sup_{\rm cut}\max_{0\le i\le4}
+        h^{i-1}|W^{(i)}|\le C\sup_{\rm cut}(v^\alpha/f)
+        \le C\varepsilon_N^\alpha .
+\]
+Here \(|e(0)|\le C\varepsilon_N^2\), and \((3-d)\alpha<1\).
+Equations \eqref{forcing:jets} and \eqref{boot:epsilon-decay} make
+\(\int(|M_1|+D_W)\,d\sigma\) arbitrarily small after the targets are fixed.
+
+Along each fixed label, \(\dot\Lambda=U=\gamma_0\Lambda+pg+W\) and
+\(\dot{\mathcal S}=(\gamma_0+p+M_1)\mathcal S+M_0\).
+For \(V_k=h^{k-1}\mathcal S^{(k)}\), differentiation gives
+\[
+ \dot V_k=\bigl(\gamma_0+p+M_1-kU'+(k-1)\Lambda U/h^2\bigr)V_k
+ -\sum_{j=2}^k\binom kj h^{j-1}U^{(j)}V_{k+1-j}.
+\]
+Integrate from time zero or the last meeting with \(|\Lambda|=\Lambda_c\).
+The two physical edges themselves follow this law.
+As \(g'=1+(d-1)(f-1)(f+2)/(f(f+c))\in[1,d]\),
+\(|\tfrac{d}{d\sigma}\log V_1|\le(d-1)|p|+|M_1|+D_W\).
+Initial and core slopes therefore give
+\(|\log V_1|\le\log(3/2)+3(d-1)/20+1/20<\log2\)
+for sufficiently small slenderness.
+For \(N=\max_{1\le k\le4}|V_k|\) the dilation contributes
+\(-(k-1)\gamma_0/h^2\) on the diagonal. The other coefficients give
+\(D^+N\le(C_f|p|+|M_1|+20D_W)N\), with \(C_f\) depending only
+on the profile since \(g\) is smooth through zero.
+One signed target is therefore \(e^{3C_f/20+1}\) times the
+maximum of the initial and core-entry bounds for \(N\), fixed by the
+data and \(\Lambda_c\) since \(h^{k-1}<2\) at entry.

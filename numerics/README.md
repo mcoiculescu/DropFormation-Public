@@ -1,0 +1,9 @@
+# Profile computation and experimental data
+
+The profile parameter is \(r=\sqrt{f_\delta-1}\) for \(y\ge0\). The code evaluates \(y=r(r^2+2\delta)^{\delta-1/2}\) and integrates the Eulerian coordinate from the reference manuscript on a uniform \(r\)-grid. Reflection gives the negative half of each profile. The Eulerian interpolation is tested by grid doubling and by quadrature at four prescribed values of \(r\).
+
+[`rothert-2001-fig5a.csv`](rothert-2001-fig5a.csv) contains the centers of 27 open-circle markers from Fig. 5(a), printed page 084501-3, in Rothert, Richter and Rehberg, *Phys. Rev. Lett.* **87** (2001), 084501. The two columns give PDF page coordinates in points with the origin at the lower left. Each center was obtained from the four vector path segments of its marker. The axial calibration uses 377.512 and 541.062 points for 1.05 and 0.75 mm. The radius calibration uses 332.434 and 378.534 points for 130 and 140 µm. [Published source PDF](https://epub.uni-bayreuth.de/id/eprint/4029/1/PhysRevLett.87.084501.pdf)
+
+A parabola fitted to the seven points nearest the sampled minimum gives the neck center \(z_c\approx0.914485\) mm and radius \(h_{\min}\approx129.0343\) µm. Unweighted least squares over all 27 points fits the axial dilation \(b\) in \(h_{\min}\Phi((z-z_c)/b)/\Phi(0)\). The resulting \(b\) is about 0.0002425 mm in the manuscript's coordinate and the RMS radius residual is 0.6184 µm. The dimensionless overlay uses the same fit. It plots each measurement at \((z-z_c)/b\) and divides the measured radius by \(h_{\min}\).
+
+The reported viscosity of 99 mPa s and surface tension of 64.6 mN/m, together with the measured slope of 45.3 mm/s from Fig. 4(a), give the dimensionless minimum-radius coefficient 0.069423. The theoretical coefficient is 0.07092973. This slope comparison uses the independently reported experimental slope. The experimental analysis of the axial scale in Fig. 6 uses the theoretical exponent as an input.

@@ -1,0 +1,250 @@
+\section{The instantaneous closure estimates}\label{el:section}
+
+\subsection{Comparison at fixed force}\label{el:ansatz}
+
+Work in the units \(\gamma=\eta=1\). Put \(\rho=r/h\),
+\(\langle v\rangle=2\int_0^1v(\rho)\rho\,d\rho\),
+\(\iota=(1+a_1^2)^{-1/2}\) and \(\vartheta=T/h\).
+For \(X=h^d\widehat X(\rho,z)\), axial differentiation at fixed \(r\) gives
+\(h^{1-d}\partial_zX=Z_d\widehat X\), where
+\(Z_d=\mathcal D+da_1-a_1\rho\partial_\rho\) raises jet weight by one
+by \eqref{red:jet}.
+
+Write the comparison velocity as \(u_{a,z}=U(z)+v(\rho,z)\),
+\(\langle v\rangle=0\), and \(u_{a,r}=L\). Set
+\[
+ b=hU',\quad B=b+Z_0v,\quad
+ L=-\rho^{-1}\int_0^\rho yB(y)\,dy,\qquad
+ P=hp_a=2\langle B\rangle+2\iota-\vartheta+\Pi,\quad\langle\Pi\rangle=0 .
+\]
+The integral enforces divergence zero and \(P\) enforces force \(\pi T\)
+by \eqref{red:error}. Write \(f=\operatorname{div}\sigma_a\),
+\(g=\sigma_a n+\kappa_h n\), where \(\sigma_a=2D(u_a)-p_a I\).
+Since \(B=h\partial_z u_{a,z}\), the two momentum components and radial
+wall traction are
+\begin{align*}
+ F_r=h^2 f_r&=\partial_\rho(\partial_\rho+1/\rho)L
+                       +Z_{-1}Z_0 L-\partial_\rho P,\\
+ F_z=h^2 f_z&=(\partial_\rho+1/\rho)\partial_\rho v+Z_{-1}(B-P),\\
+ H=hg_r/\iota&=\big[-P+2\partial_\rho L-a_1(Z_0L+\partial_\rho v)\big]_{\rho=1}
+                   +\iota-a_2\iota^3 .
+\end{align*}
+Differentiating the exact section force gives
+\(\langle F_z\rangle=2hg_z/\iota\), since
+\((h\iota)'=hh'\kappa_h\). Thus cancelling the volume residual also
+cancels axial traction.
+
+For \(M=3,5\) start with \(b=v=\Pi=0\) and cancel the terms of
+weights \(n=0,\ldots,M-1\) in order. Write \([\cdot]_n\) for the
+homogeneous part, Taylor expanding \(\iota\) at \(a_1=0\).
+Only \(F_r,H\) have even weights and only \(F_z\) has odd weights,
+by the following recursion.
+At even \(n\), add to \(\Pi\) the mean-zero primitive of \([F_r]_n\)
+in \(\rho\). Recompute \(H\) and add \([H]_n/3\) to \(b\).
+Indeed a change \(c\) in \(b\) changes \(L\) by \(-c\rho/2\),
+\(P\) by \(2c\), and hence \(H\) by \(-3c\) at this weight,
+without changing \([F_r]_n\). At odd \(n\), add the mean-zero
+polynomial \(v_n\) with
+\[
+ v_n'(\rho)=-\rho^{-1}\int_0^\rho y[F_z]_n(y)\,dy .
+\]
+Its radial Laplacian cancels \([F_z]_n\). Its contributions to \(B,L,P,H\) have higher weight. The radial fields \(L,F_r\) are
+odd in \(\rho\), and \(v,B,P,F_z\) are even, so all radial primitives
+are regular at the axis. These operations are affine in \(\vartheta\).
+
+The first three steps give
+\[
+ b_0=(\vartheta-1)/3,\qquad
+ v_1=(4\vartheta-5)a_1(\rho^2-1/2)/12,\qquad
+ -3b_2=((3+\vartheta)a_2+(1-3\vartheta)a_1^2)/4 .
+\]
+The mean is \(U\), so \(E^{(M)}/h=\vartheta-1-3b\) is exactly
+\(E_2^*/h\) at \(M=3\) and differs from it by a weight-four
+polynomial at \(M=5\). The actual pressure retains \(2\iota\)
+unexpanded. All coefficients are periodic and integrating \(U'=b/h\)
+produces at most an axial translation per period.
+
+The polynomials \(b,\Pi\) end at weight \(M-1\), and \(v\) at \(M-2\). Thus \(B,L\) involve jets through \(M-1\), the wall stresses through
+\(M\), and the bulk residuals through \(M+1\). For \(s=s_{\nu,M+1}\le1\),
+a monomial of weight \(w\) has size at most \(s^{\min(w,\nu)}\), since
+\(\sum\min(j,\nu)\ge\min(\sum j,\nu)\) over its factors.
+Taylor's formula bounds the omitted terms in powers of \(\iota\)
+by \(C|a_1|^{2\lceil M/2\rceil}\). Consequently, with
+\(\mathfrak a=h\|f\|_{L^2(D(z))}\), \(\mathfrak b=h|g|_{r=h}\),
+\begin{equation}\label{el:residual-bound}
+ \mathfrak a+\mathfrak b\le C(1+|\vartheta|)s^{\min(M,\nu)} .
+\end{equation}
+Here \(D(z)\) is the section disk. At \(M=3\) the weight-zero
+gradient is \(qL_0\), where \(q=b_0/h\) and
+\(L_0=\operatorname{diag}(-1/2,-1/2,1)\), since
+\([L]_0=-b_0\rho/2\). The remaining normalized gradient terms have
+positive weight and jet index at most three, whence
+\begin{equation}\label{el:grad-ansatz}
+ h|\nabla u_a-qL_0|\le C(1+|\vartheta|)s_{2,4},
+ \qquad h^2q'=a_1(1-2\vartheta)/3
+\end{equation}
+when \(s_{2,4}\le1\).
+
+\subsection{Strain, pressure and axial screening}\label{el:sv}
+
+Write \(S(c)\) for the tube slab \(|z-c|<h_c=h(c)\). For
+\(\delta=\max(\|h_z\|_\infty,\|hh_{zz}\|_\infty)\le1/40\) and
+an axisymmetric swirl-free field \(w\) with axial mean \(w_S\) there,
+\begin{equation}\label{el:kornlocal}
+ h_c^{-1}\|w-w_S e_z\|_2+\|\nabla w\|_2\le C\|Dw\|_2 .
+\end{equation}
+Scale to \(h_c=1\). The maps \((y',z)\mapsto(h(z)y',z)\) and their
+inverses have uniform \(C^2\) bounds, so the divergence lift and Korn
+bound of Lemmas~\ref{an:divergence} and~\ref{an:korn} are uniform.
+If the claimed estimate failed, a mean-subtracted sequence of unit \(H^1\) norm and vanishing
+strain would, after pullback, converge weakly in \(H^1\) and strongly
+in \(L^2\) along a subsequence of maps converging in \(C^1\). Its limit
+on the limiting slab is rigid, hence an axial translation by symmetry,
+and zero by its mean. The uniform Korn bound contradicts normalization.
+The same proof gives a constant depending on \(K\) on any unit slab
+with \(9/10\le h\le11/10\) and \(\|h\|_{C^2}\le K\).
+
+On \(S_a=\{|x'|<h(z),\ |z|<a\}\), \(1/2\le a\le3/2\), with
+\(9/10\le h\le11/10\) and \(|h'|\le1/40\), a weak traction pair
+with body force \(F\) and lateral traction \(G\) satisfies
+\begin{equation}\label{el:pressure}
+ \|p\|_2\le C(\|Dw\|_2+\|F\|_2+\|G\|_{L^2(\partial_{\rm lat}S_a)}) .
+\end{equation}
+To see star-shapedness about \(B_{1/4}\), observe that at fraction \(t\)
+toward \(x\) the radius is at least \(h(x_z)-2(1-t)/40\), exceeding
+\(th(x_z)+(1-t)/4\) for \(t<1\). A smooth axial bump \(\zeta\) of integral
+one in \((-1/4,1/4)\) gives \(v_0=(x',0)\zeta/(2\pi h^2)\) with divergence
+of integral one. For any \(b\in L^2\), lift \(b-(\int b)\operatorname{div}v_0\)
+by Lemma~\ref{an:divergence} and add \((\int b)v_0\). The resulting
+lift has zero end traces and \(H^1\) norm \(C\|b\|_2\). Test with the
+lift of \(p\), using the lateral trace bound and symmetry averaging.
+
+For \(W=u-u_a\), \(p=p_u-p_a\) put \(S=2D(W)-pI\).
+Equal forces give \(\int_{D(z)}S_{zz}=0\). In the weak error identity
+\(\int S:\nabla\varphi=\int f\cdot\varphi-\int_{\Sigma_h}g\cdot\varphi\),
+test with \(\psi V\), where \(V=W-az e_z\) is periodic after subtracting
+the axial drift. On the periodic lift take
+\(\psi=e^{-\mu d(z,z_0)}\), \(0<\mu\le1/400\), by using its periodization
+on one period. The weight and derivative have summable translates since
+\(h\) is positive and bounded. Then
+\[
+ 2\int\psi|DW|^2=\int\psi f\cdot V-\int_{\Sigma_h}\psi g\cdot V
+                     -\int\psi' S e_z\cdot V .
+\]
+The first two terms together permit subtraction of any axial function
+from \(V\) by \(\langle F_z\rangle=2hg_z/\iota\). The last permits the same
+subtraction by zero force, which also cancels the derivative of the drift.
+
+Tile the line by successive intervals \(I_j\) of length \(h_j=h(z_j)\)
+centered at \(z_j\), matching endpoints via the increasing bijections
+\(z\mapsto z\pm h(z)/2\). The doubled intervals containing \(z\) have \(h_j\asymp h(z)\), with disjoint inner
+intervals inside \((z-Ch(z),z+Ch(z))\), so their number is bounded.
+Let \(X_j=\|DW\|_{L^2(S(z_j))}\) and
+\(Y_j^2=\int_{2I_j}(\mathfrak a^2+\mathfrak b^2)\,dz\).
+Subtract the slab axial mean from \(W\) on \(I_j\). Its volume and wall
+norms are bounded by \(Ch_jX_j\) and \(Ch_j^{1/2}X_j\), by
+\eqref{el:kornlocal} and the scaled trace bound. Rescaling \eqref{el:pressure}
+gives \(\|p\|_{L^2(S(z_j))}\le C(X_j+Y_j)\), since
+\(h_j\|f\|_2+h_j^{1/2}\|g\|_{L^2(\partial_{\rm lat}S(z_j))}\le CY_j\).
+Thus the contribution of \(I_j\) is bounded by
+\(C\sup_{I_j}\psi[X_jY_j+\mu X_j(X_j+Y_j)]\), using \(h|\psi'|\le\mu\psi\).
+The ratio of the maximum and minimum weights on a doubled tile is bounded by \(e^{2\mu/(1-\delta)}\).
+Summation and Cauchy--Schwarz give \(2I\le C_0\mu I+C_1\sqrt{IJ}\), where
+\begin{equation}\label{el:sv-energy}
+ I=\int\psi|DW|^2\le C_1^2J,\qquad
+ J=\int\psi(\mathfrak a^2+\mathfrak b^2)\,dz,\qquad
+ 0<\mu\le\mu_C=\min(1/400,(1+C_0)^{-1}).
+\end{equation}
+If \(4\delta\le\mu\), then \(h/h_0\le e^{\delta d}\),
+\(h_0=h(z_0)\). Taking out the squared weighted supremum and integrating
+in signed natural distance \(\int_{z_0}^z h^{-1}\), with remaining
+decay at least \(\mu/2-\delta\ge\mu/4\), gives
+\begin{equation}\label{el:local-energy}
+ h_0^{-1}\int_{S(z_0)}|DW|^2
+ \le C\mu^{-1}\sup_z\big[e^{-\mu d(z,z_0)/4}(\mathfrak a+\mathfrak b)\big]^2 .
+\end{equation}
+Indeed the weight is bounded below on \(S(z_0)\) since \(d\le1/(1-\delta)\).
+
+\paragraph{Window energy.}
+Suppose \(\rho_*/2\le h\le2\rho_*\) on \(|z-z_c|<M\rho_*\),
+\(M\ge1\), and \(s_{2,4}\le1\) on the period. Write \(W_M\) for this
+window, \(\Psi_M=\sup_{W_M}(1+|\vartheta|)s_{2,4}\), and
+\[
+ \mathcal E_M=\sup_{|z_0-z_c|<(M+2.01)\rho_*}\ 
+   \sup_z e^{-\mu d(z,z_0)/4}(1+|\vartheta|)s_{2,4}^2 .
+\]
+Use the cubic comparison and \(4\delta\le\mu\le\mu_C\). Every inner tile
+meeting the window has \(h_j\le2\rho_*/(1-\delta/2)<2.01\rho_*\).
+Its centre therefore enters \(\mathcal E_M\), and their disjoint lengths
+sum to at most \(2(M+2.01)\rho_*\). By \eqref{el:kornlocal},
+\eqref{el:local-energy} and \eqref{el:residual-bound} with \(\nu=2\),
+the integral of \(|\nabla W|^2\) is at most
+\(C(M+3)\rho_*\mu^{-1}\mathcal E_M^2\).
+The radius bounds and \eqref{el:grad-ansatz} give
+\(\rho_*|q-q(z_c)|\le CM\Psi_M\) and
+\(\rho_*|\nabla u_a-qL_0|\le C\Psi_M\). Thus
+\begin{equation}\label{el:window-energy}
+ \rho_*^{-1}\int_{W_M}|\nabla u-q(z_c)L_0|^2
+ \le C\big(M^3\Psi_M^2+(M+3)\mu^{-1}\mathcal E_M^2\big).
+\end{equation}
+
+\subsection{Local closure}\label{el:c5}
+
+\begin{lemma}\label{el:c51}
+On \(S_1\) let \(9/10\le h\le11/10\), \(s\ge1\) integral, \(0<\beta<1\),
+and \(\|h\|_{C^{\max(2,s),\beta}}\le K\). Suppose the swirl-free
+axisymmetric weak solution has body force \(F\), divergence \(q\), and
+total traction \(g=(2D(W)-pI+\Phi)n\), with the flux \(\Phi\) included
+in the weak stress. Then
+\begin{equation}\label{el:c5-estimate}
+ \|\nabla W,p\|_{C^{s-1,\beta}(S_{1/2})}
+ \le C_{s,\beta,K}\big(\|DW\|_{L^2(S_1)}+\|F\|_Y
+                            +\|\Phi,q,g\|_{C^{s-1,\beta}}\big),
+\end{equation}
+where \(Y=L^\infty\) for \(s=1\) and \(Y=C^{s-2,\beta}\) otherwise.
+Traction norms use the lateral polar components.
+\end{lemma}
+\begin{proof}
+Average the vector and tensor data equivariantly over \(O(2)\) and
+the polar traction components around each circle. This preserves
+the bounds and the weak identity on symmetric tests. Averaging tests
+gives the full weak identity. Subtract the axial mean. The unit-slab Korn bound gives
+\(\|W\|_{H^1}\le C_K\|DW\|_2\). For the pressure test of
+\eqref{el:pressure} transport the zero-mean divergence lift from
+the fixed cylinder by Piola. Its norm is controlled by
+\(K\), and the additional stress contributes at most
+\(C_K\|\Phi\|_2\) to the pressure bound.
+Lemma~\ref{an:stokes} at \(m=s-2\) now applies on interior balls
+and side charts \(x_1=(h(z)^2-x_2^2)^{1/2}\) after horizontal rotation.
+They cover \(S_{1/2}\) with uniform smaller radii, controlling larger
+separations by the supremum.
+\end{proof}
+
+For the quintic comparison put \(M=5\), \(m=3\). Scale the slab \(S(z_0)\) by \(h_0\), writing \(\xi=(z-z_0)/h_0\),
+\(\widetilde h=h/h_0\). The residuals acquire factors \(h_0^2,h_0\).
+Radial parity makes the bulk terms Cartesian polynomials on a fixed
+larger disk. Their axial coefficients and the wall coefficients are
+sums of \((h_0/h)^d G\), with \(G\) of weight at least \(M\) in the
+Taylor expansion and affine in \(\vartheta\). Each
+\(\partial_\xi\) replaces \(G\) by \((\mathcal D-da_1)G\) and \(d\)
+by \(d+1\), gaining weight and using at most one further jet.
+Suprema through orders \(m+1\) in volume and \(m+2\) on the wall
+therefore bound the \(C^{m,\alpha},C^{m+1,\alpha}\) data norms by
+\(CB_{M+m+2}^{(\min(M,\nu))}(z_0)\). The chart derivatives obey
+\(\partial_\xi^j\widetilde h=(h_0/h)^{j-1}a_j\), so the same
+hypotheses control its \(C^{m+2,\alpha}\) norm. Apply
+\eqref{el:c5-estimate} with \eqref{el:local-energy} and
+\eqref{el:residual-bound}. Subtract \(W(0,z_0)\), an axial translation,
+and integrate the gradient along a radius and the axis to bound the
+subtracted field. Composing with
+\(\xi\mapsto(\widetilde h(\xi)y,\xi)\), \(|y|\le1\),
+controls both its wall trace and its disk average. Thus \eqref{red:trace}
+gives on \(|\xi|<1/2\)
+\begin{equation}\label{el:closure-comparison}
+ \left\|(E-E^{(M)})/h\right\|_{C^{m+1,\alpha}(d\xi)}
+ \le C\left(\mu^{-1/2}A_{\mu,M+1}^{(\min(M,\nu))}(z_0)
+                   + B_{M+m+2}^{(\min(M,\nu))}(z_0)\right).
+\end{equation}
+The iterates of \(\mathcal D=\widetilde h\partial_\xi\) through order
+\(m+1\) have bounded Lipschitz coefficients, giving the same bound for
+the homogeneous derivatives and their top H\"older quotient.

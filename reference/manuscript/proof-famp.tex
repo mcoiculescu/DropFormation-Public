@@ -1,0 +1,147 @@
+\section{The closure at short separations}\label{famp:section}
+
+\subsection{The frozen evolution}
+
+At unit radius and tension ratio \(0\le\theta\le3/2\) the strain is
+\((\theta-1)/3\). Proposition~\ref{win:operator-estimates} gives the
+linearized closure
+\begin{equation}\label{famp:kernel-symbol}
+ \mathcal P_\theta=6D\mathcal V(1)-\theta=-\Psi_\theta(D),\qquad
+ \Psi_\theta=1-6\Omega+2(\theta-1)(1-B_e).
+\end{equation}
+
+\begin{lemma}\label{famp:propagator}
+On a finite time interval let \(0\le\theta\le3/2\) and \(r>0\) be
+bounded measurable functions, and let \(a\ge0\) be integrable.
+The propagator of \(\partial_t f=-a(t)\Psi_{\theta(t)}(r(t)D)f\)
+has \(L^\infty(\mathbb R)\) operator norm bounded by an absolute constant.
+\end{lemma}
+\begin{proof}
+Put \(x=|\xi|>0\), \(v=xI_0(x)/I_1(x)\). The Bessel series give
+\(v\ge2\), since \(xI_0-2I_1\) has nonnegative coefficients.
+Substitution in \eqref{win:lin:radial-symbol} gives
+\[
+ \frac{\mathcal B}{I_1^2}\Psi_\theta
+ =(v-2)\big((2-\theta)v+1+\theta\big)+(1+\theta)x^2 .
+\]
+At zero \(v=2+O(x^2)\) and \(\mathcal B/I_1^2\to3\). At infinity
+Lemma~\ref{win:lin:kernel} gives \(\Psi_\theta=3x+O(1)\) and
+\(\Psi'_\theta=O(1)\). By even analyticity at zero, positivity of
+\(\mathcal B\) and compactness,
+\[
+ c\phi(x)\le\Psi_\theta(x)\le C\phi(x),\qquad
+ |x\Psi'_\theta(x)|\le C\phi(x),\qquad \phi(x)=\min(x^2,x).
+\]
+
+Between two times set \(Y(k)=\int a\phi(rk)\,dt\) for \(k\ge0\).
+If \(\int a=0\) the propagator is the identity. Otherwise \(Y\)
+increases continuously from zero to infinity. Choose \(k_0\) with
+\(Y(k_0)=1\). Scaling \(\phi\) puts \(Y(k_0 y)\) between
+\(\min(y,y^2)\) and \(\max(y,y^2)\) for \(y>0\). The even multiplier
+\(m(y)=\exp[-\int a\Psi_\theta(rk_0y)\,dt]\) therefore satisfies
+\[
+ |m|\le e^{-cY(k_0y)},\qquad
+ |m'|\le Cy^{-1}Y(k_0y)e^{-cY(k_0y)} .
+\]
+These bounds give \(\|m\|_{H^1(\mathbb R)}\le C\), uniformly in all
+coefficients. Plancherel and Cauchy--Schwarz with weight \(1+x^2\)
+give \(\|\mathcal F^{-1}m\|_1\le C\), unchanged by rescaling.
+The Fourier evolution formula holds for bounded distributional solutions
+by testing backward with smooth compactly supported Fourier data.
+The symbol is smooth also at frequency zero.
+\end{proof}
+
+The kernel \(K_\theta\) of \(\mathcal P_\theta\) away from zero is
+even and satisfies \(|K_\theta(w)|\le C|w|^{-2}e^{-c_4|w|}\) by
+Lemma~\ref{win:lin:kernel}. Consequently
+\begin{equation}\label{famp:kernel-difference}
+ \mathcal P_\theta f(x)=\tfrac12\int_{\mathbb R}
+ [f(x+w)+f(x-w)-2f(x)]K_\theta(w)\,dw
+\end{equation}
+for smooth functions of polynomial growth with polynomially bounded
+derivatives. Indeed the two kernels agree off zero. The difference
+of their symbols is therefore a polynomial, even and of at most
+linear growth by the kernel bound. Both symbols vanish at zero.
+
+\subsection{The closure at a pair of labels}\label{famp:frame}\label{famp:freezing}
+
+At a smooth time use scalar units and write \(e=E/H\).
+In the frame \(x=(z-z(s_1))/H_1\), \(H_1=H(s_1)\), put
+\(h(x)=h_{\rm phys}(z)/H_1\), \(\theta=T/H_1\),
+\(\mathcal D=H^3\partial_s=h\partial_x\).
+Then \(h(0)=1\) and \(a_j=h^{j-1}\partial_x^jh\).
+Write \(u=C_D'\bar\sigma(s_1)\) with
+\(\bar\sigma=C_\sigma\varepsilon\min(1,H)^\omega\), and take
+\begin{equation}\label{famp:fr-param}
+ M_2\log(1/u)\le M_D\le2M_2\log(1/u),\qquad
+ N=M_D/16,\qquad |\tau|\le N/8 .
+\end{equation}
+
+\begin{lemma}\label{famp:freeze}
+Assume the global hypotheses of Lemma~\ref{boot:frame-slice} and
+\eqref{asm:graded} through order seven, with \(\kappa=4+\alpha\).
+Choose \(M_2\) sufficiently large and \(\varepsilon\) sufficiently small.
+With \(\Delta f=f(0)-f(\tau)\) and \(P=(1+M_D)^{p_*+1}\),
+\begin{equation}\label{famp:freeze-bd}
+ \left|H_1\Delta(H^{-1}\mathcal D^4e)-\Delta\mathcal P_\theta a_4\right|
+ \le C(1+C_D)\big(Pu^5|\tau|+u^7|\tau|^\alpha\big).
+\end{equation}
+\end{lemma}
+\begin{proof}
+On \(I_{4M_D+4}=[-4M_D-4,4M_D+4]\), Lemma~\ref{boot:frame-slice}
+gives the frame bounds since \(M_Du=o(1)\). There \(1/2\le h\le2\),
+\(0<\theta<3/2\), and
+\begin{equation}\label{famp:graded}
+ |h^{(j)}|\le Cu^j\quad(1\le j\le4),\qquad
+ |h^{(j)}|\le CC_Du^\kappa\quad(5\le j\le7).
+\end{equation}
+Put \(b=1+\chi(x/M_D)(h-1)\) and
+\(G(b)=\theta/b-1+6\mathcal V(b)\) at the prescribed force.
+The cutoff gives \(\|b-1\|_{2+\alpha}\le CM_Du\le r_{M_D}/4\) for
+small \(u\) since \(M_D=O(\log(1/u))\). The segment \([1,b]\) stays in this ball.
+The section-mean identity \eqref{win:operator} yields on \(I_{N/4}\)
+\begin{equation}\label{famp:loc}
+ e=G(b)+6(\mathrm{Rem}+h'm_d),\qquad
+ \|e-G(b)\|_{C^{4+\alpha}(I_{N/4})}\le u^7 .
+\end{equation}
+Indeed \eqref{famp:graded} bounds the \(C^{5+\alpha}\) geometry for
+\eqref{win:lin:rem} at \(m=4\). Its bound on both remainder terms is
+\(C(C_D)M_D^{7/2}e^{-c_1M_D}u\).
+
+Write \(B=h^{-1}(h\partial_x)^4=h^3\partial_x^4+
+\sum_{j=1}^3 c_j\partial_x^j\), so \(Be=(H_1/H)\mathcal D^4 e\)
+and \(a_4=h^3h^{(4)}\). Each \(c_j\) has derivative weight
+\(4-j\), hence \(|c_j|+u^{-1}|c_j'|\le Cu^{4-j}\).
+In the partition formula \eqref{win:partitions} for \(G(b)\),
+split each direction \(b^{(i)}\) with \(\chi_N=\chi(x/N)\).
+For \(1\le i\le4\) the inner part has \(C^{2+\alpha}\) norm
+\(O(u^i)\) by \eqref{famp:graded} and \(C_Du^\alpha\le1\).
+The global norms of these directions are \(O(M_Du)\) by the cutoff product rule.
+Any direction supported outside the inner interval gains \(e^{-c_*N/2}\) on \(I_{N/4}\)
+by Proposition~\ref{win:operator-estimates}(c), also valid
+for the pointwise reciprocal. Choose \(M_2\) so that this gain
+and \(e^{-c_4N/4}\) from Lemma~\ref{win:lin:kernel} are at most
+\(u^{10}\), and \(c_1M_2\ge8\).
+
+Thus every partition of total order \(j\le5\) with block sizes
+at most four is \(O(Pu^j)\) by part (a) with \(k=3\).
+For \(j=4\), all partitions except the single block still have this
+property after one differentiation. Leibniz' rule consequently gives
+\[
+ \big|\partial_x\{BG(b)-h^3 DG(b)[b^{(4)}]\}\big|\le CPu^5 .
+\]
+For \(v=\chi_N h^{(4)}\) define
+\(L(b)v=b^3DG(b)v-\mathcal P_\theta(b^3v)\).
+Since \(DG(1)=\mathcal P_\theta\), we have \(L(1)=0\).
+Integrating its derivative on \([1,b]\) and using part (a) and the
+product rule bounds \(\|L(b)v\|_{1+\alpha}\) by
+\(C(1+M_D)^{p_*}\|b-1\|_{2+\alpha}\|v\|_{2+\alpha}\le CPu^5\).
+The contribution of \(b^{(4)}-v\) is \(O(u^8)\) in \(C^\alpha(I_{N/4})\).
+Also \((1-\chi_N)a_4\) vanishes on \(I_{N/2}\) and is bounded by
+\(Cu^4\langle x\rangle^4\) on the lift, since \(h\le1+C|x|\)
+and \(\bar\sigma(x)/\bar\sigma(0)\le\max(1,h)^\omega\).
+The exponential kernel and derivative bound of Lemma~\ref{win:lin:kernel}
+therefore give \(\|\mathcal P_\theta((1-\chi_N)a_4)\|_{C^1(I_{N/8})}
+\le Cu^8\). Taking increments and applying \eqref{famp:loc} proves
+\eqref{famp:freeze-bd}.
+\end{proof}

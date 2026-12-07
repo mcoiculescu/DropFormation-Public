@@ -1,0 +1,3 @@
+# WaveTurbulence-dev Fourier bridge
+
+`DropFormation/Manuscript/AppD/Lemma01FourierL2.lean` adapts the compatibility and Plancherel lemmas from Scott Armstrong's [IntegralFourierL2.lean](https://github.com/scottnarmstrong/WaveTurbulence-dev/blob/139ea3aa8612a59f3c271c78966aeea237bdc06b/WaveTurbulence/Foundations/Fourier/IntegralFourierL2.lean). Copyright (c) 2026 Scott Armstrong. The source is distributed under the [Apache License, Version 2.0](WaveTurbulence-dev-LICENSE). The adaptation uses the DropFormation namespace and import style, makes the volume measure explicit for the pinned toolchain, and adds the inverse Plancherel corollary via reflection.
